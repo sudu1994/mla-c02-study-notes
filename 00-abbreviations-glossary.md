@@ -1,162 +1,162 @@
 # Abbreviations Glossary
 
-> Every abbreviation used in these MLA-C02 notes, A–Z. Each is also written out in full the first time it appears in each file.
+> <b>Eve</b>ry <b>abbrev</b>iation <b>us</b>ed <b>i</b>n <b>the</b>se MLA-C02 <b>not</b>es, <b>A</b>–<b>Z</b>. <b>Ea</b>ch <b>i</b>s <b>al</b>so <b>writ</b>ten <b>o</b>ut <b>i</b>n <b>fu</b>ll <b>t</b>he <b>fir</b>st <b>ti</b>me <b>i</b>t <b>appe</b>ars <b>i</b>n <b>ea</b>ch <b>fi</b>le.
 
-| Abbreviation | Full form |
+| <b>Abbrev</b>iation | <b>Fu</b>ll <b>fo</b>rm |
 |---|---|
-| **A2A** | Agent-to-Agent protocol |
-| **A2I** | Amazon Augmented AI |
-| **ABAC** | Attribute-Based Access Control |
-| **AI** | Artificial Intelligence |
-| **AIF** | AWS Certified AI Practitioner |
-| **AIP** | AWS Certified Generative AI Developer – Professional |
-| **AMT** | Automatic Model Tuning |
-| **ANN** | Approximate Nearest Neighbor |
-| **API** | Application Programming Interface |
-| **ARN** | Amazon Resource Name |
-| **AUC** | Area Under the Curve |
-| **AWQ** | Activation-aware Weight Quantization |
-| **AWS** | Amazon Web Services |
-| **AZ** | Availability Zone |
-| **BDA** | Bedrock Data Automation |
-| **BERT** | Bidirectional Encoder Representations from Transformers |
-| **BF16** | bfloat16 (brain floating point) |
-| **BLEU** | Bilingual Evaluation Understudy |
-| **BM25** | Best Matching 25 |
-| **BPE** | Byte-Pair Encoding |
-| **BYOC** | Bring Your Own Container |
-| **CDD** | Conditional Demographic Disparity |
-| **CDK** | Cloud Development Kit |
-| **CI** | Class Imbalance (Clarify bias metric) — or Continuous Integration in CI/CD |
-| **CI/CD** | Continuous Integration / Continuous Delivery |
-| **CLI** | Command Line Interface |
-| **CPU** | Central Processing Unit |
-| **CSV** | Comma-Separated Values |
+| **A2A** | <b>Age</b>nt-<b>t</b>o-<b>Age</b>nt <b>prot</b>ocol |
+| **A2I** | <b>Ama</b>zon <b>Augme</b>nted AI |
+| **ABAC** | <b>Attri</b>bute-<b>Bas</b>ed <b>Acc</b>ess <b>Cont</b>rol |
+| **AI** | <b>Artif</b>icial <b>Intell</b>igence |
+| **AIF** | AWS <b>Certi</b>fied AI <b>Practi</b>tioner |
+| **AIP** | AWS <b>Certi</b>fied <b>Gener</b>ative AI <b>Devel</b>oper – <b>Profes</b>sional |
+| **AMT** | <b>Autom</b>atic <b>Mod</b>el <b>Tun</b>ing |
+| **ANN** | <b>Approx</b>imate <b>Near</b>est <b>Neig</b>hbor |
+| **API** | <b>Applic</b>ation <b>Progra</b>mming <b>Inter</b>face |
+| **ARN** | <b>Ama</b>zon <b>Reso</b>urce <b>Na</b>me |
+| **AUC** | <b>Ar</b>ea <b>Und</b>er <b>t</b>he <b>Cur</b>ve |
+| **AWQ** | <b>Activ</b>ation-<b>awa</b>re <b>Wei</b>ght <b>Quanti</b>zation |
+| **AWS** | <b>Ama</b>zon <b>W</b>eb <b>Serv</b>ices |
+| **AZ** | <b>Availa</b>bility <b>Zo</b>ne |
+| **BDA** | <b>Bedr</b>ock <b>Da</b>ta <b>Autom</b>ation |
+| **BERT** | <b>Bidirec</b>tional <b>Enco</b>der <b>Represen</b>tations <b>fr</b>om <b>Transf</b>ormers |
+| **BF16** | bfloat16 (<b>bra</b>in <b>floa</b>ting <b>poi</b>nt) |
+| **BLEU** | <b>Bilin</b>gual <b>Evalu</b>ation <b>Under</b>study |
+| **BM25** | <b>Be</b>st <b>Matc</b>hing 25 |
+| **BPE** | <b>By</b>te-<b>Pa</b>ir <b>Enco</b>ding |
+| **BYOC** | <b>Bri</b>ng <b>Yo</b>ur <b>O</b>wn <b>Conta</b>iner |
+| **CDD** | <b>Condit</b>ional <b>Demogr</b>aphic <b>Dispa</b>rity |
+| **CDK** | <b>Clo</b>ud <b>Develo</b>pment <b>K</b>it |
+| **CI** | <b>Cla</b>ss <b>Imbal</b>ance (<b>Clar</b>ify <b>bi</b>as <b>met</b>ric) — <b>o</b>r <b>Conti</b>nuous <b>Integr</b>ation <b>i</b>n CI/CD |
+| **CI/CD** | <b>Conti</b>nuous <b>Integr</b>ation / <b>Conti</b>nuous <b>Deli</b>very |
+| **CLI** | <b>Comm</b>and <b>Li</b>ne <b>Inter</b>face |
+| **CPU** | <b>Cent</b>ral <b>Proce</b>ssing <b>Un</b>it |
+| **CSV** | <b>Com</b>ma-<b>Separ</b>ated <b>Val</b>ues |
 | **CTAS** | CREATE TABLE AS SELECT |
-| **CUR** | Cost and Usage Report |
-| **DDP** | Distributed Data Parallel |
-| **DEA** | AWS Certified Data Engineer – Associate |
-| **DI** | Disparate Impact |
-| **DLC** | Deep Learning Container |
-| **DOP** | AWS Certified DevOps Engineer – Professional |
-| **DPL** | Difference in Proportions of Labels |
-| **DPO** | Direct Preference Optimization |
-| **DPPL** | Difference in Positive Proportions in Predicted Labels |
-| **DQDL** | Data Quality Definition Language |
-| **EBS** | Elastic Block Store |
-| **EC2** | Elastic Compute Cloud |
-| **ECR** | Elastic Container Registry |
-| **ECS** | Elastic Container Service |
-| **EFA** | Elastic Fabric Adapter |
-| **EFS** | Elastic File System |
-| **EKS** | Elastic Kubernetes Service |
-| **EMR** | Elastic MapReduce |
-| **ENI** | Elastic Network Interface |
-| **ETL** | Extract, Transform, Load |
-| **FHIR** | Fast Healthcare Interoperability Resources |
-| **FM** | Foundation Model |
-| **FP16** | 16-bit floating point |
-| **FP8** | 8-bit floating point |
-| **FPR** | False Positive Rate |
-| **FSDP** | Fully Sharded Data Parallel |
-| **GB** | Gigabyte |
-| **GPTQ** | Generative Pre-trained Transformer Quantization |
-| **GPU** | Graphics Processing Unit |
-| **HA** | High Availability |
-| **HNSW** | Hierarchical Navigable Small World |
-| **HTTP** | Hypertext Transfer Protocol |
-| **HyDE** | Hypothetical Document Embeddings |
-| **IA** | Infrequent Access (S3/EFS storage class) |
-| **IaC** | Infrastructure as Code |
-| **IAM** | Identity and Access Management |
-| **ICD-10** | International Classification of Diseases, 10th revision |
-| **INT8** | 8-bit integer |
-| **IP** | Internet Protocol |
-| **IVF** | Inverted File index |
-| **JDBC** | Java Database Connectivity |
-| **JS** | Jensen-Shannon divergence |
-| **JSON** | JavaScript Object Notation |
-| **k-NN** | k-Nearest Neighbors |
-| **KCL** | Kinesis Client Library |
-| **KDS** | Kinesis Data Streams |
-| **KEDA** | Kubernetes Event-Driven Autoscaling |
-| **KL** | Kullback-Leibler divergence |
-| **KMS** | Key Management Service |
-| **KPL** | Kinesis Producer Library |
-| **KS** | Kolmogorov-Smirnov |
-| **KV** | Key-Value |
-| **KVS** | Kinesis Video Streams |
-| **L1/L2** | Lasso/Ridge regularization penalties |
-| **LDA** | Latent Dirichlet Allocation |
-| **LLM** | Large Language Model |
-| **LMI** | Large Model Inference |
-| **LoRA** | Low-Rank Adaptation |
-| **MAE** | Mean Absolute Error |
-| **MAPE** | Mean Absolute Percentage Error |
-| **MB** | Megabyte |
-| **MCP** | Model Context Protocol |
-| **METEOR** | Metric for Evaluation of Translation with Explicit ORdering |
-| **MIG** | Multi-Instance GPU |
-| **ML** | Machine Learning |
-| **MLA-C02** | AWS Certified Machine Learning Engineer – Associate exam code (version 2) |
-| **MME** | Multi-Model Endpoint |
-| **MRR** | Mean Reciprocal Rank |
-| **MSE** | Mean Squared Error |
-| **MSK** | Managed Streaming for Apache Kafka |
-| **MWAA** | Managed Workflows for Apache Airflow |
-| **NAT** | Network Address Translation |
-| **NDCG** | Normalized Discounted Cumulative Gain |
-| **NFS** | Network File System |
-| **NLP** | Natural Language Processing |
-| **NTM** | Neural Topic Model |
-| **ORC** | Optimized Row Columnar |
-| **OS** | Operating System |
-| **OWASP** | Open Worldwide Application Security Project |
-| **p99** | 99th percentile |
-| **PCA** | Principal Component Analysis |
-| **PEFT** | Parameter-Efficient Fine-Tuning |
-| **PHI** | Protected Health Information |
-| **PII** | Personally Identifiable Information |
-| **POSIX** | Portable Operating System Interface |
-| **PPE** | Personal Protective Equipment |
-| **PR-AUC** | Precision-Recall Area Under the Curve |
-| **PSI** | Population Stability Index |
-| **PT** | Provisioned Throughput |
-| **QLoRA** | Quantized Low-Rank Adaptation |
-| **QPS** | Queries Per Second |
-| **RAG** | Retrieval-Augmented Generation |
-| **RCF** | Random Cut Forest |
-| **RDS** | Relational Database Service |
-| **REST** | Representational State Transfer |
-| **RLHF** | Reinforcement Learning from Human Feedback |
-| **RMSE** | Root Mean Squared Error |
-| **RNN** | Recurrent Neural Network |
-| **ROC** | Receiver Operating Characteristic |
-| **ROUGE** | Recall-Oriented Understudy for Gisting Evaluation |
-| **S3** | Simple Storage Service |
-| **SAA** | AWS Certified Solutions Architect – Associate |
-| **SBOM** | Software Bill of Materials |
-| **SCP** | Service Control Policy |
-| **SDK** | Software Development Kit |
-| **SFT** | Supervised Fine-Tuning |
-| **SG** | Security Group |
-| **SHAP** | SHapley Additive exPlanations |
-| **SMDDP** | SageMaker Distributed Data Parallel |
-| **SMOTE** | Synthetic Minority Over-sampling Technique |
-| **SMP** | SageMaker Model Parallel |
-| **SNS** | Simple Notification Service |
-| **SQL** | Structured Query Language |
-| **SQS** | Simple Queue Service |
-| **SSD** | Solid-State Drive |
-| **SSM** | Systems Manager |
-| **SSML** | Speech Synthesis Markup Language |
-| **STS** | Security Token Service |
-| **TF-IDF** | Term Frequency–Inverse Document Frequency |
-| **TGI** | Text Generation Inference |
-| **TPR** | True Positive Rate |
-| **TTFT** | Time To First Token |
-| **TTL** | Time To Live |
-| **TVD** | Total Variation Distance |
-| **UI** | User Interface |
-| **VPC** | Virtual Private Cloud |
-| **WAF** | Web Application Firewall |
+| **CUR** | <b>Co</b>st <b>a</b>nd <b>Usa</b>ge <b>Rep</b>ort |
+| **DDP** | <b>Distri</b>buted <b>Da</b>ta <b>Para</b>llel |
+| **DEA** | AWS <b>Certi</b>fied <b>Da</b>ta <b>Engi</b>neer – <b>Assoc</b>iate |
+| **DI** | <b>Dispa</b>rate <b>Imp</b>act |
+| **DLC** | <b>De</b>ep <b>Lear</b>ning <b>Conta</b>iner |
+| **DOP** | AWS <b>Certi</b>fied <b>Dev</b>Ops <b>Engi</b>neer – <b>Profes</b>sional |
+| **DPL** | <b>Diffe</b>rence <b>i</b>n <b>Propor</b>tions <b>o</b>f <b>Lab</b>els |
+| **DPO** | <b>Dir</b>ect <b>Prefe</b>rence <b>Optimi</b>zation |
+| **DPPL** | <b>Diffe</b>rence <b>i</b>n <b>Posi</b>tive <b>Propor</b>tions <b>i</b>n <b>Predi</b>cted <b>Lab</b>els |
+| **DQDL** | <b>Da</b>ta <b>Qual</b>ity <b>Defin</b>ition <b>Lang</b>uage |
+| **EBS** | <b>Elas</b>tic <b>Blo</b>ck <b>Sto</b>re |
+| **EC2** | <b>Elas</b>tic <b>Comp</b>ute <b>Clo</b>ud |
+| **ECR** | <b>Elas</b>tic <b>Conta</b>iner <b>Regi</b>stry |
+| **ECS** | <b>Elas</b>tic <b>Conta</b>iner <b>Serv</b>ice |
+| **EFA** | <b>Elas</b>tic <b>Fab</b>ric <b>Adap</b>ter |
+| **EFS** | <b>Elas</b>tic <b>Fi</b>le <b>Sys</b>tem |
+| **EKS** | <b>Elas</b>tic <b>Kuber</b>netes <b>Serv</b>ice |
+| **EMR** | <b>Elas</b>tic <b>MapRe</b>duce |
+| **ENI** | <b>Elas</b>tic <b>Netw</b>ork <b>Inter</b>face |
+| **ETL** | <b>Extr</b>act, <b>Trans</b>form, <b>Lo</b>ad |
+| **FHIR** | <b>Fa</b>st <b>Healt</b>hcare <b>Interope</b>rability <b>Resou</b>rces |
+| **FM** | <b>Found</b>ation <b>Mod</b>el |
+| **FP16** | 16-<b>b</b>it <b>floa</b>ting <b>poi</b>nt |
+| **FP8** | 8-<b>b</b>it <b>floa</b>ting <b>poi</b>nt |
+| **FPR** | <b>Fal</b>se <b>Posi</b>tive <b>Ra</b>te |
+| **FSDP** | <b>Ful</b>ly <b>Shar</b>ded <b>Da</b>ta <b>Para</b>llel |
+| **GB** | <b>Giga</b>byte |
+| **GPTQ** | <b>Gener</b>ative <b>P</b>re-<b>trai</b>ned <b>Transf</b>ormer <b>Quanti</b>zation |
+| **GPU** | <b>Grap</b>hics <b>Proce</b>ssing <b>Un</b>it |
+| **HA** | <b>Hi</b>gh <b>Availa</b>bility |
+| **HNSW** | <b>Hierar</b>chical <b>Navig</b>able <b>Sma</b>ll <b>Wor</b>ld |
+| **HTTP** | <b>Hyper</b>text <b>Tran</b>sfer <b>Prot</b>ocol |
+| **HyDE** | <b>Hypoth</b>etical <b>Docu</b>ment <b>Embed</b>dings |
+| **IA** | <b>Infre</b>quent <b>Acc</b>ess (S3/EFS <b>stor</b>age <b>cla</b>ss) |
+| **IaC** | <b>Infrast</b>ructure <b>a</b>s <b>Co</b>de |
+| **IAM** | <b>Iden</b>tity <b>a</b>nd <b>Acc</b>ess <b>Manag</b>ement |
+| **ICD-10** | <b>Interna</b>tional <b>Classif</b>ication <b>o</b>f <b>Dise</b>ases, 10th <b>revi</b>sion |
+| **INT8** | 8-<b>b</b>it <b>inte</b>ger |
+| **IP** | <b>Inte</b>rnet <b>Prot</b>ocol |
+| **IVF** | <b>Inve</b>rted <b>Fi</b>le <b>ind</b>ex |
+| **JDBC** | <b>Ja</b>va <b>Data</b>base <b>Connec</b>tivity |
+| **JS** | <b>Jen</b>sen-<b>Shan</b>non <b>diver</b>gence |
+| **JSON** | <b>JavaS</b>cript <b>Obj</b>ect <b>Nota</b>tion |
+| **k-NN** | <b>k</b>-<b>Near</b>est <b>Neigh</b>bors |
+| **KCL** | <b>Kine</b>sis <b>Cli</b>ent <b>Libr</b>ary |
+| **KDS** | <b>Kine</b>sis <b>Da</b>ta <b>Stre</b>ams |
+| **KEDA** | <b>Kuber</b>netes <b>Eve</b>nt-<b>Dri</b>ven <b>Autosc</b>aling |
+| **KL** | <b>Kull</b>back-<b>Leib</b>ler <b>diver</b>gence |
+| **KMS** | <b>K</b>ey <b>Manag</b>ement <b>Serv</b>ice |
+| **KPL** | <b>Kine</b>sis <b>Prod</b>ucer <b>Libr</b>ary |
+| **KS** | <b>Kolmo</b>gorov-<b>Smir</b>nov |
+| **KV** | <b>K</b>ey-<b>Val</b>ue |
+| **KVS** | <b>Kine</b>sis <b>Vid</b>eo <b>Stre</b>ams |
+| **L1/L2** | <b>Las</b>so/<b>Rid</b>ge <b>regular</b>ization <b>penal</b>ties |
+| **LDA** | <b>Lat</b>ent <b>Diric</b>hlet <b>Alloc</b>ation |
+| **LLM** | <b>Lar</b>ge <b>Lang</b>uage <b>Mod</b>el |
+| **LMI** | <b>Lar</b>ge <b>Mod</b>el <b>Infer</b>ence |
+| **LoRA** | <b>L</b>ow-<b>Ra</b>nk <b>Adapt</b>ation |
+| **MAE** | <b>Me</b>an <b>Abso</b>lute <b>Err</b>or |
+| **MAPE** | <b>Me</b>an <b>Abso</b>lute <b>Perce</b>ntage <b>Err</b>or |
+| **MB** | <b>Mega</b>byte |
+| **MCP** | <b>Mod</b>el <b>Cont</b>ext <b>Prot</b>ocol |
+| **METEOR** | <b>Met</b>ric <b>f</b>or <b>Evalu</b>ation <b>o</b>f <b>Transl</b>ation <b>wi</b>th <b>Expl</b>icit <b>ORde</b>ring |
+| **MIG** | <b>Mul</b>ti-<b>Inst</b>ance GPU |
+| **ML** | <b>Mach</b>ine <b>Lear</b>ning |
+| **MLA-C02** | AWS <b>Certi</b>fied <b>Mach</b>ine <b>Lear</b>ning <b>Engi</b>neer – <b>Assoc</b>iate <b>ex</b>am <b>co</b>de (<b>vers</b>ion 2) |
+| **MME** | <b>Mul</b>ti-<b>Mod</b>el <b>Endp</b>oint |
+| **MRR** | <b>Me</b>an <b>Recip</b>rocal <b>Ra</b>nk |
+| **MSE** | <b>Me</b>an <b>Squa</b>red <b>Err</b>or |
+| **MSK** | <b>Mana</b>ged <b>Strea</b>ming <b>f</b>or <b>Apa</b>che <b>Kaf</b>ka |
+| **MWAA** | <b>Mana</b>ged <b>Workf</b>lows <b>f</b>or <b>Apa</b>che <b>Airf</b>low |
+| **NAT** | <b>Netw</b>ork <b>Addr</b>ess <b>Transl</b>ation |
+| **NDCG** | <b>Norma</b>lized <b>Disco</b>unted <b>Cumul</b>ative <b>Ga</b>in |
+| **NFS** | <b>Netw</b>ork <b>Fi</b>le <b>Sys</b>tem |
+| **NLP** | <b>Natu</b>ral <b>Lang</b>uage <b>Proce</b>ssing |
+| **NTM** | <b>Neu</b>ral <b>Top</b>ic <b>Mod</b>el |
+| **ORC** | <b>Optim</b>ized <b>R</b>ow <b>Colu</b>mnar |
+| **OS** | <b>Opera</b>ting <b>Sys</b>tem |
+| **OWASP** | <b>Op</b>en <b>World</b>wide <b>Applic</b>ation <b>Secu</b>rity <b>Proj</b>ect |
+| **p99** | 99th <b>perce</b>ntile |
+| **PCA** | <b>Princ</b>ipal <b>Compo</b>nent <b>Anal</b>ysis |
+| **PEFT** | <b>Param</b>eter-<b>Effic</b>ient <b>Fi</b>ne-<b>Tun</b>ing |
+| **PHI** | <b>Prote</b>cted <b>Hea</b>lth <b>Inform</b>ation |
+| **PII** | <b>Perso</b>nally <b>Identi</b>fiable <b>Inform</b>ation |
+| **POSIX** | <b>Port</b>able <b>Opera</b>ting <b>Sys</b>tem <b>Inter</b>face |
+| **PPE** | <b>Pers</b>onal <b>Prote</b>ctive <b>Equip</b>ment |
+| **PR-AUC** | <b>Preci</b>sion-<b>Rec</b>all <b>Ar</b>ea <b>Und</b>er <b>t</b>he <b>Cur</b>ve |
+| **PSI** | <b>Popul</b>ation <b>Stabi</b>lity <b>Ind</b>ex |
+| **PT** | <b>Provis</b>ioned <b>Throu</b>ghput |
+| **QLoRA** | <b>Quant</b>ized <b>L</b>ow-<b>Ra</b>nk <b>Adapt</b>ation |
+| **QPS** | <b>Quer</b>ies <b>P</b>er <b>Sec</b>ond |
+| **RAG** | <b>Retri</b>eval-<b>Augme</b>nted <b>Gener</b>ation |
+| **RCF** | <b>Ran</b>dom <b>C</b>ut <b>For</b>est |
+| **RDS** | <b>Relat</b>ional <b>Data</b>base <b>Serv</b>ice |
+| **REST** | <b>Represen</b>tational <b>Sta</b>te <b>Tran</b>sfer |
+| **RLHF** | <b>Reinfor</b>cement <b>Lear</b>ning <b>fr</b>om <b>Hum</b>an <b>Feed</b>back |
+| **RMSE** | <b>Ro</b>ot <b>Me</b>an <b>Squa</b>red <b>Err</b>or |
+| **RNN** | <b>Recur</b>rent <b>Neu</b>ral <b>Netw</b>ork |
+| **ROC** | <b>Rece</b>iver <b>Opera</b>ting <b>Charact</b>eristic |
+| **ROUGE** | <b>Rec</b>all-<b>Orie</b>nted <b>Under</b>study <b>f</b>or <b>Gist</b>ing <b>Evalu</b>ation |
+| **S3** | <b>Sim</b>ple <b>Stor</b>age <b>Serv</b>ice |
+| **SAA** | AWS <b>Certi</b>fied <b>Solut</b>ions <b>Archi</b>tect – <b>Assoc</b>iate |
+| **SBOM** | <b>Soft</b>ware <b>Bi</b>ll <b>o</b>f <b>Mater</b>ials |
+| **SCP** | <b>Serv</b>ice <b>Cont</b>rol <b>Pol</b>icy |
+| **SDK** | <b>Soft</b>ware <b>Develo</b>pment <b>K</b>it |
+| **SFT** | <b>Super</b>vised <b>Fi</b>ne-<b>Tun</b>ing |
+| **SG** | <b>Secu</b>rity <b>Gro</b>up |
+| **SHAP** | <b>SHap</b>ley <b>Addi</b>tive <b>exPlan</b>ations |
+| **SMDDP** | <b>SageM</b>aker <b>Distri</b>buted <b>Da</b>ta <b>Para</b>llel |
+| **SMOTE** | <b>Synth</b>etic <b>Mino</b>rity <b>Ov</b>er-<b>samp</b>ling <b>Techn</b>ique |
+| **SMP** | <b>SageM</b>aker <b>Mod</b>el <b>Para</b>llel |
+| **SNS** | <b>Sim</b>ple <b>Notifi</b>cation <b>Serv</b>ice |
+| **SQL** | <b>Struc</b>tured <b>Que</b>ry <b>Lang</b>uage |
+| **SQS** | <b>Sim</b>ple <b>Que</b>ue <b>Serv</b>ice |
+| **SSD** | <b>Sol</b>id-<b>Sta</b>te <b>Dri</b>ve |
+| **SSM** | <b>Syst</b>ems <b>Mana</b>ger |
+| **SSML** | <b>Spe</b>ech <b>Synth</b>esis <b>Mar</b>kup <b>Lang</b>uage |
+| **STS** | <b>Secu</b>rity <b>Tok</b>en <b>Serv</b>ice |
+| **TF-IDF** | <b>Te</b>rm <b>Frequ</b>ency–<b>Inve</b>rse <b>Docu</b>ment <b>Frequ</b>ency |
+| **TGI** | <b>Te</b>xt <b>Gener</b>ation <b>Infer</b>ence |
+| **TPR** | <b>Tr</b>ue <b>Posi</b>tive <b>Ra</b>te |
+| **TTFT** | <b>Ti</b>me <b>T</b>o <b>Fir</b>st <b>Tok</b>en |
+| **TTL** | <b>Ti</b>me <b>T</b>o <b>Li</b>ve |
+| **TVD** | <b>Tot</b>al <b>Varia</b>tion <b>Dist</b>ance |
+| **UI** | <b>Us</b>er <b>Inter</b>face |
+| **VPC** | <b>Virt</b>ual <b>Priv</b>ate <b>Clo</b>ud |
+| **WAF** | <b>W</b>eb <b>Applic</b>ation <b>Fire</b>wall |

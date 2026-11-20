@@ -1,58 +1,58 @@
 # Domain 2: ML Model and Foundation Model (FM) Development (24%)
 
-> 🔰 New to a term? Concepts link to plain-English explanations in [the basics page](00-ml-basics.md) on first mention, and every abbreviation is spelled out on first use and listed in the [glossary](00-abbreviations-glossary.md).
+> 🔰 <b>N</b>ew <b>t</b>o <b>a</b> <b>te</b>rm? <b>Conc</b>epts <b>li</b>nk <b>t</b>o <b>pla</b>in-<b>Engl</b>ish <b>explan</b>ations <b>i</b>n [<b>t</b>he <b>bas</b>ics <b>pa</b>ge](00-ml-basics.md) <b>o</b>n <b>fir</b>st <b>ment</b>ion, <b>a</b>nd <b>eve</b>ry <b>abbrev</b>iation <b>i</b>s <b>spel</b>led <b>o</b>ut <b>o</b>n <b>fir</b>st <b>u</b>se <b>a</b>nd <b>lis</b>ted <b>i</b>n <b>t</b>he [<b>glos</b>sary](00-abbreviations-glossary.md).
 
 > **About 12 of the 50 scored questions.**
 >
-> Tests whether you can pick the right modeling approach (Artificial Intelligence [AI] service, [foundation model](00-ml-basics.md#foundation-model-and-llm), [Retrieval-Augmented Generation [RAG]](00-ml-basics.md#rag), built-in algorithm or custom model), train/tune/customize it efficiently, and evaluate it properly for both traditional Machine Learning (ML) and generative AI.
+> <b>Tes</b>ts <b>whet</b>her <b>y</b>ou <b>c</b>an <b>pi</b>ck <b>t</b>he <b>rig</b>ht <b>mode</b>ling <b>appr</b>oach (<b>Artif</b>icial <b>Intell</b>igence [AI] <b>serv</b>ice, [<b>found</b>ation <b>mod</b>el](00-ml-basics.md#foundation-model-and-llm), [<b>Retri</b>eval-<b>Augme</b>nted <b>Gener</b>ation [RAG]](00-ml-basics.md#rag), <b>bui</b>lt-<b>i</b>n <b>algor</b>ithm <b>o</b>r <b>cus</b>tom <b>mod</b>el), <b>tra</b>in/<b>tu</b>ne/<b>custo</b>mize <b>i</b>t <b>effici</b>ently, <b>a</b>nd <b>eval</b>uate <b>i</b>t <b>prop</b>erly <b>f</b>or <b>bo</b>th <b>tradit</b>ional <b>Mach</b>ine <b>Lear</b>ning (ML) <b>a</b>nd <b>gener</b>ative AI.
 >
-> Tags like `[also: AIP]` mark material you met in another exam. It is still covered in full here.
+> <b>Ta</b>gs <b>li</b>ke `[also: AIP]` <b>ma</b>rk <b>mate</b>rial <b>y</b>ou <b>m</b>et <b>i</b>n <b>anot</b>her <b>ex</b>am. <b>I</b>t <b>i</b>s <b>sti</b>ll <b>cove</b>red <b>i</b>n <b>fu</b>ll <b>he</b>re.
 
 ## Table of contents
 
-- [Exam tasks and skills](#exam-tasks-and-skills)
-- [Task 2.1: Choose modeling approaches](#task-21-choose-modeling-approaches)
-- [Task 2.2: Train, fine-tune and customize models](#task-22-train-fine-tune-and-customize-models)
-- [Task 2.3: Analyze and evaluate performance](#task-23-analyze-and-evaluate-performance)
-- [Gotchas and exam traps](#gotchas-and-exam-traps)
-- [Quick-recall summary](#quick-recall-summary)
+- [<b>Ex</b>am <b>tas</b>ks <b>a</b>nd <b>ski</b>lls](#exam-tasks-and-skills)
+- [<b>Ta</b>sk 2.1: <b>Cho</b>ose <b>mode</b>ling <b>appro</b>aches](#task-21-choose-modeling-approaches)
+- [<b>Ta</b>sk 2.2: <b>Tra</b>in, <b>fi</b>ne-<b>tu</b>ne <b>a</b>nd <b>custo</b>mize <b>mod</b>els](#task-22-train-fine-tune-and-customize-models)
+- [<b>Ta</b>sk 2.3: <b>Anal</b>yze <b>a</b>nd <b>eval</b>uate <b>perfor</b>mance](#task-23-analyze-and-evaluate-performance)
+- [<b>Gotc</b>has <b>a</b>nd <b>ex</b>am <b>tra</b>ps](#gotchas-and-exam-traps)
+- [<b>Qui</b>ck-<b>rec</b>all <b>summ</b>ary](#quick-recall-summary)
 
 ## Exam tasks and skills
 
-> Summarized from the official MLA-C02 exam guide. Exact wording: https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html
+> <b>Summa</b>rized <b>fr</b>om <b>t</b>he <b>offi</b>cial MLA-C02 <b>ex</b>am <b>gui</b>de. <b>Exa</b>ct <b>word</b>ing: https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html
 
 ### Task 2.1: Choose appropriate modeling approaches
-- **2.1.1** 🆕 Evaluate and select Bedrock Foundation Models (FMs) by task requirements and performance criteria.
-- **2.1.2** 🆕 Identify [fine-tuning](00-ml-basics.md#model-customization-options) strategies for pre-trained FMs.
-- **2.1.3** Compare/select ML models, GenAI models, algorithms and solution templates (interpretability, domain performance, latency).
-- **2.1.4** 🆕 Evaluate trade-offs: custom solutions vs managed services vs pre-trained models vs FMs.
-- **2.1.5** 🆕 Select RAG architecture patterns by use case.
-- **2.1.6** Assess trade-offs between ML model performance, training time and cost.
-- **2.1.7** 🆕 Assess trade-offs between AI model performance, latency and cost.
-- **2.1.8** Apply Amazon Web Services (AWS) AI services to business problems (Textract, Rekognition, Comprehend, Transcribe).
+- **2.1.1** 🆕 <b>Eval</b>uate <b>a</b>nd <b>sel</b>ect <b>Bedr</b>ock <b>Found</b>ation <b>Mod</b>els (FMs) <b>b</b>y <b>ta</b>sk <b>requir</b>ements <b>a</b>nd <b>perfor</b>mance <b>crit</b>eria.
+- **2.1.2** 🆕 <b>Iden</b>tify [<b>fi</b>ne-<b>tun</b>ing](00-ml-basics.md#model-customization-options) <b>strat</b>egies <b>f</b>or <b>p</b>re-<b>trai</b>ned FMs.
+- **2.1.3** <b>Comp</b>are/<b>sel</b>ect ML <b>mod</b>els, <b>Gen</b>AI <b>mod</b>els, <b>algor</b>ithms <b>a</b>nd <b>solu</b>tion <b>templ</b>ates (<b>interpre</b>tability, <b>dom</b>ain <b>perfor</b>mance, <b>late</b>ncy).
+- **2.1.4** 🆕 <b>Eval</b>uate <b>tra</b>de-<b>of</b>fs: <b>cus</b>tom <b>solut</b>ions <b>v</b>s <b>mana</b>ged <b>serv</b>ices <b>v</b>s <b>p</b>re-<b>trai</b>ned <b>mod</b>els <b>v</b>s FMs.
+- **2.1.5** 🆕 <b>Sel</b>ect RAG <b>archit</b>ecture <b>patt</b>erns <b>b</b>y <b>u</b>se <b>ca</b>se.
+- **2.1.6** <b>Ass</b>ess <b>tra</b>de-<b>of</b>fs <b>betw</b>een ML <b>mod</b>el <b>perfor</b>mance, <b>trai</b>ning <b>ti</b>me <b>a</b>nd <b>co</b>st.
+- **2.1.7** 🆕 <b>Ass</b>ess <b>tra</b>de-<b>of</b>fs <b>betw</b>een AI <b>mod</b>el <b>perfor</b>mance, <b>late</b>ncy <b>a</b>nd <b>co</b>st.
+- **2.1.8** <b>App</b>ly <b>Ama</b>zon <b>W</b>eb <b>Serv</b>ices (AWS) AI <b>serv</b>ices <b>t</b>o <b>busi</b>ness <b>prob</b>lems (<b>Text</b>ract, <b>Rekogn</b>ition, <b>Compr</b>ehend, <b>Trans</b>cribe).
 
 ### Task 2.2: Train, fine-tune and customize models
-- **2.2.1** Apply SageMaker AI built-in algorithms and common ML libraries.
-- **2.2.2** Configure SageMaker AI script mode with supported frameworks.
-- **2.2.3** Implement hyperparameter optimization (Automatic Model Tuning [AMT]).
-- **2.2.4** Reduce training time (early stopping, [distributed training](00-ml-basics.md#distributed-training)).
-- **2.2.5** Prevent overfitting, [underfitting](00-ml-basics.md#overfitting-and-underfitting) and [catastrophic forgetting](00-ml-basics.md#catastrophic-forgetting).
-- **2.2.6** Combine multiple models to improve performance or reduce cost.
-- **2.2.7** Adjust fundamental [hyperparameters](00-ml-basics.md#hyperparameters-vs-parameters) (epochs, steps, [batch size](00-ml-basics.md#epoch-batch-step-and-learning-rate)).
-- **2.2.8** 🆕 Apply customization techniques for AI (task-specific [prompt engineering](00-ml-basics.md#prompt-engineering), fine-tuning).
-- **2.2.9** 🆕 Optimize retrieval components and embedding models.
+- **2.2.1** <b>App</b>ly <b>SageM</b>aker AI <b>bui</b>lt-<b>i</b>n <b>algor</b>ithms <b>a</b>nd <b>com</b>mon ML <b>libra</b>ries.
+- **2.2.2** <b>Confi</b>gure <b>SageM</b>aker AI <b>scr</b>ipt <b>mo</b>de <b>wi</b>th <b>suppo</b>rted <b>frame</b>works.
+- **2.2.3** <b>Imple</b>ment <b>hyperpa</b>rameter <b>optimi</b>zation (<b>Autom</b>atic <b>Mod</b>el <b>Tun</b>ing [AMT]).
+- **2.2.4** <b>Red</b>uce <b>trai</b>ning <b>ti</b>me (<b>ear</b>ly <b>stop</b>ping, [<b>distri</b>buted <b>trai</b>ning](00-ml-basics.md#distributed-training)).
+- **2.2.5** <b>Prev</b>ent <b>overfi</b>tting, [<b>underf</b>itting](00-ml-basics.md#overfitting-and-underfitting) <b>a</b>nd [<b>catast</b>rophic <b>forge</b>tting](00-ml-basics.md#catastrophic-forgetting).
+- **2.2.6** <b>Comb</b>ine <b>mult</b>iple <b>mod</b>els <b>t</b>o <b>impr</b>ove <b>perfor</b>mance <b>o</b>r <b>red</b>uce <b>co</b>st.
+- **2.2.7** <b>Adj</b>ust <b>fundam</b>ental [<b>hyperpar</b>ameters](00-ml-basics.md#hyperparameters-vs-parameters) (<b>epo</b>chs, <b>ste</b>ps, [<b>bat</b>ch <b>si</b>ze](00-ml-basics.md#epoch-batch-step-and-learning-rate)).
+- **2.2.8** 🆕 <b>App</b>ly <b>customi</b>zation <b>techn</b>iques <b>f</b>or AI (<b>ta</b>sk-<b>spec</b>ific [<b>pro</b>mpt <b>engine</b>ering](00-ml-basics.md#prompt-engineering), <b>fi</b>ne-<b>tun</b>ing).
+- **2.2.9** 🆕 <b>Opti</b>mize <b>retri</b>eval <b>compo</b>nents <b>a</b>nd <b>embed</b>ding <b>mod</b>els.
 
 ### Task 2.3: Analyze and evaluate ML and AI performance
-- **2.3.1** Run [reproducible](00-ml-basics.md#experiment-tracking) experiments (MLflow on SageMaker AI, Bedrock evaluations, Bedrock Prompt Management).
-- **2.3.2** Create performance baselines and [drift](00-ml-basics.md#drift) detection.
-- **2.3.3** Compare shadow variants with production variants.
-- **2.3.4** Explain model outputs.
-- **2.3.5** Debug model [convergence](00-ml-basics.md#loss-function-and-gradient-descent) issues.
-- **2.3.6** Apply comprehensive evaluation for traditional ML and GenAI.
-- **2.3.7** 🆕 Implement human evaluation frameworks (human-in-the-loop, text quality assessment).
-- **2.3.8** 🆕 Apply Natural Language Processing (NLP) evaluation metrics (Bilingual Evaluation Understudy [BLEU], [Recall-Oriented Understudy for Gisting Evaluation [ROUGE]](00-ml-basics.md#nlp-and-generation-metrics), BERTScore, semantic similarity).
-- **2.3.9** 🆕 Perform AI evaluation (output assessment, content quality, [bias](00-ml-basics.md#bias-in-data) detection, LLM-as-a-judge).
-- **2.3.10** 🆕 Configure RAG system monitoring including retrieval accuracy.
+- **2.3.1** <b>R</b>un [<b>reprod</b>ucible](00-ml-basics.md#experiment-tracking) <b>experi</b>ments (<b>MLf</b>low <b>o</b>n <b>SageM</b>aker AI, <b>Bedr</b>ock <b>evalua</b>tions, <b>Bedr</b>ock <b>Pro</b>mpt <b>Manag</b>ement).
+- **2.3.2** <b>Cre</b>ate <b>perfor</b>mance <b>basel</b>ines <b>a</b>nd [<b>dri</b>ft](00-ml-basics.md#drift) <b>detec</b>tion.
+- **2.3.3** <b>Comp</b>are <b>sha</b>dow <b>vari</b>ants <b>wi</b>th <b>produ</b>ction <b>vari</b>ants.
+- **2.3.4** <b>Expl</b>ain <b>mod</b>el <b>outp</b>uts.
+- **2.3.5** <b>Deb</b>ug <b>mod</b>el [<b>conver</b>gence](00-ml-basics.md#loss-function-and-gradient-descent) <b>iss</b>ues.
+- **2.3.6** <b>App</b>ly <b>compreh</b>ensive <b>evalu</b>ation <b>f</b>or <b>tradit</b>ional ML <b>a</b>nd <b>Gen</b>AI.
+- **2.3.7** 🆕 <b>Imple</b>ment <b>hum</b>an <b>evalu</b>ation <b>frame</b>works (<b>hum</b>an-<b>i</b>n-<b>t</b>he-<b>lo</b>op, <b>te</b>xt <b>qual</b>ity <b>asses</b>sment).
+- **2.3.8** 🆕 <b>App</b>ly <b>Natu</b>ral <b>Lang</b>uage <b>Proce</b>ssing (NLP) <b>evalu</b>ation <b>metr</b>ics (<b>Bilin</b>gual <b>Evalu</b>ation <b>Under</b>study [BLEU], [<b>Rec</b>all-<b>Orie</b>nted <b>Under</b>study <b>f</b>or <b>Gist</b>ing <b>Evalu</b>ation [ROUGE]](00-ml-basics.md#nlp-and-generation-metrics), <b>BERTS</b>core, <b>sema</b>ntic <b>simil</b>arity).
+- **2.3.9** 🆕 <b>Perf</b>orm AI <b>evalu</b>ation (<b>out</b>put <b>asses</b>sment, <b>cont</b>ent <b>qual</b>ity, [<b>bi</b>as](00-ml-basics.md#bias-in-data) <b>detec</b>tion, LLM-<b>a</b>s-<b>a</b>-<b>jud</b>ge).
+- **2.3.10** 🆕 <b>Confi</b>gure RAG <b>sys</b>tem <b>monit</b>oring <b>inclu</b>ding <b>retri</b>eval <b>accu</b>racy.
 
 ---
 
@@ -60,112 +60,112 @@
 
 ### Build-vs-buy ladder (skill 2.1.4) 🆕 `[also: AIF, AIP]`
 
-| Option | Effort / control | Use when |
+| <b>Opt</b>ion | <b>Eff</b>ort / <b>cont</b>rol | <b>U</b>se <b>wh</b>en |
 |---|---|---|
-| **AWS AI services** (Textract, Rekognition, Comprehend, Transcribe, Translate, Polly, Lex, Personalize) | Lowest effort, least control | Common task matches a service; no ML team; fast time to value |
-| **Foundation models via Amazon Bedrock** (prompting) | Low effort; [serverless](00-ml-basics.md#inference-modes); pay per token | Generative tasks (summarize, chat, extract, classify) with general knowledge |
-| **Bedrock + RAG (Knowledge Bases)** | Low–medium | Answers must use private/current data, with citations |
-| **Bedrock customization** (fine-tune, continued pre-training, distillation) or **SageMaker JumpStart** fine-tuning | Medium | Style/format/domain behavior prompts can't achieve; cost reduction via smaller models |
-| **SageMaker AI built-in algorithms / AutoML (Autopilot, Canvas)** | Medium | Tabular/time series/vision problems with your labeled data |
-| **Custom training (script mode, own containers, HyperPod)** | Highest effort, full control | Novel architectures, special requirements, research, large-scale pre-training |
+| **AWS AI services** (<b>Text</b>ract, <b>Rekogn</b>ition, <b>Compr</b>ehend, <b>Trans</b>cribe, <b>Trans</b>late, <b>Pol</b>ly, <b>L</b>ex, <b>Person</b>alize) | <b>Low</b>est <b>eff</b>ort, <b>lea</b>st <b>cont</b>rol | <b>Com</b>mon <b>ta</b>sk <b>matc</b>hes <b>a</b> <b>serv</b>ice; <b>n</b>o ML <b>te</b>am; <b>fa</b>st <b>ti</b>me <b>t</b>o <b>val</b>ue |
+| **Foundation models via Amazon Bedrock** (<b>promp</b>ting) | <b>L</b>ow <b>eff</b>ort; [<b>serve</b>rless](00-ml-basics.md#inference-modes); <b>p</b>ay <b>p</b>er <b>tok</b>en | <b>Gener</b>ative <b>tas</b>ks (<b>summa</b>rize, <b>ch</b>at, <b>extr</b>act, <b>clas</b>sify) <b>wi</b>th <b>gene</b>ral <b>knowl</b>edge |
+| **Bedrock + RAG (Knowledge Bases)** | <b>L</b>ow–<b>med</b>ium | <b>Answ</b>ers <b>mu</b>st <b>u</b>se <b>priv</b>ate/<b>curr</b>ent <b>da</b>ta, <b>wi</b>th <b>citat</b>ions |
+| **Bedrock customization** (<b>fi</b>ne-<b>tu</b>ne, <b>conti</b>nued <b>p</b>re-<b>trai</b>ning, <b>distil</b>lation) <b>o</b>r **SageMaker JumpStart** <b>fi</b>ne-<b>tun</b>ing | <b>Med</b>ium | <b>Sty</b>le/<b>for</b>mat/<b>dom</b>ain <b>beha</b>vior <b>prom</b>pts <b>can</b>'t <b>achi</b>eve; <b>co</b>st <b>reduc</b>tion <b>v</b>ia <b>smal</b>ler <b>mod</b>els |
+| **SageMaker AI built-in algorithms / AutoML (Autopilot, Canvas)** | <b>Med</b>ium | <b>Tabu</b>lar/<b>ti</b>me <b>ser</b>ies/<b>vis</b>ion <b>prob</b>lems <b>wi</b>th <b>yo</b>ur <b>labe</b>led <b>da</b>ta |
+| **Custom training (script mode, own containers, HyperPod)** | <b>High</b>est <b>eff</b>ort, <b>fu</b>ll <b>cont</b>rol | <b>Nov</b>el <b>archite</b>ctures, <b>spec</b>ial <b>requir</b>ements, <b>rese</b>arch, <b>lar</b>ge-<b>sca</b>le <b>p</b>re-<b>trai</b>ning |
 
-- **Trade-off factors**: time to market, accuracy needs, data availability ([labels](00-ml-basics.md#features-labels-and-examples)?), customization, explainability/regulation, latency, cost (per request vs per instance-hour), operational burden, data privacy (managed services keep data in your account/Region; Bedrock doesn't train on your data).
-- **Exam triggers:** "extract fields from forms with no ML expertise" → **Textract**. "Chatbot answering from internal policies" → **Bedrock + Knowledge Bases**. "Predict churn from [tabular](00-ml-basics.md#data-types) data quickly with little code" → **SageMaker Canvas/Autopilot** or XGBoost built-in. "Unique [deep learning](00-ml-basics.md#neural-networks-and-deep-learning) architecture" → **script mode/custom container**.
+- **Trade-off factors**: <b>ti</b>me <b>t</b>o <b>mar</b>ket, <b>accu</b>racy <b>nee</b>ds, <b>da</b>ta <b>availa</b>bility ([<b>lab</b>els](00-ml-basics.md#features-labels-and-examples)?), <b>customi</b>zation, <b>explain</b>ability/<b>regul</b>ation, <b>late</b>ncy, <b>co</b>st (<b>p</b>er <b>requ</b>est <b>v</b>s <b>p</b>er <b>inst</b>ance-<b>ho</b>ur), <b>operat</b>ional <b>bur</b>den, <b>da</b>ta <b>priv</b>acy (<b>mana</b>ged <b>serv</b>ices <b>ke</b>ep <b>da</b>ta <b>i</b>n <b>yo</b>ur <b>acco</b>unt/<b>Reg</b>ion; <b>Bedr</b>ock <b>does</b>n't <b>tra</b>in <b>o</b>n <b>yo</b>ur <b>da</b>ta).
+- **Exam triggers:** "<b>extr</b>act <b>fie</b>lds <b>fr</b>om <b>for</b>ms <b>wi</b>th <b>n</b>o ML <b>exper</b>tise" → **Textract**. "<b>Chat</b>bot <b>answe</b>ring <b>fr</b>om <b>inte</b>rnal <b>poli</b>cies" → **Bedrock + Knowledge Bases**. "<b>Pred</b>ict <b>chu</b>rn <b>fr</b>om [<b>tabu</b>lar](00-ml-basics.md#data-types) <b>da</b>ta <b>quic</b>kly <b>wi</b>th <b>lit</b>tle <b>co</b>de" → **SageMaker Canvas/Autopilot** <b>o</b>r <b>XGBo</b>ost <b>bui</b>lt-<b>i</b>n. "<b>Uni</b>que [<b>de</b>ep <b>lear</b>ning](00-ml-basics.md#neural-networks-and-deep-learning) <b>archit</b>ecture" → **script mode/custom container**.
 
 ### Selecting Bedrock foundation models (skill 2.1.1) 🆕 `[also: AIP]`
 
-- **Selection criteria**: **task fit** (text generation, chat, code, summarization, [embeddings](00-ml-basics.md#embeddings-and-vector-databases), image generation, multimodal understanding), **quality** on your task (benchmark with **Bedrock model evaluation**), **[context window](00-ml-basics.md#tokens-and-context-window)** size, **latency** (time to first token, tokens/s; latency-optimized [inference](00-ml-basics.md#machine-learning)), **cost** (input/output token prices; smaller models cheaper), **modalities**, **languages**, **customization support** (which models support fine-tuning/distillation), **Region availability** and cross-Region inference profiles, **throughput quotas**, license/terms, tool use and structured output support, safety.
-- **Model families (examples)**: **Amazon Nova** (Micro text-only fast/cheap; Lite/Pro multimodal; Premier most capable; Canvas images; Reel video; Sonic speech), **Amazon Titan** (embeddings, text, image), **Anthropic Claude** (reasoning, coding, long context), **Meta Llama**, **Mistral**, **Cohere** (Command, Embed, Rerank), **AI21 Jamba**, **DeepSeek**, **OpenAI open-weight** models, **Stability AI** (images), **Bedrock Marketplace** models (deploy on managed endpoints).
-- **Tools**: Bedrock **playgrounds** (compare side by side), **model evaluation jobs** (automatic, human, LLM-as-a-judge), **Intelligent Prompt Routing** (routes each request between models in a family by predicted quality/cost).
-- **Exam triggers:** "cheapest model that meets accuracy for simple [classification](00-ml-basics.md#supervised-unsupervised-self-supervised-and-reinforcement-learning)" → evaluate **smaller models** (e.g., Nova Micro/Lite) with model evaluation. "Need 200K-token documents in one prompt" → long-context model. "Route easy prompts to cheaper model automatically" → **Intelligent Prompt Routing**.
+- **Selection criteria**: **task fit** (<b>te</b>xt <b>gener</b>ation, <b>ch</b>at, <b>co</b>de, <b>summari</b>zation, [<b>embed</b>dings](00-ml-basics.md#embeddings-and-vector-databases), <b>ima</b>ge <b>gener</b>ation, <b>multi</b>modal <b>underst</b>anding), **quality** <b>o</b>n <b>yo</b>ur <b>ta</b>sk (<b>bench</b>mark <b>wi</b>th **Bedrock model evaluation**), **[context window](00-ml-basics.md#tokens-and-context-window)** <b>si</b>ze, **latency** (<b>ti</b>me <b>t</b>o <b>fir</b>st <b>tok</b>en, <b>tok</b>ens/<b>s</b>; <b>late</b>ncy-<b>optim</b>ized [<b>infer</b>ence](00-ml-basics.md#machine-learning)), **cost** (<b>inp</b>ut/<b>out</b>put <b>tok</b>en <b>pri</b>ces; <b>smal</b>ler <b>mod</b>els <b>chea</b>per), **modalities**, **languages**, **customization support** (<b>whi</b>ch <b>mod</b>els <b>supp</b>ort <b>fi</b>ne-<b>tun</b>ing/<b>distil</b>lation), **Region availability** <b>a</b>nd <b>cro</b>ss-<b>Reg</b>ion <b>infer</b>ence <b>prof</b>iles, **throughput quotas**, <b>lice</b>nse/<b>ter</b>ms, <b>to</b>ol <b>u</b>se <b>a</b>nd <b>struc</b>tured <b>out</b>put <b>supp</b>ort, <b>saf</b>ety.
+- **Model families (examples)**: **Amazon Nova** (<b>Mic</b>ro <b>te</b>xt-<b>on</b>ly <b>fa</b>st/<b>che</b>ap; <b>Li</b>te/<b>P</b>ro <b>multi</b>modal; <b>Prem</b>ier <b>mo</b>st <b>capa</b>ble; <b>Can</b>vas <b>ima</b>ges; <b>Re</b>el <b>vid</b>eo; <b>Son</b>ic <b>spe</b>ech), **Amazon Titan** (<b>embed</b>dings, <b>te</b>xt, <b>ima</b>ge), **Anthropic Claude** (<b>reaso</b>ning, <b>cod</b>ing, <b>lo</b>ng <b>cont</b>ext), **Meta Llama**, **Mistral**, **Cohere** (<b>Comm</b>and, <b>Emb</b>ed, <b>Rer</b>ank), **AI21 Jamba**, **DeepSeek**, **OpenAI open-weight** <b>mod</b>els, **Stability AI** (<b>ima</b>ges), **Bedrock Marketplace** <b>mod</b>els (<b>dep</b>loy <b>o</b>n <b>mana</b>ged <b>endpo</b>ints).
+- **Tools**: <b>Bedr</b>ock **playgrounds** (<b>comp</b>are <b>si</b>de <b>b</b>y <b>si</b>de), **model evaluation jobs** (<b>autom</b>atic, <b>hum</b>an, LLM-<b>a</b>s-<b>a</b>-<b>jud</b>ge), **Intelligent Prompt Routing** (<b>rou</b>tes <b>ea</b>ch <b>requ</b>est <b>betw</b>een <b>mod</b>els <b>i</b>n <b>a</b> <b>fam</b>ily <b>b</b>y <b>predi</b>cted <b>qual</b>ity/<b>co</b>st).
+- **Exam triggers:** "<b>chea</b>pest <b>mod</b>el <b>th</b>at <b>mee</b>ts <b>accu</b>racy <b>f</b>or <b>sim</b>ple [<b>classif</b>ication](00-ml-basics.md#supervised-unsupervised-self-supervised-and-reinforcement-learning)" → <b>eval</b>uate **smaller models** (<b>e</b>.g., <b>No</b>va <b>Mic</b>ro/<b>Li</b>te) <b>wi</b>th <b>mod</b>el <b>evalu</b>ation. "<b>Ne</b>ed 200K-<b>tok</b>en <b>docum</b>ents <b>i</b>n <b>o</b>ne <b>pro</b>mpt" → <b>lo</b>ng-<b>cont</b>ext <b>mod</b>el. "<b>Rou</b>te <b>ea</b>sy <b>prom</b>pts <b>t</b>o <b>chea</b>per <b>mod</b>el <b>automat</b>ically" → **Intelligent Prompt Routing**.
 
 ### Fine-tuning strategies for pre-trained FMs (skill 2.1.2) 🆕 `[also: AIP]`
 
-| Strategy | What it changes | When |
+| <b>Stra</b>tegy | <b>Wh</b>at <b>i</b>t <b>chan</b>ges | <b>Wh</b>en |
 |---|---|---|
-| **Prompt engineering / few-shot** | Nothing in the model | First try; quick iteration |
-| **RAG** | Nothing; adds knowledge at runtime | Knowledge changes often; need citations |
-| **Supervised fine-tuning (SFT) / instruction tuning** | Model weights on labeled prompt-response pairs | Consistent style/format, task specialization, shorter prompts |
-| **Parameter-efficient fine-tuning (PEFT: Low-Rank Adaptation [LoRA], Quantized Low-Rank Adaptation [QLoRA], adapters)** | Small added weight matrices; base frozen | Cheaper, faster, less **catastrophic forgetting**; many adapters per base model |
-| **Full fine-tuning** | All weights | Maximum adaptation; expensive; forgetting risk |
-| **Continued pre-training (domain adaptation)** | Weights on unlabeled domain text | New vocabulary/domain knowledge (legal, medical, internal jargon) |
-| **Distillation** | Train a small student on a large teacher's outputs | Lower latency/cost with near-teacher quality on your task |
-| **Preference alignment (Reinforcement Learning from Human Feedback [RLHF], Direct Preference Optimization [DPO]), reinforcement fine-tuning** | Weights using preference/reward signals | Align tone, helpfulness, safety, reasoning to preferences |
+| **Prompt engineering / few-shot** | <b>Noth</b>ing <b>i</b>n <b>t</b>he <b>mod</b>el | <b>Fir</b>st <b>t</b>ry; <b>qui</b>ck <b>itera</b>tion |
+| **RAG** | <b>Noth</b>ing; <b>ad</b>ds <b>knowl</b>edge <b>a</b>t <b>runt</b>ime | <b>Knowl</b>edge <b>chan</b>ges <b>oft</b>en; <b>ne</b>ed <b>citat</b>ions |
+| **Supervised fine-tuning (SFT) / instruction tuning** | <b>Mod</b>el <b>weig</b>hts <b>o</b>n <b>labe</b>led <b>pro</b>mpt-<b>resp</b>onse <b>pai</b>rs | <b>Consi</b>stent <b>sty</b>le/<b>for</b>mat, <b>ta</b>sk <b>special</b>ization, <b>shor</b>ter <b>prom</b>pts |
+| **Parameter-efficient fine-tuning (PEFT: Low-Rank Adaptation [LoRA], Quantized Low-Rank Adaptation [QLoRA], adapters)** | <b>Sma</b>ll <b>add</b>ed <b>wei</b>ght <b>matr</b>ices; <b>ba</b>se <b>fro</b>zen | <b>Chea</b>per, <b>fas</b>ter, <b>le</b>ss **catastrophic forgetting**; <b>ma</b>ny <b>adap</b>ters <b>p</b>er <b>ba</b>se <b>mod</b>el |
+| **Full fine-tuning** | <b>A</b>ll <b>weig</b>hts | <b>Maxi</b>mum <b>adapt</b>ation; <b>expen</b>sive; <b>forge</b>tting <b>ri</b>sk |
+| **Continued pre-training (domain adaptation)** | <b>Weig</b>hts <b>o</b>n <b>unlab</b>eled <b>dom</b>ain <b>te</b>xt | <b>N</b>ew <b>vocab</b>ulary/<b>dom</b>ain <b>knowl</b>edge (<b>leg</b>al, <b>medi</b>cal, <b>inte</b>rnal <b>jar</b>gon) |
+| **Distillation** | <b>Tra</b>in <b>a</b> <b>sma</b>ll <b>stud</b>ent <b>o</b>n <b>a</b> <b>lar</b>ge <b>teach</b>er's <b>outp</b>uts | <b>Low</b>er <b>late</b>ncy/<b>co</b>st <b>wi</b>th <b>ne</b>ar-<b>teac</b>her <b>qual</b>ity <b>o</b>n <b>yo</b>ur <b>ta</b>sk |
+| **Preference alignment (Reinforcement Learning from Human Feedback [RLHF], Direct Preference Optimization [DPO]), reinforcement fine-tuning** | <b>Weig</b>hts <b>usi</b>ng <b>prefe</b>rence/<b>rew</b>ard <b>sign</b>als | <b>Ali</b>gn <b>to</b>ne, <b>helpfu</b>lness, <b>saf</b>ety, <b>reaso</b>ning <b>t</b>o <b>prefer</b>ences |
 
-- **Where**: **Bedrock model customization** (managed jobs; output a custom model → use with **Provisioned Throughput** or on-demand for supported models), **SageMaker JumpStart** (one-click fine-tuning of open models), **SageMaker training jobs/HyperPod** (custom recipes, Nova customization), **Bedrock Custom Model Import** (bring weights fine-tuned elsewhere).
-- **Exam triggers:** "limited budget, preserve general abilities while adapting" → **PEFT/LoRA**. "Model must learn internal terminology from 10 GB of documents" → **continued pre-training**. "Deploy a smaller, cheaper model with similar quality" → **distillation**.
+- **Where**: **Bedrock model customization** (<b>mana</b>ged <b>jo</b>bs; <b>out</b>put <b>a</b> <b>cus</b>tom <b>mod</b>el → <b>u</b>se <b>wi</b>th **Provisioned Throughput** <b>o</b>r <b>o</b>n-<b>dem</b>and <b>f</b>or <b>suppo</b>rted <b>mod</b>els), **SageMaker JumpStart** (<b>o</b>ne-<b>cli</b>ck <b>fi</b>ne-<b>tun</b>ing <b>o</b>f <b>op</b>en <b>mod</b>els), **SageMaker training jobs/HyperPod** (<b>cus</b>tom <b>reci</b>pes, <b>No</b>va <b>customi</b>zation), **Bedrock Custom Model Import** (<b>bri</b>ng <b>weig</b>hts <b>fi</b>ne-<b>tun</b>ed <b>elsew</b>here).
+- **Exam triggers:** "<b>limi</b>ted <b>bud</b>get, <b>pres</b>erve <b>gene</b>ral <b>abili</b>ties <b>whi</b>le <b>adap</b>ting" → **PEFT/LoRA**. "<b>Mod</b>el <b>mu</b>st <b>lea</b>rn <b>inte</b>rnal <b>termin</b>ology <b>fr</b>om 10 GB <b>o</b>f <b>docum</b>ents" → **continued pre-training**. "<b>Dep</b>loy <b>a</b> <b>smal</b>ler, <b>chea</b>per <b>mod</b>el <b>wi</b>th <b>simi</b>lar <b>qual</b>ity" → **distillation**.
 
 ### Comparing ML models, algorithms and solution templates (skill 2.1.3)
 
-- **Interpretability**: linear/logistic regression and decision trees are explainable; tree ensembles explainable with [SHapley Additive exPlanations [SHAP]](00-ml-basics.md#shap); deep nets and Large Language Models (LLMs) least interpretable → regulated decisions (credit) favor interpretable models + Clarify explanations.
-- **Domain-specific performance**: tabular → gradient-boosted trees (XGBoost/LightGBM/CatBoost) usually win; images → Convolutional Neural Networks (CNNs)/vision [transformers](00-ml-basics.md#transformers-and-attention) (Image Classification, Object Detection algorithms, JumpStart vision models); text → transformers/embeddings, BlazingText for fast classification; time series → **DeepAR**, Chronos, Canvas forecasting; anomaly → **Random Cut Forest**, Internet Protocol (IP) Insights (suspicious IP usage); recommendations → **Factorization Machines**, Amazon Personalize; clustering → k-means.
-- **Latency**: small models/trees for real-time; large models need [GPUs](00-ml-basics.md#gpu-accelerators-and-instance-families)/batch; distillation/quantization for speed.
-- **Solution templates**: **SageMaker JumpStart** (pre-trained models + example solutions, one-click deploy/fine-tune), **SageMaker Autopilot/Canvas** (AutoML: explores algorithms, produces leaderboard + explainability, notebooks), **SageMaker project templates** ([MLOps](00-ml-basics.md#mlops) Continuous Integration / Continuous Delivery [CI/CD] templates).
-- **Exam triggers:** "must explain individual credit decisions" → interpretable model (+ **Clarify SHAP**). "Highest accuracy on tabular churn data" → **XGBoost**. "Forecast demand for thousands of related products" → **DeepAR**. "Detect anomalies in streaming metrics" → **Random Cut Forest**.
+- **Interpretability**: <b>lin</b>ear/<b>logi</b>stic <b>regre</b>ssion <b>a</b>nd <b>deci</b>sion <b>tre</b>es <b>a</b>re <b>explai</b>nable; <b>tr</b>ee <b>ensem</b>bles <b>explai</b>nable <b>wi</b>th [<b>SHap</b>ley <b>Addi</b>tive <b>exPlan</b>ations [SHAP]](00-ml-basics.md#shap); <b>de</b>ep <b>ne</b>ts <b>a</b>nd <b>Lar</b>ge <b>Lang</b>uage <b>Mod</b>els (LLMs) <b>lea</b>st <b>interpr</b>etable → <b>regul</b>ated <b>decis</b>ions (<b>cre</b>dit) <b>fav</b>or <b>interpr</b>etable <b>mod</b>els + <b>Clar</b>ify <b>explan</b>ations.
+- **Domain-specific performance**: <b>tabu</b>lar → <b>grad</b>ient-<b>boos</b>ted <b>tre</b>es (<b>XGBo</b>ost/<b>Ligh</b>tGBM/<b>CatB</b>oost) <b>usua</b>lly <b>w</b>in; <b>ima</b>ges → <b>Convolu</b>tional <b>Neu</b>ral <b>Netw</b>orks (CNNs)/<b>vis</b>ion [<b>transf</b>ormers](00-ml-basics.md#transformers-and-attention) (<b>Ima</b>ge <b>Classif</b>ication, <b>Obj</b>ect <b>Detec</b>tion <b>algor</b>ithms, <b>JumpS</b>tart <b>vis</b>ion <b>mod</b>els); <b>te</b>xt → <b>transf</b>ormers/<b>embed</b>dings, <b>Blazin</b>gText <b>f</b>or <b>fa</b>st <b>classif</b>ication; <b>ti</b>me <b>ser</b>ies → **DeepAR**, <b>Chro</b>nos, <b>Can</b>vas <b>foreca</b>sting; <b>anom</b>aly → **Random Cut Forest**, <b>Inte</b>rnet <b>Prot</b>ocol (IP) <b>Insi</b>ghts (<b>suspi</b>cious IP <b>usa</b>ge); <b>recommen</b>dations → **Factorization Machines**, <b>Ama</b>zon <b>Person</b>alize; <b>clust</b>ering → <b>k</b>-<b>mea</b>ns.
+- **Latency**: <b>sma</b>ll <b>mod</b>els/<b>tre</b>es <b>f</b>or <b>re</b>al-<b>ti</b>me; <b>lar</b>ge <b>mod</b>els <b>ne</b>ed [GPUs](00-ml-basics.md#gpu-accelerators-and-instance-families)/<b>bat</b>ch; <b>distil</b>lation/<b>quanti</b>zation <b>f</b>or <b>spe</b>ed.
+- **Solution templates**: **SageMaker JumpStart** (<b>p</b>re-<b>trai</b>ned <b>mod</b>els + <b>exam</b>ple <b>solut</b>ions, <b>o</b>ne-<b>cli</b>ck <b>dep</b>loy/<b>fi</b>ne-<b>tu</b>ne), **SageMaker Autopilot/Canvas** (<b>Aut</b>oML: <b>expl</b>ores <b>algor</b>ithms, <b>prod</b>uces <b>leader</b>board + <b>explain</b>ability, <b>noteb</b>ooks), **SageMaker project templates** ([<b>MLO</b>ps](00-ml-basics.md#mlops) <b>Conti</b>nuous <b>Integr</b>ation / <b>Conti</b>nuous <b>Deli</b>very [CI/CD] <b>templ</b>ates).
+- **Exam triggers:** "<b>mu</b>st <b>expl</b>ain <b>indiv</b>idual <b>cre</b>dit <b>decis</b>ions" → <b>interpr</b>etable <b>mod</b>el (+ **Clarify SHAP**). "<b>High</b>est <b>accu</b>racy <b>o</b>n <b>tabu</b>lar <b>chu</b>rn <b>da</b>ta" → **XGBoost**. "<b>Fore</b>cast <b>dem</b>and <b>f</b>or <b>thous</b>ands <b>o</b>f <b>rela</b>ted <b>prod</b>ucts" → **DeepAR**. "<b>Det</b>ect <b>anoma</b>lies <b>i</b>n <b>strea</b>ming <b>metr</b>ics" → **Random Cut Forest**.
 
 ### RAG architecture patterns (skill 2.1.5) 🆕 `[also: AIP]`
 
-| Pattern | Description | Use when |
+| <b>Patt</b>ern | <b>Descri</b>ption | <b>U</b>se <b>wh</b>en |
 |---|---|---|
-| **Basic (naive) RAG** | Embed query → vector search top-k → stuff into prompt | Simple Q&A over documents |
-| **Hybrid search RAG** | Combine keyword (BM25) and vector results | Queries with exact terms (product codes, names) + semantics |
-| **RAG with [reranking](00-ml-basics.md#reranking)** | Retrieve more candidates, rerank (Cohere Rerank, Amazon Rerank via Bedrock), keep best | [Precision](00-ml-basics.md#classification-metrics) matters; long noisy corpora |
-| **Query transformation** | Rewrite, expand or **decompose** complex questions into sub-queries; HyDE (hypothetical answer embedding) | Multi-part or vague questions |
-| **Metadata-filtered RAG** | Filter by tenant/date/category before/with vector search | Multi-tenant, access control, freshness |
-| **Hierarchical/parent-child RAG** | Search small [chunks](00-ml-basics.md#chunking), return parent context | Long structured documents |
-| **GraphRAG** | Knowledge graph + vectors (Neptune Analytics with Bedrock Knowledge Bases) | Relationship-heavy questions across entities |
-| **Structured data RAG (text-to-SQL)** | Knowledge Bases generate Structured Query Language (SQL) over Redshift/Glue Data Catalog | Questions over tables/warehouses |
-| **Multimodal RAG** | Index images/charts/audio with multimodal embeddings or parsed descriptions | Visual documents, slides, diagrams |
-| **[Agentic](00-ml-basics.md#ai-agents) RAG** | An agent decides when/where to retrieve, iterates, uses tools | Complex research tasks, multiple sources |
-| **Conversational RAG** | Condense chat history into standalone queries; session memory | Chatbots |
+| **Basic (naive) RAG** | <b>Emb</b>ed <b>que</b>ry → <b>vec</b>tor <b>sea</b>rch <b>t</b>op-<b>k</b> → <b>stu</b>ff <b>in</b>to <b>pro</b>mpt | <b>Sim</b>ple <b>Q</b>&A <b>ov</b>er <b>docum</b>ents |
+| **Hybrid search RAG** | <b>Comb</b>ine <b>keyw</b>ord (BM25) <b>a</b>nd <b>vec</b>tor <b>resu</b>lts | <b>Quer</b>ies <b>wi</b>th <b>exa</b>ct <b>ter</b>ms (<b>prod</b>uct <b>cod</b>es, <b>nam</b>es) + <b>seman</b>tics |
+| **RAG with [reranking](00-ml-basics.md#reranking)** | <b>Retr</b>ieve <b>mo</b>re <b>candi</b>dates, <b>rer</b>ank (<b>Coh</b>ere <b>Rer</b>ank, <b>Ama</b>zon <b>Rer</b>ank <b>v</b>ia <b>Bedr</b>ock), <b>ke</b>ep <b>be</b>st | [<b>Preci</b>sion](00-ml-basics.md#classification-metrics) <b>matt</b>ers; <b>lo</b>ng <b>noi</b>sy <b>corp</b>ora |
+| **Query transformation** | <b>Rewr</b>ite, <b>exp</b>and <b>o</b>r **decompose** <b>comp</b>lex <b>quest</b>ions <b>in</b>to <b>s</b>ub-<b>quer</b>ies; <b>Hy</b>DE (<b>hypoth</b>etical <b>ans</b>wer <b>embed</b>ding) | <b>Mul</b>ti-<b>pa</b>rt <b>o</b>r <b>vag</b>ue <b>quest</b>ions |
+| **Metadata-filtered RAG** | <b>Fil</b>ter <b>b</b>y <b>ten</b>ant/<b>da</b>te/<b>cate</b>gory <b>bef</b>ore/<b>wi</b>th <b>vec</b>tor <b>sea</b>rch | <b>Mul</b>ti-<b>ten</b>ant, <b>acc</b>ess <b>cont</b>rol, <b>fresh</b>ness |
+| **Hierarchical/parent-child RAG** | <b>Sea</b>rch <b>sma</b>ll [<b>chu</b>nks](00-ml-basics.md#chunking), <b>ret</b>urn <b>par</b>ent <b>cont</b>ext | <b>Lo</b>ng <b>struc</b>tured <b>docum</b>ents |
+| **GraphRAG** | <b>Knowl</b>edge <b>gra</b>ph + <b>vect</b>ors (<b>Nept</b>une <b>Analy</b>tics <b>wi</b>th <b>Bedr</b>ock <b>Knowl</b>edge <b>Bas</b>es) | <b>Relati</b>onship-<b>hea</b>vy <b>quest</b>ions <b>acr</b>oss <b>enti</b>ties |
+| **Structured data RAG (text-to-SQL)** | <b>Knowl</b>edge <b>Bas</b>es <b>gene</b>rate <b>Struc</b>tured <b>Que</b>ry <b>Lang</b>uage (SQL) <b>ov</b>er <b>Reds</b>hift/<b>Gl</b>ue <b>Da</b>ta <b>Cata</b>log | <b>Quest</b>ions <b>ov</b>er <b>tab</b>les/<b>wareh</b>ouses |
+| **Multimodal RAG** | <b>Ind</b>ex <b>ima</b>ges/<b>cha</b>rts/<b>aud</b>io <b>wi</b>th <b>multi</b>modal <b>embed</b>dings <b>o</b>r <b>par</b>sed <b>descri</b>ptions | <b>Vis</b>ual <b>docum</b>ents, <b>sli</b>des, <b>diag</b>rams |
+| **[Agentic](00-ml-basics.md#ai-agents) RAG** | <b>A</b>n <b>age</b>nt <b>deci</b>des <b>wh</b>en/<b>whe</b>re <b>t</b>o <b>retr</b>ieve, <b>iter</b>ates, <b>us</b>es <b>too</b>ls | <b>Comp</b>lex <b>rese</b>arch <b>tas</b>ks, <b>mult</b>iple <b>sour</b>ces |
+| **Conversational RAG** | <b>Cond</b>ense <b>ch</b>at <b>hist</b>ory <b>in</b>to <b>stand</b>alone <b>quer</b>ies; <b>sess</b>ion <b>mem</b>ory | <b>Chat</b>bots |
 
-- **Managed implementation**: **Amazon Bedrock Knowledge Bases** (`Retrieve` returns chunks; `RetrieveAndGenerate` returns grounded answer with citations; supports hybrid search for OpenSearch, metadata filtering, reranking, query decomposition, custom/semantic/hierarchical chunking, multimodal parsing, structured data stores, GraphRAG with Neptune).
-- **Exam triggers:** "answers must reflect documents updated daily without retraining" → **RAG**. "Exact part numbers aren't found by semantic search" → **hybrid search**. "Retrieved chunks relevant but in wrong order" → **reranking**. "Questions about relationships between entities across documents" → **GraphRAG**. "Natural-language questions over Redshift tables" → **structured data KB (text-to-SQL)**.
+- **Managed implementation**: **Amazon Bedrock Knowledge Bases** (`Retrieve` <b>retu</b>rns <b>chu</b>nks; `RetrieveAndGenerate` <b>retu</b>rns <b>grou</b>nded <b>ans</b>wer <b>wi</b>th <b>citat</b>ions; <b>supp</b>orts <b>hyb</b>rid <b>sea</b>rch <b>f</b>or <b>OpenS</b>earch, <b>meta</b>data <b>filte</b>ring, <b>reran</b>king, <b>que</b>ry <b>decompo</b>sition, <b>cus</b>tom/<b>sema</b>ntic/<b>hierar</b>chical <b>chun</b>king, <b>multi</b>modal <b>pars</b>ing, <b>struc</b>tured <b>da</b>ta <b>sto</b>res, <b>Grap</b>hRAG <b>wi</b>th <b>Nept</b>une).
+- **Exam triggers:** "<b>answ</b>ers <b>mu</b>st <b>refl</b>ect <b>docum</b>ents <b>upda</b>ted <b>dai</b>ly <b>with</b>out <b>retra</b>ining" → **RAG**. "<b>Exa</b>ct <b>pa</b>rt <b>numb</b>ers <b>are</b>n't <b>fou</b>nd <b>b</b>y <b>sema</b>ntic <b>sea</b>rch" → **hybrid search**. "<b>Retri</b>eved <b>chu</b>nks <b>rele</b>vant <b>b</b>ut <b>i</b>n <b>wro</b>ng <b>ord</b>er" → **reranking**. "<b>Quest</b>ions <b>abo</b>ut <b>relatio</b>nships <b>betw</b>een <b>enti</b>ties <b>acr</b>oss <b>docum</b>ents" → **GraphRAG**. "<b>Natu</b>ral-<b>lang</b>uage <b>quest</b>ions <b>ov</b>er <b>Reds</b>hift <b>tab</b>les" → **structured data KB (text-to-SQL)**.
 
 ### Performance vs training time vs cost (skill 2.1.6)
 
-- **Bigger model/more data/more epochs** → potentially higher accuracy but longer and costlier training; diminishing returns.
-- **Levers**: instance type (Graphics Processing Unit [GPU] for deep learning, Central Processing Unit [CPU] for XGBoost/linear; memory-optimized for large data), **Managed Spot Training** (up to ~90% cheaper; use **checkpoints** to Simple Storage Service [S3] for interruptions; set `max_wait`), distributed training, early stopping, smaller hyperparameter search (Bayesian/Hyperband vs grid), **warm start** tuning, transfer learning (fine-tune pre-trained instead of training from scratch), sample data for experiments, **SageMaker Training Plans** / reserved capacity for large GPU jobs, efficient input modes.
-- **Exam triggers:** "reduce training cost for a fault-tolerant job" → **Managed Spot Training + checkpointing**. "Get good model faster with fewer tuning jobs" → **Bayesian/Hyperband AMT + early stopping**. "Little labeled data" → **transfer learning**.
+- **Bigger model/more data/more epochs** → <b>potent</b>ially <b>hig</b>her <b>accu</b>racy <b>b</b>ut <b>lon</b>ger <b>a</b>nd <b>cost</b>lier <b>trai</b>ning; <b>dimini</b>shing <b>retu</b>rns.
+- **Levers**: <b>inst</b>ance <b>ty</b>pe (<b>Grap</b>hics <b>Proce</b>ssing <b>Un</b>it [GPU] <b>f</b>or <b>de</b>ep <b>lear</b>ning, <b>Cent</b>ral <b>Proce</b>ssing <b>Un</b>it [CPU] <b>f</b>or <b>XGBo</b>ost/<b>lin</b>ear; <b>mem</b>ory-<b>optim</b>ized <b>f</b>or <b>lar</b>ge <b>da</b>ta), **Managed Spot Training** (<b>u</b>p <b>t</b>o ~90% <b>chea</b>per; <b>u</b>se **checkpoints** <b>t</b>o <b>Sim</b>ple <b>Stor</b>age <b>Serv</b>ice [S3] <b>f</b>or <b>interru</b>ptions; <b>s</b>et `max_wait`), <b>distri</b>buted <b>trai</b>ning, <b>ear</b>ly <b>stop</b>ping, <b>smal</b>ler <b>hyperpa</b>rameter <b>sea</b>rch (<b>Baye</b>sian/<b>Hyper</b>band <b>v</b>s <b>gr</b>id), **warm start** <b>tun</b>ing, <b>tran</b>sfer <b>lear</b>ning (<b>fi</b>ne-<b>tu</b>ne <b>p</b>re-<b>trai</b>ned <b>inst</b>ead <b>o</b>f <b>trai</b>ning <b>fr</b>om <b>scra</b>tch), <b>sam</b>ple <b>da</b>ta <b>f</b>or <b>experi</b>ments, **SageMaker Training Plans** / <b>rese</b>rved <b>capa</b>city <b>f</b>or <b>lar</b>ge GPU <b>jo</b>bs, <b>effic</b>ient <b>inp</b>ut <b>mod</b>es.
+- **Exam triggers:** "<b>red</b>uce <b>trai</b>ning <b>co</b>st <b>f</b>or <b>a</b> <b>fau</b>lt-<b>tole</b>rant <b>j</b>ob" → **Managed Spot Training + checkpointing**. "<b>G</b>et <b>go</b>od <b>mod</b>el <b>fas</b>ter <b>wi</b>th <b>few</b>er <b>tun</b>ing <b>jo</b>bs" → **Bayesian/Hyperband AMT + early stopping**. "<b>Lit</b>tle <b>labe</b>led <b>da</b>ta" → **transfer learning**.
 
 ### AI model performance vs latency vs cost (skill 2.1.7) 🆕 `[also: AIP]`
 
-| Lever | Effect |
+| <b>Lev</b>er | <b>Eff</b>ect |
 |---|---|
-| Smaller/faster model (Nova Micro/Lite, Haiku-class), distillation | Lower latency and cost; possible quality loss |
-| Prompt length (shorter prompts, fewer few-shot examples, fewer retrieved chunks) | Fewer input tokens → lower cost/latency |
-| `maxTokens`, concise output instructions | Fewer output tokens (output tokens are pricier) |
-| **Prompt caching** | Reuse long static prefixes → lower latency/cost |
-| **Streaming** | Better perceived latency (time to first token) |
-| **Batch inference** | ~50% cheaper for non-real-time workloads |
-| **Provisioned Throughput** | Guaranteed capacity/latency for steady high volume (commitment) |
-| **Latency-optimized inference** | Faster responses for supported models (premium) |
-| **Cross-Region inference profiles** | Higher throughput/availability |
-| **Intelligent Prompt Routing** | Cheaper model for easy prompts |
-| Semantic caching (cache answers to similar questions) | Avoid repeated inference |
-| Self-hosting on SageMaker (Inferentia/GPU, [quantization](00-ml-basics.md#model-compression)) | Control at steady high volume; operational burden |
+| <b>Smal</b>ler/<b>fas</b>ter <b>mod</b>el (<b>No</b>va <b>Mic</b>ro/<b>Li</b>te, <b>Hai</b>ku-<b>cla</b>ss), <b>distil</b>lation | <b>Low</b>er <b>late</b>ncy <b>a</b>nd <b>co</b>st; <b>poss</b>ible <b>qual</b>ity <b>lo</b>ss |
+| <b>Pro</b>mpt <b>len</b>gth (<b>shor</b>ter <b>prom</b>pts, <b>few</b>er <b>f</b>ew-<b>sh</b>ot <b>exam</b>ples, <b>few</b>er <b>retri</b>eved <b>chu</b>nks) | <b>Few</b>er <b>inp</b>ut <b>tok</b>ens → <b>low</b>er <b>co</b>st/<b>late</b>ncy |
+| `maxTokens`, <b>conc</b>ise <b>out</b>put <b>instru</b>ctions | <b>Few</b>er <b>out</b>put <b>tok</b>ens (<b>out</b>put <b>tok</b>ens <b>a</b>re <b>pric</b>ier) |
+| **Prompt caching** | <b>Reu</b>se <b>lo</b>ng <b>sta</b>tic <b>pref</b>ixes → <b>low</b>er <b>late</b>ncy/<b>co</b>st |
+| **Streaming** | <b>Bet</b>ter <b>perce</b>ived <b>late</b>ncy (<b>ti</b>me <b>t</b>o <b>fir</b>st <b>tok</b>en) |
+| **Batch inference** | ~50% <b>chea</b>per <b>f</b>or <b>n</b>on-<b>re</b>al-<b>ti</b>me <b>workl</b>oads |
+| **Provisioned Throughput** | <b>Guara</b>nteed <b>capa</b>city/<b>late</b>ncy <b>f</b>or <b>ste</b>ady <b>hi</b>gh <b>vol</b>ume (<b>commi</b>tment) |
+| **Latency-optimized inference** | <b>Fas</b>ter <b>respo</b>nses <b>f</b>or <b>suppo</b>rted <b>mod</b>els (<b>prem</b>ium) |
+| **Cross-Region inference profiles** | <b>Hig</b>her <b>throu</b>ghput/<b>availa</b>bility |
+| **Intelligent Prompt Routing** | <b>Chea</b>per <b>mod</b>el <b>f</b>or <b>ea</b>sy <b>prom</b>pts |
+| <b>Sema</b>ntic <b>cach</b>ing (<b>cac</b>he <b>answ</b>ers <b>t</b>o <b>simi</b>lar <b>quest</b>ions) | <b>Avo</b>id <b>repe</b>ated <b>infer</b>ence |
+| <b>Se</b>lf-<b>host</b>ing <b>o</b>n <b>SageM</b>aker (<b>Infer</b>entia/GPU, [<b>quanti</b>zation](00-ml-basics.md#model-compression)) | <b>Cont</b>rol <b>a</b>t <b>ste</b>ady <b>hi</b>gh <b>vol</b>ume; <b>operat</b>ional <b>bur</b>den |
 
-- **Exam triggers:** "reduce cost of a support bot whose prompts share a long system prompt" → **prompt caching**. "Nightly summarization of 1M tickets" → **batch inference**. "Users complain responses feel slow" → **streaming**/smaller model.
+- **Exam triggers:** "<b>red</b>uce <b>co</b>st <b>o</b>f <b>a</b> <b>supp</b>ort <b>b</b>ot <b>who</b>se <b>prom</b>pts <b>sha</b>re <b>a</b> <b>lo</b>ng <b>sys</b>tem <b>pro</b>mpt" → **prompt caching**. "<b>Nigh</b>tly <b>summari</b>zation <b>o</b>f 1M <b>tick</b>ets" → **batch inference**. "<b>Use</b>rs <b>comp</b>lain <b>respo</b>nses <b>fe</b>el <b>sl</b>ow" → **streaming**/<b>smal</b>ler <b>mod</b>el.
 
 ### Applying AWS AI services (skill 2.1.8) `[also: AIF]`
 
-| Service | Business problem |
+| <b>Serv</b>ice | <b>Busi</b>ness <b>prob</b>lem |
 |---|---|
-| **Amazon Textract** | Extract printed/handwritten text, **forms (key-value)**, **tables**, queries ("What is the invoice total?"), **AnalyzeExpense** (invoices/receipts), **AnalyzeID** (IDs), **AnalyzeLending**; sync for single pages, async for multi-page PDFs |
-| **Amazon Rekognition** | Image/video: labels, faces (detect, compare, search collections), celebrities, **text in images**, **content moderation**, Personal Protective Equipment (PPE) detection, **Custom Labels** (train custom image classifiers/detectors with few hundred images), face liveness, streaming video events |
-| **Amazon Comprehend** | NLP: sentiment, entities, key phrases, language, syntax, topics, **Personally Identifiable Information (PII) detection/redaction**, toxicity, **custom classification** and **custom entity recognition**; real-time endpoints or async batch |
-| **Amazon Comprehend Medical** | Medical entities, relationships, Protected Health Information (PHI), ontology linking (International Classification of Diseases, 10th revision [ICD-10], RxNorm, SNOMED) |
-| **Amazon Transcribe** | Speech-to-text: batch/streaming, speaker diarization, **custom vocabulary**/custom language models, PII [redaction](00-ml-basics.md#masking-redaction-and-anonymization), **Call Analytics**, **Transcribe Medical** |
-| **Amazon Translate** | Neural translation; **custom terminology**, parallel data (active custom translation), batch |
-| **Amazon Polly** | Text-to-speech, neural/generative voices, Speech Synthesis Markup Language (SSML), lexicons |
-| **Amazon Lex** | Chatbots/voice bots: intents, slots, fulfillment Lambda; generative AI features |
-| **Amazon Personalize** | Recommendations (user personalization, similar items, personalized ranking, trending), real-time and batch, user segmentation |
-| **Amazon CodeGuru** | Code reviews/security scanning (Reviewer), runtime profiling (Profiler) |
-| **Amazon DevOps Guru** | ML-detected operational anomalies and insights (incl. Relational Database Service [RDS]) |
-| **AWS HealthLake** | Fast Healthcare Interoperability Resources (FHIR) data store with medical NLP |
-| **Kinesis Video Streams** | Video ingestion for ML |
+| **Amazon Textract** | <b>Extr</b>act <b>prin</b>ted/<b>handwr</b>itten <b>te</b>xt, **forms (key-value)**, **tables**, <b>quer</b>ies ("<b>Wh</b>at <b>i</b>s <b>t</b>he <b>invo</b>ice <b>tot</b>al?"), **AnalyzeExpense** (<b>invo</b>ices/<b>rece</b>ipts), **AnalyzeID** (IDs), **AnalyzeLending**; <b>sy</b>nc <b>f</b>or <b>sin</b>gle <b>pag</b>es, <b>asy</b>nc <b>f</b>or <b>mul</b>ti-<b>pa</b>ge PDFs |
+| **Amazon Rekognition** | <b>Ima</b>ge/<b>vid</b>eo: <b>lab</b>els, <b>fac</b>es (<b>det</b>ect, <b>comp</b>are, <b>sea</b>rch <b>collec</b>tions), <b>celebr</b>ities, **text in images**, **content moderation**, <b>Pers</b>onal <b>Prote</b>ctive <b>Equip</b>ment (PPE) <b>detec</b>tion, **Custom Labels** (<b>tra</b>in <b>cus</b>tom <b>ima</b>ge <b>classi</b>fiers/<b>detec</b>tors <b>wi</b>th <b>f</b>ew <b>hund</b>red <b>ima</b>ges), <b>fa</b>ce <b>live</b>ness, <b>strea</b>ming <b>vid</b>eo <b>eve</b>nts |
+| **Amazon Comprehend** | NLP: <b>senti</b>ment, <b>enti</b>ties, <b>k</b>ey <b>phra</b>ses, <b>lang</b>uage, <b>syn</b>tax, <b>top</b>ics, **Personally Identifiable Information (PII) detection/redaction**, <b>toxi</b>city, **custom classification** <b>a</b>nd **custom entity recognition**; <b>re</b>al-<b>ti</b>me <b>endpo</b>ints <b>o</b>r <b>asy</b>nc <b>bat</b>ch |
+| **Amazon Comprehend Medical** | <b>Medi</b>cal <b>enti</b>ties, <b>relatio</b>nships, <b>Prote</b>cted <b>Hea</b>lth <b>Inform</b>ation (PHI), <b>onto</b>logy <b>link</b>ing (<b>Interna</b>tional <b>Classif</b>ication <b>o</b>f <b>Dise</b>ases, 10th <b>revi</b>sion [ICD-10], <b>RxN</b>orm, SNOMED) |
+| **Amazon Transcribe** | <b>Spe</b>ech-<b>t</b>o-<b>te</b>xt: <b>bat</b>ch/<b>strea</b>ming, <b>spea</b>ker <b>diariz</b>ation, **custom vocabulary**/<b>cus</b>tom <b>lang</b>uage <b>mod</b>els, PII [<b>redac</b>tion](00-ml-basics.md#masking-redaction-and-anonymization), **Call Analytics**, **Transcribe Medical** |
+| **Amazon Translate** | <b>Neu</b>ral <b>transl</b>ation; **custom terminology**, <b>para</b>llel <b>da</b>ta (<b>act</b>ive <b>cus</b>tom <b>transl</b>ation), <b>bat</b>ch |
+| **Amazon Polly** | <b>Te</b>xt-<b>t</b>o-<b>spe</b>ech, <b>neu</b>ral/<b>gener</b>ative <b>voi</b>ces, <b>Spe</b>ech <b>Synth</b>esis <b>Mar</b>kup <b>Lang</b>uage (SSML), <b>lexi</b>cons |
+| **Amazon Lex** | <b>Chat</b>bots/<b>voi</b>ce <b>bo</b>ts: <b>inte</b>nts, <b>slo</b>ts, <b>fulfil</b>lment <b>Lam</b>bda; <b>gener</b>ative AI <b>feat</b>ures |
+| **Amazon Personalize** | <b>Recommen</b>dations (<b>us</b>er <b>personal</b>ization, <b>simi</b>lar <b>ite</b>ms, <b>person</b>alized <b>rank</b>ing, <b>tren</b>ding), <b>re</b>al-<b>ti</b>me <b>a</b>nd <b>bat</b>ch, <b>us</b>er <b>segmen</b>tation |
+| **Amazon CodeGuru** | <b>Co</b>de <b>revi</b>ews/<b>secu</b>rity <b>scan</b>ning (<b>Revi</b>ewer), <b>runt</b>ime <b>profi</b>ling (<b>Prof</b>iler) |
+| **Amazon DevOps Guru** | ML-<b>dete</b>cted <b>operat</b>ional <b>anoma</b>lies <b>a</b>nd <b>insi</b>ghts (<b>in</b>cl. <b>Relat</b>ional <b>Data</b>base <b>Serv</b>ice [RDS]) |
+| **AWS HealthLake** | <b>Fa</b>st <b>Healt</b>hcare <b>Interope</b>rability <b>Resou</b>rces (FHIR) <b>da</b>ta <b>sto</b>re <b>wi</b>th <b>medi</b>cal NLP |
+| **Kinesis Video Streams** | <b>Vid</b>eo <b>inges</b>tion <b>f</b>or ML |
 
-- **Exam triggers:** "classify support tickets into our 20 custom categories without building a model" → **Comprehend custom classification**. "Detect our product logos in images with few training images" → **Rekognition Custom Labels**. "Recommendations from user interaction data" → **Personalize**. "Industry-specific terms transcribed wrongly" → **Transcribe custom vocabulary**.
+- **Exam triggers:** "<b>clas</b>sify <b>supp</b>ort <b>tick</b>ets <b>in</b>to <b>o</b>ur 20 <b>cus</b>tom <b>categ</b>ories <b>with</b>out <b>buil</b>ding <b>a</b> <b>mod</b>el" → **Comprehend custom classification**. "<b>Det</b>ect <b>o</b>ur <b>prod</b>uct <b>log</b>os <b>i</b>n <b>ima</b>ges <b>wi</b>th <b>f</b>ew <b>trai</b>ning <b>ima</b>ges" → **Rekognition Custom Labels**. "<b>Recommen</b>dations <b>fr</b>om <b>us</b>er <b>intera</b>ction <b>da</b>ta" → **Personalize**. "<b>Indu</b>stry-<b>spec</b>ific <b>ter</b>ms <b>transc</b>ribed <b>wron</b>gly" → **Transcribe custom vocabulary**.
 
 ---
 
@@ -173,103 +173,103 @@
 
 ### SageMaker AI built-in algorithms and common libraries (skill 2.2.1) `[also: AIF]`
 
-| Algorithm | Type | Notes / inputs |
+| <b>Algor</b>ithm | <b>Ty</b>pe | <b>Not</b>es / <b>inp</b>uts |
 |---|---|---|
-| **XGBoost** | Supervised (classification/regression/ranking) | Gradient-boosted trees; Comma-Separated Values [CSV] (label first, no header), LibSVM, [Parquet](00-ml-basics.md#file-formats), RecordIO; CPU or GPU; hyperparameters `num_round`, `max_depth`, `eta`, `subsample`, `colsample_bytree`, `objective`, `eval_metric`, `scale_pos_weight` |
-| **Linear Learner** | Supervised (binary/multiclass/regression) | Normalizes data; tunes multiple models in parallel; RecordIO/CSV |
-| **K-Nearest Neighbors (k-NN)** | Supervised (classification/regression) | Index-based; dimension reduction option |
-| **Factorization Machines** | Supervised (sparse data) | Recommendations/click prediction; RecordIO-protobuf with Float32 |
-| **DeepAR** | Supervised (time series forecasting) | Recurrent Neural Network (RNN); trains across many related series; probabilistic forecasts; JavaScript Object Notation (JSON) Lines |
-| **Object2Vec** | Embeddings of pairs (sentence, user-item) | |
-| **BlazingText** | Word2Vec embeddings / text classification | Very fast; supervised and unsupervised modes |
-| **Sequence-to-Sequence** | Translation/summarization (legacy) | |
-| **Image Classification**, **Object Detection**, **Semantic Segmentation** | Computer vision | MXNet/TensorFlow variants; GPU; RecordIO or image + augmented manifest; transfer learning |
-| **K-Means** | Unsupervised clustering | Specify `k`; scale features |
-| **Principal Component Analysis (PCA)** | Unsupervised [dimensionality reduction](00-ml-basics.md#feature-selection-and-dimensionality-reduction) | Regular vs randomized mode |
-| **Random Cut Forest (RCF)** | Unsupervised anomaly detection | Anomaly scores; streaming/time series |
-| **IP Insights** | Unsupervised | Learns IP ↔ entity associations; flags anomalous logins |
-| **Latent Dirichlet Allocation (LDA)**, **Neural Topic Model (NTM)** | Unsupervised topic modeling | |
-| **TabTransformer, AutoGluon-Tabular, CatBoost, LightGBM** | Tabular (JumpStart built-ins) | |
+| **XGBoost** | <b>Super</b>vised (<b>classif</b>ication/<b>regre</b>ssion/<b>rank</b>ing) | <b>Grad</b>ient-<b>boos</b>ted <b>tre</b>es; <b>Com</b>ma-<b>Separ</b>ated <b>Val</b>ues [CSV] (<b>lab</b>el <b>fir</b>st, <b>n</b>o <b>hea</b>der), <b>Lib</b>SVM, [<b>Parq</b>uet](00-ml-basics.md#file-formats), <b>Reco</b>rdIO; CPU <b>o</b>r GPU; <b>hyperpar</b>ameters `num_round`, `max_depth`, `eta`, `subsample`, `colsample_bytree`, `objective`, `eval_metric`, `scale_pos_weight` |
+| **Linear Learner** | <b>Super</b>vised (<b>bin</b>ary/<b>multi</b>class/<b>regre</b>ssion) | <b>Norma</b>lizes <b>da</b>ta; <b>tun</b>es <b>mult</b>iple <b>mod</b>els <b>i</b>n <b>para</b>llel; <b>Reco</b>rdIO/CSV |
+| **K-Nearest Neighbors (k-NN)** | <b>Super</b>vised (<b>classif</b>ication/<b>regre</b>ssion) | <b>Ind</b>ex-<b>bas</b>ed; <b>dimen</b>sion <b>reduc</b>tion <b>opt</b>ion |
+| **Factorization Machines** | <b>Super</b>vised (<b>spa</b>rse <b>da</b>ta) | <b>Recommen</b>dations/<b>cli</b>ck <b>predi</b>ction; <b>Reco</b>rdIO-<b>prot</b>obuf <b>wi</b>th Float32 |
+| **DeepAR** | <b>Super</b>vised (<b>ti</b>me <b>ser</b>ies <b>foreca</b>sting) | <b>Recur</b>rent <b>Neu</b>ral <b>Netw</b>ork (RNN); <b>tra</b>ins <b>acr</b>oss <b>ma</b>ny <b>rela</b>ted <b>ser</b>ies; <b>probabi</b>listic <b>forec</b>asts; <b>JavaS</b>cript <b>Obj</b>ect <b>Nota</b>tion (JSON) <b>Lin</b>es |
+| **Object2Vec** | <b>Embed</b>dings <b>o</b>f <b>pai</b>rs (<b>sent</b>ence, <b>us</b>er-<b>it</b>em) | |
+| **BlazingText** | Word2Vec <b>embed</b>dings / <b>te</b>xt <b>classif</b>ication | <b>Ve</b>ry <b>fa</b>st; <b>super</b>vised <b>a</b>nd <b>unsupe</b>rvised <b>mod</b>es |
+| **Sequence-to-Sequence** | <b>Transl</b>ation/<b>summari</b>zation (<b>leg</b>acy) | |
+| **Image Classification**, **Object Detection**, **Semantic Segmentation** | <b>Comp</b>uter <b>vis</b>ion | <b>MXN</b>et/<b>Tenso</b>rFlow <b>vari</b>ants; GPU; <b>Reco</b>rdIO <b>o</b>r <b>ima</b>ge + <b>augme</b>nted <b>mani</b>fest; <b>tran</b>sfer <b>lear</b>ning |
+| **K-Means** | <b>Unsupe</b>rvised <b>clust</b>ering | <b>Spec</b>ify `k`; <b>sca</b>le <b>feat</b>ures |
+| **Principal Component Analysis (PCA)** | <b>Unsupe</b>rvised [<b>dimensi</b>onality <b>reduc</b>tion](00-ml-basics.md#feature-selection-and-dimensionality-reduction) | <b>Regu</b>lar <b>v</b>s <b>rando</b>mized <b>mo</b>de |
+| **Random Cut Forest (RCF)** | <b>Unsupe</b>rvised <b>anom</b>aly <b>detec</b>tion | <b>Anom</b>aly <b>sco</b>res; <b>strea</b>ming/<b>ti</b>me <b>ser</b>ies |
+| **IP Insights** | <b>Unsupe</b>rvised | <b>Lea</b>rns IP ↔ <b>ent</b>ity <b>associ</b>ations; <b>fla</b>gs <b>anoma</b>lous <b>log</b>ins |
+| **Latent Dirichlet Allocation (LDA)**, **Neural Topic Model (NTM)** | <b>Unsupe</b>rvised <b>top</b>ic <b>mode</b>ling | |
+| **TabTransformer, AutoGluon-Tabular, CatBoost, LightGBM** | <b>Tabu</b>lar (<b>JumpS</b>tart <b>bui</b>lt-<b>i</b>ns) | |
 
-- **Common libraries/frameworks** (prebuilt SageMaker containers): **scikit-learn**, **XGBoost**, **PyTorch**, **TensorFlow**, **Hugging Face Transformers**, MXNet (legacy), Spark ML; **Deep Learning Containers**.
-- **Training job anatomy**: algorithm or container image, input channels (`train`, `validation`) from S3/FSx/Elastic File System (EFS), **output path** (model artifact `model.tar.gz` in S3), **instance type/count**, volume size, stopping condition (`MaxRuntimeInSeconds`), hyperparameters, Identity and Access Management (IAM) execution role, Virtual Private Cloud (VPC) config, Spot settings, checkpoints, metrics definitions (regex on logs) → CloudWatch.
-- **Exam triggers:** "built-in algorithm for click-through prediction on sparse data" → **Factorization Machines**. "Detect unusual login IP addresses (IPs)" → **IP Insights**. "Topic discovery" → **LDA/NTM**. "Word embeddings fast" → **BlazingText**.
+- **Common libraries/frameworks** (<b>preb</b>uilt <b>SageM</b>aker <b>conta</b>iners): **scikit-learn**, **XGBoost**, **PyTorch**, **TensorFlow**, **Hugging Face Transformers**, <b>MXN</b>et (<b>leg</b>acy), <b>Spa</b>rk ML; **Deep Learning Containers**.
+- **Training job anatomy**: <b>algor</b>ithm <b>o</b>r <b>conta</b>iner <b>ima</b>ge, <b>inp</b>ut <b>chan</b>nels (`train`, `validation`) <b>fr</b>om S3/<b>F</b>Sx/<b>Elas</b>tic <b>Fi</b>le <b>Sys</b>tem (EFS), **output path** (<b>mod</b>el <b>arti</b>fact `model.tar.gz` <b>i</b>n S3), **instance type/count**, <b>vol</b>ume <b>si</b>ze, <b>stop</b>ping <b>condi</b>tion (`MaxRuntimeInSeconds`), <b>hyperpar</b>ameters, <b>Iden</b>tity <b>a</b>nd <b>Acc</b>ess <b>Manag</b>ement (IAM) <b>execu</b>tion <b>ro</b>le, <b>Virt</b>ual <b>Priv</b>ate <b>Clo</b>ud (VPC) <b>con</b>fig, <b>Sp</b>ot <b>sett</b>ings, <b>checkp</b>oints, <b>metr</b>ics <b>defini</b>tions (<b>reg</b>ex <b>o</b>n <b>lo</b>gs) → <b>Cloud</b>Watch.
+- **Exam triggers:** "<b>bui</b>lt-<b>i</b>n <b>algor</b>ithm <b>f</b>or <b>cli</b>ck-<b>thro</b>ugh <b>predi</b>ction <b>o</b>n <b>spa</b>rse <b>da</b>ta" → **Factorization Machines**. "<b>Det</b>ect <b>unus</b>ual <b>log</b>in IP <b>addre</b>sses (IPs)" → **IP Insights**. "<b>Top</b>ic <b>disco</b>very" → **LDA/NTM**. "<b>Wo</b>rd <b>embed</b>dings <b>fa</b>st" → **BlazingText**.
 
 ### Script mode with supported frameworks (skill 2.2.2)
 
-- **What it is:** bring your own **training script** (e.g., `train.py`) and run it in an **AWS-managed framework container** (PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face) without building a container.
-- **SageMaker Python Software Development Kit (SDK)**: `PyTorch(entry_point="train.py", source_dir="src", role=role, framework_version="2.x", py_version="py3x", instance_type="ml.g5.xlarge", instance_count=1, hyperparameters={...}, distribution={...})` → `.fit({"train": "s3://..."})`; `requirements.txt` in `source_dir` installs extra packages. **ModelTrainer** class (newer SDK) offers a simplified interface.
-- **Inside the container**: hyperparameters arrive as command-line args; environment variables **`SM_CHANNEL_TRAIN`** (local path of the train channel, `/opt/ml/input/data/train`), **`SM_MODEL_DIR`** (`/opt/ml/model`, saved to S3 as `model.tar.gz` at the end), `SM_OUTPUT_DATA_DIR`, `SM_NUM_GPUS`, `SM_HOSTS`, `SM_CURRENT_HOST`; checkpoints in `/opt/ml/checkpoints` synced to S3.
-- **Local mode** (`instance_type="local"`) to debug on your machine/notebook; **warm pools** (`keep_alive_period_in_seconds`) to reuse instances between jobs for fast iteration; **@remote decorator** to run local Python functions as training jobs.
-- **When to bring your own container (BYOC)**: unsupported frameworks/system libraries (custom image in Elastic Container Registry [ECR] implementing `/opt/ml` contract).
-- **Exam triggers:** "reuse existing PyTorch training code with minimal changes" → **script mode**. "Iterate quickly without waiting for instance provisioning" → **warm pools/local mode**.
+- **What it is:** <b>bri</b>ng <b>yo</b>ur <b>o</b>wn **training script** (<b>e</b>.g., `train.py`) <b>a</b>nd <b>r</b>un <b>i</b>t <b>i</b>n <b>a</b>n **AWS-managed framework container** (<b>PyTo</b>rch, <b>Tenso</b>rFlow, <b>sci</b>kit-<b>lea</b>rn, <b>XGBo</b>ost, <b>Hugg</b>ing <b>Fa</b>ce) <b>with</b>out <b>buil</b>ding <b>a</b> <b>conta</b>iner.
+- **SageMaker Python Software Development Kit (SDK)**: `PyTorch(entry_point="train.py", source_dir="src", role=role, framework_version="2.x", py_version="py3x", instance_type="ml.g5.xlarge", instance_count=1, hyperparameters={...}, distribution={...})` → `.fit({"train": "s3://..."})`; `requirements.txt` <b>i</b>n `source_dir` <b>inst</b>alls <b>ext</b>ra <b>pack</b>ages. **ModelTrainer** <b>cla</b>ss (<b>new</b>er SDK) <b>off</b>ers <b>a</b> <b>simpl</b>ified <b>inter</b>face.
+- **Inside the container**: <b>hyperpar</b>ameters <b>arr</b>ive <b>a</b>s <b>comm</b>and-<b>li</b>ne <b>ar</b>gs; <b>enviro</b>nment <b>varia</b>bles **`SM_CHANNEL_TRAIN`** (<b>loc</b>al <b>pa</b>th <b>o</b>f <b>t</b>he <b>tra</b>in <b>chan</b>nel, `/opt/ml/input/data/train`), **`SM_MODEL_DIR`** (`/opt/ml/model`, <b>sav</b>ed <b>t</b>o S3 <b>a</b>s `model.tar.gz` <b>a</b>t <b>t</b>he <b>e</b>nd), `SM_OUTPUT_DATA_DIR`, `SM_NUM_GPUS`, `SM_HOSTS`, `SM_CURRENT_HOST`; <b>checkp</b>oints <b>i</b>n `/opt/ml/checkpoints` <b>syn</b>ced <b>t</b>o S3.
+- **Local mode** (`instance_type="local"`) <b>t</b>o <b>deb</b>ug <b>o</b>n <b>yo</b>ur <b>mach</b>ine/<b>note</b>book; **warm pools** (`keep_alive_period_in_seconds`) <b>t</b>o <b>reu</b>se <b>insta</b>nces <b>betw</b>een <b>jo</b>bs <b>f</b>or <b>fa</b>st <b>itera</b>tion; **@remote decorator** <b>t</b>o <b>r</b>un <b>loc</b>al <b>Pyt</b>hon <b>funct</b>ions <b>a</b>s <b>trai</b>ning <b>jo</b>bs.
+- **When to bring your own container (BYOC)**: <b>unsupp</b>orted <b>frame</b>works/<b>sys</b>tem <b>libra</b>ries (<b>cus</b>tom <b>ima</b>ge <b>i</b>n <b>Elas</b>tic <b>Conta</b>iner <b>Regi</b>stry [ECR] <b>implem</b>enting `/opt/ml` <b>cont</b>ract).
+- **Exam triggers:** "<b>reu</b>se <b>exis</b>ting <b>PyTo</b>rch <b>trai</b>ning <b>co</b>de <b>wi</b>th <b>mini</b>mal <b>chan</b>ges" → **script mode**. "<b>Iter</b>ate <b>quic</b>kly <b>with</b>out <b>wait</b>ing <b>f</b>or <b>inst</b>ance <b>provis</b>ioning" → **warm pools/local mode**.
 
 ### Hyperparameter optimization: SageMaker Automatic Model Tuning (skill 2.2.3)
 
-- **What it is:** runs many training jobs with different hyperparameters to optimize an **objective metric** (e.g., `validation:auc` maximize, `validation:rmse` minimize).
-- **Configuration**: hyperparameter **ranges** (continuous, integer, categorical; **linear vs logarithmic scaling** (log for learning rates spanning orders of magnitude)), objective metric, **max training jobs** and **max parallel jobs**, strategy:
-  - **Bayesian** (default; learns from previous results; fewer parallel jobs → better use of results),
-  - **Random** (fully parallel, simple),
-  - **Grid** (categorical only, exhaustive),
-  - **Hyperband** (multi-fidelity; stops poor configurations early; fastest for deep learning with many epochs).
-- **Early stopping** of underperforming training jobs (`TrainingJobEarlyStoppingType=Auto`), **warm start** (reuse previous tuning results: identical data and algorithm, or transfer learning), **autotune** (SageMaker picks ranges), completion criteria (target objective value, no improvement).
-- **Best practices**: tune a few most impactful hyperparameters, sensible ranges, log scaling for learning rate/regularization, limit parallelism for Bayesian.
-- **Exam triggers:** "find best learning rate between 0.0001 and 0.1" → **logarithmic scaling**. "Reduce tuning cost" → **Bayesian/Hyperband + early stopping + warm start**. "Must run all jobs in parallel quickly" → **random search**.
+- **What it is:** <b>ru</b>ns <b>ma</b>ny <b>trai</b>ning <b>jo</b>bs <b>wi</b>th <b>diffe</b>rent <b>hyperpar</b>ameters <b>t</b>o <b>opti</b>mize <b>a</b>n **objective metric** (<b>e</b>.g., `validation:auc` <b>maxi</b>mize, `validation:rmse` <b>mini</b>mize).
+- **Configuration**: <b>hyperpa</b>rameter **ranges** (<b>conti</b>nuous, <b>inte</b>ger, <b>catego</b>rical; **linear vs logarithmic scaling** (<b>l</b>og <b>f</b>or <b>lear</b>ning <b>rat</b>es <b>span</b>ning <b>ord</b>ers <b>o</b>f <b>magni</b>tude)), <b>objec</b>tive <b>met</b>ric, **max training jobs** <b>a</b>nd **max parallel jobs**, <b>stra</b>tegy:
+  - **Bayesian** (<b>defa</b>ult; <b>lea</b>rns <b>fr</b>om <b>prev</b>ious <b>resu</b>lts; <b>few</b>er <b>para</b>llel <b>jo</b>bs → <b>bet</b>ter <b>u</b>se <b>o</b>f <b>resu</b>lts),
+  - **Random** (<b>ful</b>ly <b>para</b>llel, <b>sim</b>ple),
+  - **Grid** (<b>catego</b>rical <b>on</b>ly, <b>exhau</b>stive),
+  - **Hyperband** (<b>mul</b>ti-<b>fide</b>lity; <b>sto</b>ps <b>po</b>or <b>configu</b>rations <b>ear</b>ly; <b>fast</b>est <b>f</b>or <b>de</b>ep <b>lear</b>ning <b>wi</b>th <b>ma</b>ny <b>epo</b>chs).
+- **Early stopping** <b>o</b>f <b>underper</b>forming <b>trai</b>ning <b>jo</b>bs (`TrainingJobEarlyStoppingType=Auto`), **warm start** (<b>reu</b>se <b>prev</b>ious <b>tun</b>ing <b>resu</b>lts: <b>ident</b>ical <b>da</b>ta <b>a</b>nd <b>algor</b>ithm, <b>o</b>r <b>tran</b>sfer <b>lear</b>ning), **autotune** (<b>SageM</b>aker <b>pic</b>ks <b>ran</b>ges), <b>compl</b>etion <b>crit</b>eria (<b>tar</b>get <b>objec</b>tive <b>val</b>ue, <b>n</b>o <b>improv</b>ement).
+- **Best practices**: <b>tu</b>ne <b>a</b> <b>f</b>ew <b>mo</b>st <b>impac</b>tful <b>hyperpar</b>ameters, <b>sens</b>ible <b>ran</b>ges, <b>l</b>og <b>scal</b>ing <b>f</b>or <b>lear</b>ning <b>ra</b>te/<b>regular</b>ization, <b>lim</b>it <b>parall</b>elism <b>f</b>or <b>Baye</b>sian.
+- **Exam triggers:** "<b>fi</b>nd <b>be</b>st <b>lear</b>ning <b>ra</b>te <b>betw</b>een 0.0001 <b>a</b>nd 0.1" → **logarithmic scaling**. "<b>Red</b>uce <b>tun</b>ing <b>co</b>st" → **Bayesian/Hyperband + early stopping + warm start**. "<b>Mu</b>st <b>r</b>un <b>a</b>ll <b>jo</b>bs <b>i</b>n <b>para</b>llel <b>quic</b>kly" → **random search**.
 
 ### Reducing training time (skill 2.2.4)
 
-- **Early stopping**: stop when [validation](00-ml-basics.md#training-validation-and-test-sets) metric stops improving (framework callbacks; built-in algorithms' early stopping parameters; AMT early stopping).
+- **Early stopping**: <b>st</b>op <b>wh</b>en [<b>valid</b>ation](00-ml-basics.md#training-validation-and-test-sets) <b>met</b>ric <b>sto</b>ps <b>impro</b>ving (<b>frame</b>work <b>callb</b>acks; <b>bui</b>lt-<b>i</b>n <b>algori</b>thms' <b>ear</b>ly <b>stop</b>ping <b>param</b>eters; AMT <b>ear</b>ly <b>stop</b>ping).
 - **Distributed training**:
-  - **Data parallelism**: model replica on each GPU, batches split, gradients all-reduced (**SageMaker distributed data parallel library (SMDDP)**, PyTorch Distributed Data Parallel [DDP], Horovod); scale with large datasets.
-  - **Model parallelism**: split model layers/tensors across Graphics Processing Units [GPUs] (**SageMaker model parallel library (SMP)**, tensor/pipeline parallelism, **Fully Sharded Data Parallel [FSDP]** sharding); for models too big for one GPU.
-  - Configure with `instance_count > 1` and `distribution={"smdistributed": {"dataparallel": {"enabled": True}}}` or `torch_distributed`; use **Elastic Fabric Adapter (EFA)**-enabled instances (p4d/p5, trn1) for fast interconnect.
-  - **SageMaker HyperPod**: persistent, resilient clusters for large-scale Foundation Model (FM) training (automatic node health checks and replacement, checkpoint resume), Slurm or Elastic Kubernetes Service (EKS) orchestration.
-- **Other**: faster input (FastFile/Pipe/FSx for Lustre), right instance (GPU vs CPU), mixed precision (16-bit floating point [FP16]/bfloat16 (brain floating point) [BF16]), larger batch with learning-rate scaling, **heterogeneous clusters** (CPU instances for data loading + GPU for training), profiling with **SageMaker Debugger/Profiler** to find bottlenecks (data loading, CPU-bound, low GPU utilization), Trainium instances, smaller representative samples for experiments.
-- **Exam triggers:** "dataset too large for one GPU's throughput" → **data parallel**. "Model doesn't fit in GPU memory" → **model parallel/FSDP**. "GPU utilization low during training" → data loading bottleneck → faster input mode, more data loader workers, heterogeneous cluster.
+  - **Data parallelism**: <b>mod</b>el <b>repl</b>ica <b>o</b>n <b>ea</b>ch GPU, <b>batc</b>hes <b>spl</b>it, <b>gradi</b>ents <b>a</b>ll-<b>redu</b>ced (**SageMaker distributed data parallel library (SMDDP)**, <b>PyTo</b>rch <b>Distri</b>buted <b>Da</b>ta <b>Para</b>llel [DDP], <b>Horo</b>vod); <b>sca</b>le <b>wi</b>th <b>lar</b>ge <b>data</b>sets.
+  - **Model parallelism**: <b>spl</b>it <b>mod</b>el <b>lay</b>ers/<b>tens</b>ors <b>acr</b>oss <b>Grap</b>hics <b>Proce</b>ssing <b>Uni</b>ts [GPUs] (**SageMaker model parallel library (SMP)**, <b>ten</b>sor/<b>pipe</b>line <b>parall</b>elism, **Fully Sharded Data Parallel [FSDP]** <b>shar</b>ding); <b>f</b>or <b>mod</b>els <b>t</b>oo <b>b</b>ig <b>f</b>or <b>o</b>ne GPU.
+  - <b>Confi</b>gure <b>wi</b>th `instance_count > 1` <b>a</b>nd `distribution={"smdistributed": {"dataparallel": {"enabled": True}}}` <b>o</b>r `torch_distributed`; <b>u</b>se **Elastic Fabric Adapter (EFA)**-<b>enab</b>led <b>insta</b>nces (p4d/p5, trn1) <b>f</b>or <b>fa</b>st <b>interc</b>onnect.
+  - **SageMaker HyperPod**: <b>persi</b>stent, <b>resil</b>ient <b>clus</b>ters <b>f</b>or <b>lar</b>ge-<b>sca</b>le <b>Found</b>ation <b>Mod</b>el (FM) <b>trai</b>ning (<b>autom</b>atic <b>no</b>de <b>hea</b>lth <b>che</b>cks <b>a</b>nd <b>replac</b>ement, <b>check</b>point <b>res</b>ume), <b>Slu</b>rm <b>o</b>r <b>Elas</b>tic <b>Kuber</b>netes <b>Serv</b>ice (EKS) <b>orchest</b>ration.
+- **Other**: <b>fas</b>ter <b>inp</b>ut (<b>Fast</b>File/<b>Pi</b>pe/<b>F</b>Sx <b>f</b>or <b>Lus</b>tre), <b>rig</b>ht <b>inst</b>ance (GPU <b>v</b>s CPU), <b>mix</b>ed <b>preci</b>sion (16-<b>b</b>it <b>floa</b>ting <b>poi</b>nt [FP16]/bfloat16 (<b>bra</b>in <b>floa</b>ting <b>poi</b>nt) [BF16]), <b>lar</b>ger <b>bat</b>ch <b>wi</b>th <b>lear</b>ning-<b>ra</b>te <b>scal</b>ing, **heterogeneous clusters** (CPU <b>insta</b>nces <b>f</b>or <b>da</b>ta <b>load</b>ing + GPU <b>f</b>or <b>trai</b>ning), <b>profi</b>ling <b>wi</b>th **SageMaker Debugger/Profiler** <b>t</b>o <b>fi</b>nd <b>bottle</b>necks (<b>da</b>ta <b>load</b>ing, CPU-<b>bou</b>nd, <b>l</b>ow GPU <b>utiliz</b>ation), <b>Trai</b>nium <b>insta</b>nces, <b>smal</b>ler <b>represe</b>ntative <b>samp</b>les <b>f</b>or <b>experi</b>ments.
+- **Exam triggers:** "<b>data</b>set <b>t</b>oo <b>lar</b>ge <b>f</b>or <b>o</b>ne <b>GPU</b>'s <b>throu</b>ghput" → **data parallel**. "<b>Mod</b>el <b>does</b>n't <b>f</b>it <b>i</b>n GPU <b>mem</b>ory" → **model parallel/FSDP**. "GPU <b>utiliz</b>ation <b>l</b>ow <b>dur</b>ing <b>trai</b>ning" → <b>da</b>ta <b>load</b>ing <b>bottl</b>eneck → <b>fas</b>ter <b>inp</b>ut <b>mo</b>de, <b>mo</b>re <b>da</b>ta <b>loa</b>der <b>work</b>ers, <b>heterog</b>eneous <b>clus</b>ter.
 
 ### Preventing overfitting, underfitting and catastrophic forgetting (skill 2.2.5)
 
-| Problem | Signs | Fixes |
+| <b>Prob</b>lem | <b>Sig</b>ns | <b>Fix</b>es |
 |---|---|---|
-| **Overfitting** | Training loss ↓, validation loss ↑; high train accuracy, low validation | More/augmented data, **[regularization](00-ml-basics.md#regularization)** (L1/L2: `alpha`/`lambda` in XGBoost; weight decay), **dropout**, **early stopping**, simpler model (`max_depth` ↓, fewer layers), feature selection, cross-validation, ensembles ([bagging](00-ml-basics.md#ensembles)) |
-| **Underfitting** | Both losses high | More features/feature engineering, more complex model, train longer, reduce regularization, tune learning rate |
-| **Catastrophic forgetting** (fine-tuning) | Model loses general skills after fine-tuning | **PEFT/LoRA** (freeze base), lower learning rate, fewer epochs, mix general data with domain data (**rehearsal/replay**), regularization toward original weights, evaluate on general benchmarks too |
+| **Overfitting** | <b>Trai</b>ning <b>lo</b>ss ↓, <b>valid</b>ation <b>lo</b>ss ↑; <b>hi</b>gh <b>tra</b>in <b>accu</b>racy, <b>l</b>ow <b>valid</b>ation | <b>Mo</b>re/<b>augme</b>nted <b>da</b>ta, **[regularization](00-ml-basics.md#regularization)** (L1/L2: `alpha`/`lambda` <b>i</b>n <b>XGBo</b>ost; <b>wei</b>ght <b>dec</b>ay), **dropout**, **early stopping**, <b>simp</b>ler <b>mod</b>el (`max_depth` ↓, <b>few</b>er <b>lay</b>ers), <b>feat</b>ure <b>selec</b>tion, <b>cro</b>ss-<b>valid</b>ation, <b>ensem</b>bles ([<b>bagg</b>ing](00-ml-basics.md#ensembles)) |
+| **Underfitting** | <b>Bo</b>th <b>los</b>ses <b>hi</b>gh | <b>Mo</b>re <b>feat</b>ures/<b>feat</b>ure <b>engine</b>ering, <b>mo</b>re <b>comp</b>lex <b>mod</b>el, <b>tra</b>in <b>lon</b>ger, <b>red</b>uce <b>regular</b>ization, <b>tu</b>ne <b>lear</b>ning <b>ra</b>te |
+| **Catastrophic forgetting** (<b>fi</b>ne-<b>tun</b>ing) | <b>Mod</b>el <b>los</b>es <b>gene</b>ral <b>ski</b>lls <b>aft</b>er <b>fi</b>ne-<b>tun</b>ing | **PEFT/LoRA** (<b>fre</b>eze <b>ba</b>se), <b>low</b>er <b>lear</b>ning <b>ra</b>te, <b>few</b>er <b>epo</b>chs, <b>m</b>ix <b>gene</b>ral <b>da</b>ta <b>wi</b>th <b>dom</b>ain <b>da</b>ta (**rehearsal/replay**), <b>regular</b>ization <b>tow</b>ard <b>orig</b>inal <b>weig</b>hts, <b>eval</b>uate <b>o</b>n <b>gene</b>ral <b>bench</b>marks <b>t</b>oo |
 
-- **Exam triggers:** "validation loss rises while training loss falls" → **overfitting** → early stopping/regularization. "Fine-tuned model now fails general questions" → **catastrophic forgetting** → LoRA/mixed data.
+- **Exam triggers:** "<b>valid</b>ation <b>lo</b>ss <b>ris</b>es <b>whi</b>le <b>trai</b>ning <b>lo</b>ss <b>fal</b>ls" → **overfitting** → <b>ear</b>ly <b>stop</b>ping/<b>regular</b>ization. "<b>Fi</b>ne-<b>tun</b>ed <b>mod</b>el <b>n</b>ow <b>fai</b>ls <b>gene</b>ral <b>quest</b>ions" → **catastrophic forgetting** → <b>Lo</b>RA/<b>mix</b>ed <b>da</b>ta.
 
 ### Combining multiple models (skill 2.2.6)
 
-- **Ensembles for accuracy**: **bagging** (random forest; reduces variance), **boosting** (XGBoost; reduces bias), **stacking** (meta-learner over base models; AutoGluon/Autopilot ensembling), **voting/averaging**.
-- **Combining for cost/latency**: **model cascades** (cheap model first, escalate uncertain cases to an expensive model/Large Language Model [LLM] or human), **routing** (Bedrock Intelligent Prompt Routing; classifier routes to specialist models), **distillation** (replace ensemble with one small model), **inference pipelines** (preprocessing + model + postprocessing containers in one endpoint), **multi-model endpoints** to share infrastructure.
-- **Exam triggers:** "improve accuracy beyond any single model" → **stacking/ensemble**. "Send only hard cases to the expensive model" → **cascade/routing**.
+- **Ensembles for accuracy**: **bagging** (<b>ran</b>dom <b>for</b>est; <b>redu</b>ces <b>vari</b>ance), **boosting** (<b>XGBo</b>ost; <b>redu</b>ces <b>bi</b>as), **stacking** (<b>me</b>ta-<b>lear</b>ner <b>ov</b>er <b>ba</b>se <b>mod</b>els; <b>AutoG</b>luon/<b>Autop</b>ilot <b>ensem</b>bling), **voting/averaging**.
+- **Combining for cost/latency**: **model cascades** (<b>che</b>ap <b>mod</b>el <b>fir</b>st, <b>esca</b>late <b>uncer</b>tain <b>cas</b>es <b>t</b>o <b>a</b>n <b>expen</b>sive <b>mod</b>el/<b>Lar</b>ge <b>Lang</b>uage <b>Mod</b>el [LLM] <b>o</b>r <b>hum</b>an), **routing** (<b>Bedr</b>ock <b>Intell</b>igent <b>Pro</b>mpt <b>Rout</b>ing; <b>class</b>ifier <b>rou</b>tes <b>t</b>o <b>speci</b>alist <b>mod</b>els), **distillation** (<b>repl</b>ace <b>ense</b>mble <b>wi</b>th <b>o</b>ne <b>sma</b>ll <b>mod</b>el), **inference pipelines** (<b>preproc</b>essing + <b>mod</b>el + <b>postpro</b>cessing <b>conta</b>iners <b>i</b>n <b>o</b>ne <b>endp</b>oint), **multi-model endpoints** <b>t</b>o <b>sha</b>re <b>infrast</b>ructure.
+- **Exam triggers:** "<b>impr</b>ove <b>accu</b>racy <b>bey</b>ond <b>a</b>ny <b>sin</b>gle <b>mod</b>el" → **stacking/ensemble**. "<b>Se</b>nd <b>on</b>ly <b>ha</b>rd <b>cas</b>es <b>t</b>o <b>t</b>he <b>expen</b>sive <b>mod</b>el" → **cascade/routing**.
 
 ### Fundamental hyperparameters (skill 2.2.7)
 
-| Hyperparameter | Effect |
+| <b>Hyperpa</b>rameter | <b>Eff</b>ect |
 |---|---|
-| **Epochs** | More passes → better fit until overfitting; use early stopping |
-| **Batch size** | Larger = faster per epoch, more memory, smoother but sometimes worse generalization (may need higher learning rate); smaller = noisier updates, regularizing effect, less memory |
-| **Steps/iterations** | Number of weight updates (= epochs × examples ÷ batch size) |
-| **Learning rate** | Too high → loss oscillates/diverges (NaN); too low → slow/stuck; use schedules/warm-up |
-| **Tree depth, number of trees (`num_round`), `eta`, `subsample`** (XGBoost) | Complexity vs overfitting; lower `eta` with more rounds |
-| **Regularization (`alpha`, `lambda`, dropout, weight decay)** | Control overfitting |
+| **Epochs** | <b>Mo</b>re <b>pas</b>ses → <b>bet</b>ter <b>f</b>it <b>unt</b>il <b>overfi</b>tting; <b>u</b>se <b>ear</b>ly <b>stop</b>ping |
+| **Batch size** | <b>Lar</b>ger = <b>fas</b>ter <b>p</b>er <b>epo</b>ch, <b>mo</b>re <b>mem</b>ory, <b>smoo</b>ther <b>b</b>ut <b>somet</b>imes <b>wor</b>se <b>general</b>ization (<b>m</b>ay <b>ne</b>ed <b>hig</b>her <b>lear</b>ning <b>ra</b>te); <b>smal</b>ler = <b>nois</b>ier <b>upda</b>tes, <b>regula</b>rizing <b>eff</b>ect, <b>le</b>ss <b>mem</b>ory |
+| **Steps/iterations** | <b>Num</b>ber <b>o</b>f <b>wei</b>ght <b>upda</b>tes (= <b>epo</b>chs <b>×</b> <b>exam</b>ples <b>÷</b> <b>bat</b>ch <b>si</b>ze) |
+| **Learning rate** | <b>T</b>oo <b>hi</b>gh → <b>lo</b>ss <b>oscil</b>lates/<b>dive</b>rges (<b>N</b>aN); <b>t</b>oo <b>l</b>ow → <b>sl</b>ow/<b>stu</b>ck; <b>u</b>se <b>sched</b>ules/<b>wa</b>rm-<b>u</b>p |
+| **Tree depth, number of trees (`num_round`), `eta`, `subsample`** (<b>XGBo</b>ost) | <b>Compl</b>exity <b>v</b>s <b>overfi</b>tting; <b>low</b>er `eta` <b>wi</b>th <b>mo</b>re <b>rou</b>nds |
+| **Regularization (`alpha`, `lambda`, dropout, weight decay)** | <b>Cont</b>rol <b>overfi</b>tting |
 | **FM fine-tuning (Bedrock)** | `epochCount`, `batchSize`, `learningRate`, `learningRateWarmupSteps` |
 
-- **Exam triggers:** "loss becomes NaN" → **learning rate too high** (or exploding gradients → gradient clipping). "GPU out of memory" → **reduce batch size** (or gradient accumulation, mixed precision).
+- **Exam triggers:** "<b>lo</b>ss <b>beco</b>mes <b>N</b>aN" → **learning rate too high** (<b>o</b>r <b>explo</b>ding <b>gradi</b>ents → <b>grad</b>ient <b>clip</b>ping). "GPU <b>o</b>ut <b>o</b>f <b>mem</b>ory" → **reduce batch size** (<b>o</b>r <b>grad</b>ient <b>accumu</b>lation, <b>mix</b>ed <b>preci</b>sion).
 
 ### Customization techniques for AI solutions (skill 2.2.8) 🆕 `[also: AIP]`
 
-- **Task-specific prompt engineering**: clear instructions and role, **system prompts**, **few-shot examples** representative of the task, **chain-of-thought** or "think step by step" for reasoning, **structured output** (JSON schema, tool use for guaranteed structure), delimiters/XML tags to separate instructions from data, **prompt templates** with variables managed in **Bedrock Prompt Management** (versions, variants, compare), prompt optimization (Bedrock can rewrite prompts for a target model), **prompt chaining** (Bedrock Flows/Step Functions), guardrails.
-- **Fine-tuning** (Task 2.1.2/1.2.9): when prompts are too long/costly or behavior can't be reached by prompting; evaluate before/after.
-- **Decision order**: prompt engineering → RAG → fine-tuning/continued pre-training → distillation for cost.
-- **Exam triggers:** "outputs inconsistent format" → **structured output/tool use + few-shot**. "Keep improving prompts with version history and [A/B](00-ml-basics.md#online-vs-offline-evaluation) comparison" → **Prompt Management**.
+- **Task-specific prompt engineering**: <b>cle</b>ar <b>instru</b>ctions <b>a</b>nd <b>ro</b>le, **system prompts**, **few-shot examples** <b>represe</b>ntative <b>o</b>f <b>t</b>he <b>ta</b>sk, **chain-of-thought** <b>o</b>r "<b>thi</b>nk <b>st</b>ep <b>b</b>y <b>st</b>ep" <b>f</b>or <b>reaso</b>ning, **structured output** (JSON <b>sch</b>ema, <b>to</b>ol <b>u</b>se <b>f</b>or <b>guara</b>nteed <b>struc</b>ture), <b>delim</b>iters/XML <b>ta</b>gs <b>t</b>o <b>sepa</b>rate <b>instru</b>ctions <b>fr</b>om <b>da</b>ta, **prompt templates** <b>wi</b>th <b>varia</b>bles <b>mana</b>ged <b>i</b>n **Bedrock Prompt Management** (<b>vers</b>ions, <b>vari</b>ants, <b>comp</b>are), <b>pro</b>mpt <b>optimi</b>zation (<b>Bedr</b>ock <b>c</b>an <b>rewr</b>ite <b>prom</b>pts <b>f</b>or <b>a</b> <b>tar</b>get <b>mod</b>el), **prompt chaining** (<b>Bedr</b>ock <b>Flo</b>ws/<b>St</b>ep <b>Funct</b>ions), <b>guard</b>rails.
+- **Fine-tuning** (<b>Ta</b>sk 2.1.2/1.2.9): <b>wh</b>en <b>prom</b>pts <b>a</b>re <b>t</b>oo <b>lo</b>ng/<b>cos</b>tly <b>o</b>r <b>beha</b>vior <b>can</b>'t <b>b</b>e <b>reac</b>hed <b>b</b>y <b>promp</b>ting; <b>eval</b>uate <b>bef</b>ore/<b>aft</b>er.
+- **Decision order**: <b>pro</b>mpt <b>engine</b>ering → RAG → <b>fi</b>ne-<b>tun</b>ing/<b>conti</b>nued <b>p</b>re-<b>trai</b>ning → <b>distil</b>lation <b>f</b>or <b>co</b>st.
+- **Exam triggers:** "<b>outp</b>uts <b>incons</b>istent <b>for</b>mat" → **structured output/tool use + few-shot**. "<b>Ke</b>ep <b>impro</b>ving <b>prom</b>pts <b>wi</b>th <b>vers</b>ion <b>hist</b>ory <b>a</b>nd [<b>A</b>/<b>B</b>](00-ml-basics.md#online-vs-offline-evaluation) <b>compa</b>rison" → **Prompt Management**.
 
 ### Optimizing retrieval components and embedding models (skill 2.2.9) 🆕 `[also: AIP]`
 
-- **Retrieval tuning knobs**: **chunk size/overlap/strategy**, **number of results (top-k)**, **hybrid search** (keyword + semantic), **reranking** model, **metadata filtering** (and implicit filtering where the model extracts filters from the query), **query reformulation/decomposition**, similarity threshold, deduping results, **embedding dimension** and **index parameters** (Hierarchical Navigable Small World [HNSW] `ef_search` for recall vs latency), **quantization**.
-- **Embedding model optimization**: choose a model suited to domain/language (benchmark retrieval metrics), **fine-tune embedding models** on domain query–document pairs (SageMaker, sentence-transformers) to improve recall, use instruction/query prefixes required by the model, consistent [normalization](00-ml-basics.md#feature-scaling), re-embed on model change.
-- **Measure**: retrieval **[precision@k](00-ml-basics.md#ranking-and-retrieval-metrics)/recall@k/MRR/NDCG**, Bedrock **Knowledge Base evaluation** ([context relevance](00-ml-basics.md#rag-specific-metrics), coverage), end-to-end answer correctness/faithfulness.
-- **Exam triggers:** "relevant documents rank low" → **reranking**. "Domain jargon retrieved poorly" → **fine-tune embedding model / hybrid search**. "Too much irrelevant context, high token cost" → lower top-k + reranking + smaller chunks.
+- **Retrieval tuning knobs**: **chunk size/overlap/strategy**, **number of results (top-k)**, **hybrid search** (<b>keyw</b>ord + <b>sema</b>ntic), **reranking** <b>mod</b>el, **metadata filtering** (<b>a</b>nd <b>impl</b>icit <b>filte</b>ring <b>whe</b>re <b>t</b>he <b>mod</b>el <b>extr</b>acts <b>filt</b>ers <b>fr</b>om <b>t</b>he <b>que</b>ry), **query reformulation/decomposition**, <b>simil</b>arity <b>thres</b>hold, <b>dedu</b>ping <b>resu</b>lts, **embedding dimension** <b>a</b>nd **index parameters** (<b>Hierar</b>chical <b>Navig</b>able <b>Sma</b>ll <b>Wor</b>ld [HNSW] `ef_search` <b>f</b>or <b>rec</b>all <b>v</b>s <b>late</b>ncy), **quantization**.
+- **Embedding model optimization**: <b>cho</b>ose <b>a</b> <b>mod</b>el <b>sui</b>ted <b>t</b>o <b>dom</b>ain/<b>lang</b>uage (<b>bench</b>mark <b>retri</b>eval <b>metr</b>ics), **fine-tune embedding models** <b>o</b>n <b>dom</b>ain <b>que</b>ry–<b>docu</b>ment <b>pai</b>rs (<b>SageM</b>aker, <b>sent</b>ence-<b>transf</b>ormers) <b>t</b>o <b>impr</b>ove <b>rec</b>all, <b>u</b>se <b>instru</b>ction/<b>que</b>ry <b>pref</b>ixes <b>requ</b>ired <b>b</b>y <b>t</b>he <b>mod</b>el, <b>consi</b>stent [<b>normali</b>zation](00-ml-basics.md#feature-scaling), <b>r</b>e-<b>emb</b>ed <b>o</b>n <b>mod</b>el <b>cha</b>nge.
+- **Measure**: <b>retri</b>eval **[precision@k](00-ml-basics.md#ranking-and-retrieval-metrics)/recall@k/MRR/NDCG**, <b>Bedr</b>ock **Knowledge Base evaluation** ([<b>cont</b>ext <b>relev</b>ance](00-ml-basics.md#rag-specific-metrics), <b>cove</b>rage), <b>e</b>nd-<b>t</b>o-<b>e</b>nd <b>ans</b>wer <b>correc</b>tness/<b>faithf</b>ulness.
+- **Exam triggers:** "<b>rele</b>vant <b>docum</b>ents <b>ra</b>nk <b>l</b>ow" → **reranking**. "<b>Dom</b>ain <b>jar</b>gon <b>retri</b>eved <b>poo</b>rly" → **fine-tune embedding model / hybrid search**. "<b>T</b>oo <b>mu</b>ch <b>irrel</b>evant <b>cont</b>ext, <b>hi</b>gh <b>tok</b>en <b>co</b>st" → <b>low</b>er <b>t</b>op-<b>k</b> + <b>reran</b>king + <b>smal</b>ler <b>chu</b>nks.
 
 ---
 
@@ -277,103 +277,103 @@
 
 ### Reproducible experiments (skill 2.3.1)
 
-- **MLflow on SageMaker AI** (managed MLflow tracking servers, and serverless MLflow apps): log **parameters, metrics, artifacts, code versions, datasets** per run; compare runs in the MLflow User Interface (UI); **MLflow [Model Registry](00-ml-basics.md#model-registry)** synced with **SageMaker Model Registry**; works from Studio notebooks, training jobs and pipelines. (SageMaker Experiments' own tracking is the older option.)
-- **Reproducibility practices**: version data (S3 versioning/dataset snapshots, Feature Store point-in-time), version code (Git), fix **random seeds**, pin framework/container versions, record hyperparameters and instance types, use **SageMaker Pipelines** for repeatable workflows, lineage tracking (**ML Lineage Tracking**) linking data → jobs → models → endpoints.
-- **Amazon Bedrock evaluations**: model evaluation and RAG evaluation jobs with stored configurations and results (repeatable comparisons of models/prompts/knowledge bases).
-- **Amazon Bedrock Prompt Management**: versioned prompts with variables and variants; compare variants side by side; reference prompt versions from apps/Flows for reproducibility.
-- **Exam triggers:** "track and compare hundreds of training runs" → **MLflow on SageMaker**. "Reproduce exactly which data and code produced a model" → **lineage + versioned data/code + pipelines**.
+- **MLflow on SageMaker AI** (<b>mana</b>ged <b>MLf</b>low <b>trac</b>king <b>serv</b>ers, <b>a</b>nd <b>serve</b>rless <b>MLf</b>low <b>ap</b>ps): <b>l</b>og **parameters, metrics, artifacts, code versions, datasets** <b>p</b>er <b>r</b>un; <b>comp</b>are <b>ru</b>ns <b>i</b>n <b>t</b>he <b>MLf</b>low <b>Us</b>er <b>Inter</b>face (UI); **MLflow [Model Registry](00-ml-basics.md#model-registry)** <b>syn</b>ced <b>wi</b>th **SageMaker Model Registry**; <b>wor</b>ks <b>fr</b>om <b>Stu</b>dio <b>noteb</b>ooks, <b>trai</b>ning <b>jo</b>bs <b>a</b>nd <b>pipel</b>ines. (<b>SageM</b>aker <b>Experi</b>ments' <b>o</b>wn <b>trac</b>king <b>i</b>s <b>t</b>he <b>old</b>er <b>opt</b>ion.)
+- **Reproducibility practices**: <b>vers</b>ion <b>da</b>ta (S3 <b>versi</b>oning/<b>data</b>set <b>snaps</b>hots, <b>Feat</b>ure <b>Sto</b>re <b>poi</b>nt-<b>i</b>n-<b>ti</b>me), <b>vers</b>ion <b>co</b>de (<b>G</b>it), <b>f</b>ix **random seeds**, <b>p</b>in <b>frame</b>work/<b>conta</b>iner <b>vers</b>ions, <b>rec</b>ord <b>hyperpar</b>ameters <b>a</b>nd <b>inst</b>ance <b>typ</b>es, <b>u</b>se **SageMaker Pipelines** <b>f</b>or <b>repea</b>table <b>workf</b>lows, <b>line</b>age <b>trac</b>king (**ML Lineage Tracking**) <b>link</b>ing <b>da</b>ta → <b>jo</b>bs → <b>mod</b>els → <b>endpo</b>ints.
+- **Amazon Bedrock evaluations**: <b>mod</b>el <b>evalu</b>ation <b>a</b>nd RAG <b>evalu</b>ation <b>jo</b>bs <b>wi</b>th <b>sto</b>red <b>configu</b>rations <b>a</b>nd <b>resu</b>lts (<b>repea</b>table <b>compar</b>isons <b>o</b>f <b>mod</b>els/<b>prom</b>pts/<b>knowl</b>edge <b>bas</b>es).
+- **Amazon Bedrock Prompt Management**: <b>versi</b>oned <b>prom</b>pts <b>wi</b>th <b>varia</b>bles <b>a</b>nd <b>vari</b>ants; <b>comp</b>are <b>vari</b>ants <b>si</b>de <b>b</b>y <b>si</b>de; <b>refer</b>ence <b>pro</b>mpt <b>vers</b>ions <b>fr</b>om <b>ap</b>ps/<b>Flo</b>ws <b>f</b>or <b>reproduc</b>ibility.
+- **Exam triggers:** "<b>tra</b>ck <b>a</b>nd <b>comp</b>are <b>hund</b>reds <b>o</b>f <b>trai</b>ning <b>ru</b>ns" → **MLflow on SageMaker**. "<b>Repro</b>duce <b>exac</b>tly <b>whi</b>ch <b>da</b>ta <b>a</b>nd <b>co</b>de <b>prod</b>uced <b>a</b> <b>mod</b>el" → **lineage + versioned data/code + pipelines**.
 
 ### Baselines and drift detection (skill 2.3.2)
 
-- **Performance baseline**: metrics of the current production model (and a simple heuristic/previous model) on a fixed evaluation set; new models must beat it.
-- **SageMaker Model Monitor baselines**: run a **baselining job** on the training dataset → `statistics.json` and `constraints.json` (data types, completeness, ranges, distributions); monitoring schedules compare captured production data against them (Domain 4).
-- **Drift detection**: data quality drift, **model quality** drift (needs ground truth labels merged with predictions), **bias drift** and **feature attribution drift** (Clarify); distribution distance metrics (Kolmogorov-Smirnov [KS] test, Population Stability Index [PSI], Kullback-Leibler divergence [KL]/Jensen-Shannon divergence [JS] divergence).
-- **Exam triggers:** "detect when production feature distributions diverge from training" → **Model Monitor data quality baseline + schedule**.
+- **Performance baseline**: <b>metr</b>ics <b>o</b>f <b>t</b>he <b>curr</b>ent <b>produ</b>ction <b>mod</b>el (<b>a</b>nd <b>a</b> <b>sim</b>ple <b>heuri</b>stic/<b>prev</b>ious <b>mod</b>el) <b>o</b>n <b>a</b> <b>fix</b>ed <b>evalu</b>ation <b>s</b>et; <b>n</b>ew <b>mod</b>els <b>mu</b>st <b>be</b>at <b>i</b>t.
+- **SageMaker Model Monitor baselines**: <b>r</b>un <b>a</b> **baselining job** <b>o</b>n <b>t</b>he <b>trai</b>ning <b>data</b>set → `statistics.json` <b>a</b>nd `constraints.json` (<b>da</b>ta <b>typ</b>es, <b>comple</b>teness, <b>ran</b>ges, <b>distrib</b>utions); <b>monit</b>oring <b>sched</b>ules <b>comp</b>are <b>capt</b>ured <b>produ</b>ction <b>da</b>ta <b>agai</b>nst <b>th</b>em (<b>Dom</b>ain 4).
+- **Drift detection**: <b>da</b>ta <b>qual</b>ity <b>dri</b>ft, **model quality** <b>dri</b>ft (<b>nee</b>ds <b>gro</b>und <b>tru</b>th <b>lab</b>els <b>mer</b>ged <b>wi</b>th <b>predic</b>tions), **bias drift** <b>a</b>nd **feature attribution drift** (<b>Clar</b>ify); <b>distri</b>bution <b>dist</b>ance <b>metr</b>ics (<b>Kolmo</b>gorov-<b>Smir</b>nov [KS] <b>te</b>st, <b>Popul</b>ation <b>Stabi</b>lity <b>Ind</b>ex [PSI], <b>Kull</b>back-<b>Leib</b>ler <b>diver</b>gence [KL]/<b>Jen</b>sen-<b>Shan</b>non <b>diver</b>gence [JS] <b>diver</b>gence).
+- **Exam triggers:** "<b>det</b>ect <b>wh</b>en <b>produ</b>ction <b>feat</b>ure <b>distrib</b>utions <b>dive</b>rge <b>fr</b>om <b>trai</b>ning" → **Model Monitor data quality baseline + schedule**.
 
 ### Shadow variants vs production variants (skill 2.3.3)
 
-- **SageMaker shadow testing**: deploy a **shadow variant** next to the **production variant** on the same endpoint; a percentage (up to 100%) of requests is **copied** to the shadow; **only production responses go back to callers**; compare latency, errors and outputs in the console dashboard; promote the shadow when satisfied.
-- **Production variants / A/B testing**: multiple variants behind one endpoint with **traffic weights** (e.g., 90/10) where both serve real users; or target a variant explicitly with `TargetVariant`.
-- **Difference**: shadow = zero user impact, validates operational behavior; A/B = real user impact, measures business outcomes.
-- **Exam triggers:** "validate a new model on live traffic without affecting users" → **shadow test**. "Measure conversion difference between models" → **A/B with production variants**.
+- **SageMaker shadow testing**: <b>dep</b>loy <b>a</b> **shadow variant** <b>ne</b>xt <b>t</b>o <b>t</b>he **production variant** <b>o</b>n <b>t</b>he <b>sa</b>me <b>endp</b>oint; <b>a</b> <b>perce</b>ntage (<b>u</b>p <b>t</b>o 100%) <b>o</b>f <b>requ</b>ests <b>i</b>s **copied** <b>t</b>o <b>t</b>he <b>sha</b>dow; **only production responses go back to callers**; <b>comp</b>are <b>late</b>ncy, <b>err</b>ors <b>a</b>nd <b>outp</b>uts <b>i</b>n <b>t</b>he <b>cons</b>ole <b>dashb</b>oard; <b>prom</b>ote <b>t</b>he <b>sha</b>dow <b>wh</b>en <b>satis</b>fied.
+- **Production variants / A/B testing**: <b>mult</b>iple <b>vari</b>ants <b>beh</b>ind <b>o</b>ne <b>endp</b>oint <b>wi</b>th **traffic weights** (<b>e</b>.g., 90/10) <b>whe</b>re <b>bo</b>th <b>ser</b>ve <b>re</b>al <b>use</b>rs; <b>o</b>r <b>tar</b>get <b>a</b> <b>vari</b>ant <b>expli</b>citly <b>wi</b>th `TargetVariant`.
+- **Difference**: <b>sha</b>dow = <b>ze</b>ro <b>us</b>er <b>imp</b>act, <b>valid</b>ates <b>operat</b>ional <b>beha</b>vior; <b>A</b>/<b>B</b> = <b>re</b>al <b>us</b>er <b>imp</b>act, <b>meas</b>ures <b>busi</b>ness <b>outc</b>omes.
+- **Exam triggers:** "<b>vali</b>date <b>a</b> <b>n</b>ew <b>mod</b>el <b>o</b>n <b>li</b>ve <b>traf</b>fic <b>with</b>out <b>affec</b>ting <b>use</b>rs" → **shadow test**. "<b>Meas</b>ure <b>conve</b>rsion <b>diffe</b>rence <b>betw</b>een <b>mod</b>els" → **A/B with production variants**.
 
 ### Explaining model outputs (skill 2.3.4) `[also: AIF]`
 
-- **SageMaker Clarify explainability**: **SHAP** feature attributions (global feature importance across a dataset, local per prediction), **[partial dependence](00-ml-basics.md#partial-dependence-plots) plots**, explanations for tabular, NLP (token-level) and computer vision (image regions); **online explainability** on real-time endpoints (explanations returned with predictions); **feature attribution drift** monitoring.
-- **Model cards** (SageMaker Model Cards) document intended use, training details, evaluation results, risks.
-- **For LLMs**: citations/attributions from RAG, ask for reasoning (with caution), Bedrock Agents traces, Guardrails trace, contextual grounding checks.
-- **Exam triggers:** "regulator asks why an applicant was denied" → **Clarify SHAP local explanation**. "Which features drive the model overall?" → **global SHAP**.
+- **SageMaker Clarify explainability**: **SHAP** <b>feat</b>ure <b>attrib</b>utions (<b>glo</b>bal <b>feat</b>ure <b>impor</b>tance <b>acr</b>oss <b>a</b> <b>data</b>set, <b>loc</b>al <b>p</b>er <b>predi</b>ction), **[partial dependence](00-ml-basics.md#partial-dependence-plots) plots**, <b>explan</b>ations <b>f</b>or <b>tabu</b>lar, NLP (<b>tok</b>en-<b>lev</b>el) <b>a</b>nd <b>comp</b>uter <b>vis</b>ion (<b>ima</b>ge <b>regi</b>ons); **online explainability** <b>o</b>n <b>re</b>al-<b>ti</b>me <b>endpo</b>ints (<b>explan</b>ations <b>retu</b>rned <b>wi</b>th <b>predic</b>tions); **feature attribution drift** <b>monit</b>oring.
+- **Model cards** (<b>SageM</b>aker <b>Mod</b>el <b>Car</b>ds) <b>docu</b>ment <b>inte</b>nded <b>u</b>se, <b>trai</b>ning <b>deta</b>ils, <b>evalu</b>ation <b>resu</b>lts, <b>ris</b>ks.
+- **For LLMs**: <b>citat</b>ions/<b>attrib</b>utions <b>fr</b>om RAG, <b>a</b>sk <b>f</b>or <b>reaso</b>ning (<b>wi</b>th <b>caut</b>ion), <b>Bedr</b>ock <b>Age</b>nts <b>tra</b>ces, <b>Guard</b>rails <b>tra</b>ce, <b>conte</b>xtual <b>groun</b>ding <b>che</b>cks.
+- **Exam triggers:** "<b>regul</b>ator <b>as</b>ks <b>w</b>hy <b>a</b>n <b>appli</b>cant <b>w</b>as <b>den</b>ied" → **Clarify SHAP local explanation**. "<b>Whi</b>ch <b>feat</b>ures <b>dri</b>ve <b>t</b>he <b>mod</b>el <b>over</b>all?" → **global SHAP**.
 
 ### Debugging convergence issues (skill 2.3.5)
 
-- **SageMaker Debugger**: captures **tensors** (weights, gradients, losses) during training and runs **built-in rules**: `vanishing_gradient`, `exploding_tensor`, `loss_not_decreasing`, `overfit`, `overtraining`, `poor_weight_initialization`, `saturated_activation`, `dead_relu`, `class_imbalance`, `tensor_variance`; rule actions (stop training, notify via Simple Notification Service [SNS]/EventBridge); interactive analysis with `smdebug`. **Profiler/SageMaker Profiler** for system metrics (GPU/CPU utilization, I/O bottlenecks).
-- **Symptoms → fixes**: loss not decreasing (learning rate too low/high, bad initialization, data/labels wrong, features unscaled), loss NaN/exploding (lower learning rate, gradient clipping, check inputs for NaN/inf), vanishing gradients (ReLU, batch norm, residual connections, better init), oscillating loss (lower learning rate, larger batch), plateau (learning rate schedule).
-- **Exam triggers:** "automatically stop training when gradients vanish" → **Debugger built-in rule + action**. "Training slow with low GPU utilization" → **Profiler** → data loading bottleneck.
+- **SageMaker Debugger**: <b>capt</b>ures **tensors** (<b>weig</b>hts, <b>gradi</b>ents, <b>los</b>ses) <b>dur</b>ing <b>trai</b>ning <b>a</b>nd <b>ru</b>ns **built-in rules**: `vanishing_gradient`, `exploding_tensor`, `loss_not_decreasing`, `overfit`, `overtraining`, `poor_weight_initialization`, `saturated_activation`, `dead_relu`, `class_imbalance`, `tensor_variance`; <b>ru</b>le <b>acti</b>ons (<b>st</b>op <b>trai</b>ning, <b>not</b>ify <b>v</b>ia <b>Sim</b>ple <b>Notifi</b>cation <b>Serv</b>ice [SNS]/<b>EventB</b>ridge); <b>intera</b>ctive <b>anal</b>ysis <b>wi</b>th `smdebug`. **Profiler/SageMaker Profiler** <b>f</b>or <b>sys</b>tem <b>metr</b>ics (GPU/CPU <b>utiliz</b>ation, <b>I</b>/<b>O</b> <b>bottle</b>necks).
+- **Symptoms → fixes**: <b>lo</b>ss <b>n</b>ot <b>decre</b>asing (<b>lear</b>ning <b>ra</b>te <b>t</b>oo <b>l</b>ow/<b>hi</b>gh, <b>b</b>ad <b>initial</b>ization, <b>da</b>ta/<b>lab</b>els <b>wro</b>ng, <b>feat</b>ures <b>unsc</b>aled), <b>lo</b>ss <b>N</b>aN/<b>explo</b>ding (<b>low</b>er <b>lear</b>ning <b>ra</b>te, <b>grad</b>ient <b>clip</b>ping, <b>che</b>ck <b>inp</b>uts <b>f</b>or <b>N</b>aN/<b>i</b>nf), <b>vanis</b>hing <b>gradi</b>ents (<b>Re</b>LU, <b>bat</b>ch <b>no</b>rm, <b>resi</b>dual <b>connec</b>tions, <b>bet</b>ter <b>in</b>it), <b>oscill</b>ating <b>lo</b>ss (<b>low</b>er <b>lear</b>ning <b>ra</b>te, <b>lar</b>ger <b>bat</b>ch), <b>plat</b>eau (<b>lear</b>ning <b>ra</b>te <b>sche</b>dule).
+- **Exam triggers:** "<b>automat</b>ically <b>st</b>op <b>trai</b>ning <b>wh</b>en <b>gradi</b>ents <b>van</b>ish" → **Debugger built-in rule + action**. "<b>Trai</b>ning <b>sl</b>ow <b>wi</b>th <b>l</b>ow GPU <b>utiliz</b>ation" → **Profiler** → <b>da</b>ta <b>load</b>ing <b>bottl</b>eneck.
 
 ### Comprehensive evaluation for ML and GenAI (skill 2.3.6)
 
-- **Traditional ML**: hold-out/cross-validation, [confusion matrix](00-ml-basics.md#confusion-matrix), precision/recall/F1/Area Under the Curve [AUC] (classification), Root Mean Squared Error (RMSE)/[Mean Absolute Error [MAE]](00-ml-basics.md#regression-metrics)/R² (regression), business metrics (cost of FP vs FN), per-segment metrics (fairness), calibration, threshold selection, **SageMaker Autopilot/Canvas** reports, **Clarify post-training bias** (Difference in Positive Proportions in Predicted Labels [DPPL], disparate impact, recall/accuracy differences), robustness tests.
-- **GenAI**: task metrics (ROUGE/BLEU/BERTScore/exact match), **Bedrock model evaluation** (automatic tasks: general text generation, summarization, Q&A, classification; dimensions **accuracy, robustness, toxicity**; built-in or custom prompt datasets), **LLM-as-a-judge** (correctness, completeness, faithfulness, helpfulness, harmfulness, refusal), **human evaluation**, RAG evaluation, latency/cost measurements, red-teaming/safety tests.
-- **Exam triggers:** "compare three FMs on our summarization data automatically" → **Bedrock automatic model evaluation (ROUGE etc.) or LLM-as-a-judge**. "Check model accuracy for each demographic group" → **Clarify post-training bias**.
+- **Traditional ML**: <b>ho</b>ld-<b>o</b>ut/<b>cro</b>ss-<b>valid</b>ation, [<b>confu</b>sion <b>mat</b>rix](00-ml-basics.md#confusion-matrix), <b>preci</b>sion/<b>rec</b>all/F1/<b>Ar</b>ea <b>Und</b>er <b>t</b>he <b>Cur</b>ve [AUC] (<b>classif</b>ication), <b>Ro</b>ot <b>Me</b>an <b>Squa</b>red <b>Err</b>or (RMSE)/[<b>Me</b>an <b>Abso</b>lute <b>Err</b>or [MAE]](00-ml-basics.md#regression-metrics)/<b>R</b>² (<b>regre</b>ssion), <b>busi</b>ness <b>metr</b>ics (<b>co</b>st <b>o</b>f FP <b>v</b>s FN), <b>p</b>er-<b>segm</b>ent <b>metr</b>ics (<b>fair</b>ness), <b>calibr</b>ation, <b>thres</b>hold <b>selec</b>tion, **SageMaker Autopilot/Canvas** <b>repo</b>rts, **Clarify post-training bias** (<b>Diffe</b>rence <b>i</b>n <b>Posi</b>tive <b>Propor</b>tions <b>i</b>n <b>Predi</b>cted <b>Lab</b>els [DPPL], <b>dispa</b>rate <b>imp</b>act, <b>rec</b>all/<b>accu</b>racy <b>differ</b>ences), <b>robus</b>tness <b>tes</b>ts.
+- **GenAI**: <b>ta</b>sk <b>metr</b>ics (ROUGE/BLEU/<b>BERTS</b>core/<b>exa</b>ct <b>mat</b>ch), **Bedrock model evaluation** (<b>autom</b>atic <b>tas</b>ks: <b>gene</b>ral <b>te</b>xt <b>gener</b>ation, <b>summari</b>zation, <b>Q</b>&A, <b>classif</b>ication; <b>dimen</b>sions **accuracy, robustness, toxicity**; <b>bui</b>lt-<b>i</b>n <b>o</b>r <b>cus</b>tom <b>pro</b>mpt <b>data</b>sets), **LLM-as-a-judge** (<b>correc</b>tness, <b>comple</b>teness, <b>faithf</b>ulness, <b>helpfu</b>lness, <b>harmfu</b>lness, <b>refu</b>sal), **human evaluation**, RAG <b>evalu</b>ation, <b>late</b>ncy/<b>co</b>st <b>measur</b>ements, <b>r</b>ed-<b>team</b>ing/<b>saf</b>ety <b>tes</b>ts.
+- **Exam triggers:** "<b>comp</b>are <b>thr</b>ee FMs <b>o</b>n <b>o</b>ur <b>summari</b>zation <b>da</b>ta <b>automat</b>ically" → **Bedrock automatic model evaluation (ROUGE etc.) or LLM-as-a-judge**. "<b>Che</b>ck <b>mod</b>el <b>accu</b>racy <b>f</b>or <b>ea</b>ch <b>demogr</b>aphic <b>gro</b>up" → **Clarify post-training bias**.
 
 ### Human evaluation frameworks (skill 2.3.7) 🆕 `[also: AIP]`
 
-- **Bedrock model evaluation with human workers**: your team (**bring your own work team**, private workforce via SageMaker Ground Truth) or **AWS-managed team**; rating methods: thumbs up/down, Likert scales, ordinal ranking, comparison (A vs B); custom metrics (e.g., "brand voice").
-- **Amazon Augmented AI (A2I)**: **human review loops** triggered for low-confidence predictions (built-in for Textract and Rekognition; custom for any model) → human workflow → results to S3.
-- **SageMaker Ground Truth**: [labeling](00-ml-basics.md#labeling)/rating jobs for preference data (RLHF), text generation quality ratings.
-- **Design**: clear rubrics, multiple raters + agreement, blind comparisons, sample representative prompts, combine with automated metrics.
-- **Exam triggers:** "subjective quality (tone, helpfulness) must be judged by people" → **Bedrock human evaluation job**. "Send low-confidence extractions to reviewers" → **A2I**.
+- **Bedrock model evaluation with human workers**: <b>yo</b>ur <b>te</b>am (**bring your own work team**, <b>priv</b>ate <b>workf</b>orce <b>v</b>ia <b>SageM</b>aker <b>Gro</b>und <b>Tru</b>th) <b>o</b>r **AWS-managed team**; <b>rat</b>ing <b>meth</b>ods: <b>thu</b>mbs <b>u</b>p/<b>do</b>wn, <b>Lik</b>ert <b>sca</b>les, <b>ordi</b>nal <b>rank</b>ing, <b>compa</b>rison (<b>A</b> <b>v</b>s <b>B</b>); <b>cus</b>tom <b>metr</b>ics (<b>e</b>.g., "<b>bra</b>nd <b>voi</b>ce").
+- **Amazon Augmented AI (A2I)**: **human review loops** <b>trigg</b>ered <b>f</b>or <b>l</b>ow-<b>confi</b>dence <b>predic</b>tions (<b>bui</b>lt-<b>i</b>n <b>f</b>or <b>Text</b>ract <b>a</b>nd <b>Rekogn</b>ition; <b>cus</b>tom <b>f</b>or <b>a</b>ny <b>mod</b>el) → <b>hum</b>an <b>work</b>flow → <b>resu</b>lts <b>t</b>o S3.
+- **SageMaker Ground Truth**: [<b>labe</b>ling](00-ml-basics.md#labeling)/<b>rat</b>ing <b>jo</b>bs <b>f</b>or <b>prefe</b>rence <b>da</b>ta (RLHF), <b>te</b>xt <b>gener</b>ation <b>qual</b>ity <b>rati</b>ngs.
+- **Design**: <b>cle</b>ar <b>rubr</b>ics, <b>mult</b>iple <b>rat</b>ers + <b>agree</b>ment, <b>bli</b>nd <b>compar</b>isons, <b>sam</b>ple <b>represe</b>ntative <b>prom</b>pts, <b>comb</b>ine <b>wi</b>th <b>autom</b>ated <b>metr</b>ics.
+- **Exam triggers:** "<b>subje</b>ctive <b>qual</b>ity (<b>to</b>ne, <b>helpfu</b>lness) <b>mu</b>st <b>b</b>e <b>jud</b>ged <b>b</b>y <b>peo</b>ple" → **Bedrock human evaluation job**. "<b>Se</b>nd <b>l</b>ow-<b>confi</b>dence <b>extrac</b>tions <b>t</b>o <b>revie</b>wers" → **A2I**.
 
 ### NLP evaluation metrics (skill 2.3.8) 🆕
 
-| Metric | Measures | Best for |
+| <b>Met</b>ric | <b>Meas</b>ures | <b>Be</b>st <b>f</b>or |
 |---|---|---|
-| **BLEU** | n-gram **precision** overlap with references (with brevity penalty) | **Machine translation** |
-| **ROUGE-N / ROUGE-L** | n-gram/longest common subsequence **recall** overlap | **Summarization** |
-| **BERTScore** | Semantic similarity of tokens using contextual embeddings | Paraphrase-tolerant generation quality |
-| **Semantic similarity** (cosine of embeddings) | Meaning closeness | Open-ended answers, retrieval |
-| **Metric for Evaluation of Translation with Explicit ORdering (METEOR)** | Alignment with synonyms/stemming | Translation |
-| **Perplexity** | Language model fit (lower better) | Intrinsic LM quality |
-| **Exact match / F1** | Token overlap with gold answers | Extractive QA |
-| **Accuracy/F1** | Classification outputs | Text classification |
+| **BLEU** | <b>n</b>-<b>gr</b>am **precision** <b>over</b>lap <b>wi</b>th <b>refer</b>ences (<b>wi</b>th <b>brev</b>ity <b>pena</b>lty) | **Machine translation** |
+| **ROUGE-N / ROUGE-L** | <b>n</b>-<b>gr</b>am/<b>long</b>est <b>com</b>mon <b>subseq</b>uence **recall** <b>over</b>lap | **Summarization** |
+| **BERTScore** | <b>Sema</b>ntic <b>simil</b>arity <b>o</b>f <b>tok</b>ens <b>usi</b>ng <b>conte</b>xtual <b>embed</b>dings | <b>Parap</b>hrase-<b>tole</b>rant <b>gener</b>ation <b>qual</b>ity |
+| **Semantic similarity** (<b>cos</b>ine <b>o</b>f <b>embed</b>dings) | <b>Mean</b>ing <b>close</b>ness | <b>Op</b>en-<b>end</b>ed <b>answ</b>ers, <b>retri</b>eval |
+| **Metric for Evaluation of Translation with Explicit ORdering (METEOR)** | <b>Align</b>ment <b>wi</b>th <b>syno</b>nyms/<b>stem</b>ming | <b>Transl</b>ation |
+| **Perplexity** | <b>Lang</b>uage <b>mod</b>el <b>f</b>it (<b>low</b>er <b>bet</b>ter) | <b>Intri</b>nsic LM <b>qual</b>ity |
+| **Exact match / F1** | <b>Tok</b>en <b>over</b>lap <b>wi</b>th <b>go</b>ld <b>answ</b>ers | <b>Extra</b>ctive QA |
+| **Accuracy/F1** | <b>Classif</b>ication <b>outp</b>uts | <b>Te</b>xt <b>classif</b>ication |
 
-- Lexical metrics (BLEU/ROUGE) penalize valid paraphrases → complement with BERTScore/semantic similarity/LLM-as-a-judge/human eval.
-- **Exam triggers:** "evaluate summaries against references" → **ROUGE**. "Evaluate translations" → **BLEU**. "Outputs are paraphrases of references" → **BERTScore/semantic similarity**.
+- <b>Lexi</b>cal <b>metr</b>ics (BLEU/ROUGE) <b>pena</b>lize <b>val</b>id <b>paraph</b>rases → <b>compl</b>ement <b>wi</b>th <b>BERTS</b>core/<b>sema</b>ntic <b>simil</b>arity/LLM-<b>a</b>s-<b>a</b>-<b>jud</b>ge/<b>hum</b>an <b>ev</b>al.
+- **Exam triggers:** "<b>eval</b>uate <b>summa</b>ries <b>agai</b>nst <b>refer</b>ences" → **ROUGE**. "<b>Eval</b>uate <b>transl</b>ations" → **BLEU**. "<b>Outp</b>uts <b>a</b>re <b>paraph</b>rases <b>o</b>f <b>refer</b>ences" → **BERTScore/semantic similarity**.
 
 ### AI evaluation: output assessment, quality, bias, LLM-as-a-judge (skill 2.3.9) 🆕 `[also: AIP]`
 
-- **LLM-as-a-judge**: an evaluator model scores responses against a rubric (correctness, completeness, **faithfulness**, helpfulness, coherence, relevance, harmfulness, stereotyping, refusal); **Bedrock model evaluation with LLM-as-a-judge** (built-in and custom metrics) and **RAG evaluation**; mitigate judge bias (position bias, verbosity bias) with randomization, rubrics, calibration against human labels.
-- **Content quality validation**: format/schema checks, factuality against sources (contextual grounding), toxicity/safety checks (Guardrails, Comprehend toxicity), PII [leakage](00-ml-basics.md#data-leakage) checks.
-- **Bias detection for GenAI**: evaluate outputs across demographic variations of prompts (counterfactual testing), Bedrock evaluation datasets for bias/stereotyping (e.g., BOLD), Clarify **foundation model evaluations** (fmeval library: accuracy, robustness, toxicity, stereotyping).
-- **Exam triggers:** "evaluate thousands of chatbot answers for helpfulness cheaply" → **LLM-as-a-judge**. "Check model for stereotyped outputs" → **Bedrock/Clarify FM evaluation (stereotyping)**.
+- **LLM-as-a-judge**: <b>a</b>n <b>evalu</b>ator <b>mod</b>el <b>sco</b>res <b>respo</b>nses <b>agai</b>nst <b>a</b> <b>rub</b>ric (<b>correc</b>tness, <b>comple</b>teness, **faithfulness**, <b>helpfu</b>lness, <b>coher</b>ence, <b>relev</b>ance, <b>harmfu</b>lness, <b>stereo</b>typing, <b>refu</b>sal); **Bedrock model evaluation with LLM-as-a-judge** (<b>bui</b>lt-<b>i</b>n <b>a</b>nd <b>cus</b>tom <b>metr</b>ics) <b>a</b>nd **RAG evaluation**; <b>miti</b>gate <b>jud</b>ge <b>bi</b>as (<b>posi</b>tion <b>bi</b>as, <b>verbo</b>sity <b>bi</b>as) <b>wi</b>th <b>randomi</b>zation, <b>rubr</b>ics, <b>calibr</b>ation <b>agai</b>nst <b>hum</b>an <b>lab</b>els.
+- **Content quality validation**: <b>for</b>mat/<b>sch</b>ema <b>che</b>cks, <b>factu</b>ality <b>agai</b>nst <b>sour</b>ces (<b>conte</b>xtual <b>groun</b>ding), <b>toxi</b>city/<b>saf</b>ety <b>che</b>cks (<b>Guard</b>rails, <b>Compr</b>ehend <b>toxi</b>city), PII [<b>leak</b>age](00-ml-basics.md#data-leakage) <b>che</b>cks.
+- **Bias detection for GenAI**: <b>eval</b>uate <b>outp</b>uts <b>acr</b>oss <b>demogr</b>aphic <b>varia</b>tions <b>o</b>f <b>prom</b>pts (<b>counter</b>factual <b>test</b>ing), <b>Bedr</b>ock <b>evalu</b>ation <b>data</b>sets <b>f</b>or <b>bi</b>as/<b>stereo</b>typing (<b>e</b>.g., BOLD), <b>Clar</b>ify **foundation model evaluations** (<b>fme</b>val <b>libr</b>ary: <b>accu</b>racy, <b>robus</b>tness, <b>toxi</b>city, <b>stereo</b>typing).
+- **Exam triggers:** "<b>eval</b>uate <b>thous</b>ands <b>o</b>f <b>chat</b>bot <b>answ</b>ers <b>f</b>or <b>helpfu</b>lness <b>chea</b>ply" → **LLM-as-a-judge**. "<b>Che</b>ck <b>mod</b>el <b>f</b>or <b>stereo</b>typed <b>outp</b>uts" → **Bedrock/Clarify FM evaluation (stereotyping)**.
 
 ### RAG system monitoring and retrieval accuracy (skill 2.3.10) 🆕 `[also: AIP]`
 
-- **Bedrock Knowledge Base (RAG) evaluation jobs**: **retrieve-only** (context relevance, context coverage) or **retrieve-and-generate** (correctness, completeness, helpfulness, logical coherence, **faithfulness**, citation precision/coverage, harmfulness) using LLM-as-a-judge, with ground-truth datasets.
-- **Retrieval accuracy metrics**: recall@k, precision@k, Mean Reciprocal Rank (MRR), Normalized Discounted Cumulative Gain (NDCG), hit rate on labeled query→document sets.
-- **Production monitoring**: log queries, retrieved chunk IDs/scores, answers, user feedback (thumbs), "no answer" rates; CloudWatch metrics/dashboards (latency per stage, token usage, retrieval count), **Guardrails contextual grounding** scores, periodic offline evaluation on golden sets, alert on drops; detect stale indexes (sync job status/ingestion failures).
-- **Exam triggers:** "measure whether retrieved chunks are relevant" → **retrieve-only KB evaluation (context relevance)**. "Answers include claims not in sources" → **faithfulness evaluation / contextual grounding check**.
+- **Bedrock Knowledge Base (RAG) evaluation jobs**: **retrieve-only** (<b>cont</b>ext <b>relev</b>ance, <b>cont</b>ext <b>cove</b>rage) <b>o</b>r **retrieve-and-generate** (<b>correc</b>tness, <b>comple</b>teness, <b>helpfu</b>lness, <b>logi</b>cal <b>coher</b>ence, **faithfulness**, <b>cita</b>tion <b>preci</b>sion/<b>cove</b>rage, <b>harmfu</b>lness) <b>usi</b>ng LLM-<b>a</b>s-<b>a</b>-<b>jud</b>ge, <b>wi</b>th <b>gro</b>und-<b>tru</b>th <b>data</b>sets.
+- **Retrieval accuracy metrics**: <b>rec</b>all@k, <b>preci</b>sion@k, <b>Me</b>an <b>Recip</b>rocal <b>Ra</b>nk (MRR), <b>Norma</b>lized <b>Disco</b>unted <b>Cumul</b>ative <b>Ga</b>in (NDCG), <b>h</b>it <b>ra</b>te <b>o</b>n <b>labe</b>led <b>que</b>ry→<b>docu</b>ment <b>se</b>ts.
+- **Production monitoring**: <b>l</b>og <b>quer</b>ies, <b>retri</b>eved <b>chu</b>nk IDs/<b>sco</b>res, <b>answ</b>ers, <b>us</b>er <b>feed</b>back (<b>thu</b>mbs), "<b>n</b>o <b>ans</b>wer" <b>rat</b>es; <b>Cloud</b>Watch <b>metr</b>ics/<b>dashb</b>oards (<b>late</b>ncy <b>p</b>er <b>sta</b>ge, <b>tok</b>en <b>usa</b>ge, <b>retri</b>eval <b>cou</b>nt), **Guardrails contextual grounding** <b>sco</b>res, <b>peri</b>odic <b>offl</b>ine <b>evalu</b>ation <b>o</b>n <b>gol</b>den <b>se</b>ts, <b>ale</b>rt <b>o</b>n <b>dro</b>ps; <b>det</b>ect <b>sta</b>le <b>inde</b>xes (<b>sy</b>nc <b>j</b>ob <b>sta</b>tus/<b>inges</b>tion <b>fail</b>ures).
+- **Exam triggers:** "<b>meas</b>ure <b>whet</b>her <b>retri</b>eved <b>chu</b>nks <b>a</b>re <b>rele</b>vant" → **retrieve-only KB evaluation (context relevance)**. "<b>Answ</b>ers <b>incl</b>ude <b>cla</b>ims <b>n</b>ot <b>i</b>n <b>sour</b>ces" → **faithfulness evaluation / contextual grounding check**.
 
 ---
 
 ## Gotchas and exam traps
 
-- Ladder: AI service → Bedrock prompting → RAG → fine-tuning → custom training.
-- **RAG** for changing knowledge; **fine-tuning** for style/behavior; **continued pre-training** for domain vocabulary; **distillation** for cost.
-- **PEFT/LoRA** reduces cost and catastrophic forgetting.
-- **Hybrid search** for exact terms; **reranking** for ordering.
+- <b>Lad</b>der: AI <b>serv</b>ice → <b>Bedr</b>ock <b>promp</b>ting → RAG → <b>fi</b>ne-<b>tun</b>ing → <b>cus</b>tom <b>trai</b>ning.
+- **RAG** <b>f</b>or <b>chan</b>ging <b>knowl</b>edge; **fine-tuning** <b>f</b>or <b>sty</b>le/<b>beha</b>vior; **continued pre-training** <b>f</b>or <b>dom</b>ain <b>vocab</b>ulary; **distillation** <b>f</b>or <b>co</b>st.
+- **PEFT/LoRA** <b>redu</b>ces <b>co</b>st <b>a</b>nd <b>catast</b>rophic <b>forge</b>tting.
+- **Hybrid search** <b>f</b>or <b>exa</b>ct <b>ter</b>ms; **reranking** <b>f</b>or <b>orde</b>ring.
 - **Spot training needs checkpoints**.
-- **Bayesian** (default, efficient), **random** (parallel), **grid** (categorical), **Hyperband** (early-stops); log scale for learning rates.
-- Data parallel = big data; model parallel = big model.
-- Overfit → regularize/early stop; underfit → more capacity.
-- Loss NaN → learning rate too high; GPU OOM → smaller batch.
-- **Shadow** = copy traffic, no user impact; **A/B** = split real traffic.
-- **Clarify** = bias + SHAP; **Debugger** = tensors/rules; **Profiler** = resource bottlenecks.
-- BLEU = translation (precision), ROUGE = summarization (recall), BERTScore = semantic.
-- `SM_MODEL_DIR` → `/opt/ml/model` → `model.tar.gz` in S3.
+- **Bayesian** (<b>defa</b>ult, <b>effic</b>ient), **random** (<b>para</b>llel), **grid** (<b>catego</b>rical), **Hyperband** (<b>ear</b>ly-<b>sto</b>ps); <b>l</b>og <b>sca</b>le <b>f</b>or <b>lear</b>ning <b>rat</b>es.
+- <b>Da</b>ta <b>para</b>llel = <b>b</b>ig <b>da</b>ta; <b>mod</b>el <b>para</b>llel = <b>b</b>ig <b>mod</b>el.
+- <b>Over</b>fit → <b>regul</b>arize/<b>ear</b>ly <b>st</b>op; <b>unde</b>rfit → <b>mo</b>re <b>capa</b>city.
+- <b>Lo</b>ss <b>N</b>aN → <b>lear</b>ning <b>ra</b>te <b>t</b>oo <b>hi</b>gh; GPU OOM → <b>smal</b>ler <b>bat</b>ch.
+- **Shadow** = <b>co</b>py <b>traf</b>fic, <b>n</b>o <b>us</b>er <b>imp</b>act; **A/B** = <b>spl</b>it <b>re</b>al <b>traf</b>fic.
+- **Clarify** = <b>bi</b>as + SHAP; **Debugger** = <b>tens</b>ors/<b>rul</b>es; **Profiler** = <b>reso</b>urce <b>bottle</b>necks.
+- BLEU = <b>transl</b>ation (<b>preci</b>sion), ROUGE = <b>summari</b>zation (<b>rec</b>all), <b>BERTS</b>core = <b>sema</b>ntic.
+- `SM_MODEL_DIR` → `/opt/ml/model` → `model.tar.gz` <b>i</b>n S3.
 
 ## Quick-recall summary
 
-- **Choose**: build-vs-buy ladder, Bedrock model selection criteria and tools, fine-tuning strategies (SFT, PEFT, continued pre-training, distillation, alignment), algorithm selection by problem/interpretability/latency, RAG patterns, training and inference trade-offs, AI services.
-- **Train**: built-in algorithms, script mode (`SM_*` variables, local mode, warm pools), AMT strategies, distributed training/HyperPod, fit problems and fixes, ensembles/cascades, hyperparameters, prompt engineering and Prompt Management, retrieval/embedding optimization.
-- **Evaluate**: MLflow + lineage, baselines and drift, shadow vs A/B, Clarify explanations, Debugger/Profiler, ML and GenAI evaluation (metrics, Bedrock evaluations, LLM-as-a-judge, human evaluation, A2I), NLP metrics, RAG evaluation and monitoring.
+- **Choose**: <b>bui</b>ld-<b>v</b>s-<b>b</b>uy <b>lad</b>der, <b>Bedr</b>ock <b>mod</b>el <b>selec</b>tion <b>crit</b>eria <b>a</b>nd <b>too</b>ls, <b>fi</b>ne-<b>tun</b>ing <b>strat</b>egies (SFT, PEFT, <b>conti</b>nued <b>p</b>re-<b>trai</b>ning, <b>distil</b>lation, <b>align</b>ment), <b>algor</b>ithm <b>selec</b>tion <b>b</b>y <b>prob</b>lem/<b>interpre</b>tability/<b>late</b>ncy, RAG <b>patt</b>erns, <b>trai</b>ning <b>a</b>nd <b>infer</b>ence <b>tra</b>de-<b>of</b>fs, AI <b>serv</b>ices.
+- **Train**: <b>bui</b>lt-<b>i</b>n <b>algor</b>ithms, <b>scr</b>ipt <b>mo</b>de (`SM_*` <b>varia</b>bles, <b>loc</b>al <b>mo</b>de, <b>wa</b>rm <b>poo</b>ls), AMT <b>strat</b>egies, <b>distri</b>buted <b>trai</b>ning/<b>Hype</b>rPod, <b>f</b>it <b>prob</b>lems <b>a</b>nd <b>fix</b>es, <b>ensem</b>bles/<b>casc</b>ades, <b>hyperpar</b>ameters, <b>pro</b>mpt <b>engine</b>ering <b>a</b>nd <b>Pro</b>mpt <b>Manag</b>ement, <b>retri</b>eval/<b>embed</b>ding <b>optimi</b>zation.
+- **Evaluate**: <b>MLf</b>low + <b>line</b>age, <b>basel</b>ines <b>a</b>nd <b>dri</b>ft, <b>sha</b>dow <b>v</b>s <b>A</b>/<b>B</b>, <b>Clar</b>ify <b>explan</b>ations, <b>Debu</b>gger/<b>Prof</b>iler, ML <b>a</b>nd <b>Gen</b>AI <b>evalu</b>ation (<b>metr</b>ics, <b>Bedr</b>ock <b>evalua</b>tions, LLM-<b>a</b>s-<b>a</b>-<b>jud</b>ge, <b>hum</b>an <b>evalu</b>ation, A2I), NLP <b>metr</b>ics, RAG <b>evalu</b>ation <b>a</b>nd <b>monit</b>oring.

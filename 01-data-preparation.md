@@ -1,56 +1,56 @@
 # Domain 1: Data Preparation for ML and AI (28%)
 
-> 🔰 New to a term? Concepts link to plain-English explanations in [the basics page](00-ml-basics.md) on first mention, and every abbreviation is spelled out on first use and listed in the [glossary](00-abbreviations-glossary.md).
+> 🔰 <b>N</b>ew <b>t</b>o <b>a</b> <b>te</b>rm? <b>Conc</b>epts <b>li</b>nk <b>t</b>o <b>pla</b>in-<b>Engl</b>ish <b>explan</b>ations <b>i</b>n [<b>t</b>he <b>bas</b>ics <b>pa</b>ge](00-ml-basics.md) <b>o</b>n <b>fir</b>st <b>ment</b>ion, <b>a</b>nd <b>eve</b>ry <b>abbrev</b>iation <b>i</b>s <b>spel</b>led <b>o</b>ut <b>o</b>n <b>fir</b>st <b>u</b>se <b>a</b>nd <b>lis</b>ted <b>i</b>n <b>t</b>he [<b>glos</b>sary](00-abbreviations-glossary.md).
 
 > **About 14 of the 50 scored questions. The biggest domain.**
 >
-> Tests whether you can collect and store data (including streams, [multimodal](00-ml-basics.md#foundation-model-and-llm) data and vector stores), transform and engineer [features](00-ml-basics.md#features-labels-and-examples) (including [embeddings](00-ml-basics.md#embeddings-and-vector-databases), text pre-processing, [Retrieval-Augmented Generation [RAG]](00-ml-basics.md#rag) document prep, Personally Identifiable Information [PII] handling, [fine-tuning](00-ml-basics.md#model-customization-options) datasets), and validate quality and manage [bias](00-ml-basics.md#bias-in-data).
+> <b>Tes</b>ts <b>whet</b>her <b>y</b>ou <b>c</b>an <b>coll</b>ect <b>a</b>nd <b>sto</b>re <b>da</b>ta (<b>inclu</b>ding <b>stre</b>ams, [<b>multi</b>modal](00-ml-basics.md#foundation-model-and-llm) <b>da</b>ta <b>a</b>nd <b>vec</b>tor <b>sto</b>res), <b>trans</b>form <b>a</b>nd <b>engi</b>neer [<b>feat</b>ures](00-ml-basics.md#features-labels-and-examples) (<b>inclu</b>ding [<b>embed</b>dings](00-ml-basics.md#embeddings-and-vector-databases), <b>te</b>xt <b>p</b>re-<b>proce</b>ssing, [<b>Retri</b>eval-<b>Augme</b>nted <b>Gener</b>ation [RAG]](00-ml-basics.md#rag) <b>docu</b>ment <b>pr</b>ep, <b>Perso</b>nally <b>Identi</b>fiable <b>Inform</b>ation [PII] <b>hand</b>ling, [<b>fi</b>ne-<b>tun</b>ing](00-ml-basics.md#model-customization-options) <b>data</b>sets), <b>a</b>nd <b>vali</b>date <b>qual</b>ity <b>a</b>nd <b>man</b>age [<b>bi</b>as](00-ml-basics.md#bias-in-data).
 >
-> Tags like `[also: DEA]` mark material you met in another exam. It is still covered in full here.
+> <b>Ta</b>gs <b>li</b>ke `[also: DEA]` <b>ma</b>rk <b>mate</b>rial <b>y</b>ou <b>m</b>et <b>i</b>n <b>anot</b>her <b>ex</b>am. <b>I</b>t <b>i</b>s <b>sti</b>ll <b>cove</b>red <b>i</b>n <b>fu</b>ll <b>he</b>re.
 
 ## Table of contents
 
-- [Exam tasks and skills](#exam-tasks-and-skills)
-- [Task 1.1: Collect and store data](#task-11-collect-and-store-data)
-- [Task 1.2: Transform data and engineer features](#task-12-transform-data-and-engineer-features)
-- [Task 1.3: Validate data quality and manage bias](#task-13-validate-data-quality-and-manage-bias)
-- [Gotchas and exam traps](#gotchas-and-exam-traps)
-- [Quick-recall summary](#quick-recall-summary)
+- [<b>Ex</b>am <b>tas</b>ks <b>a</b>nd <b>ski</b>lls](#exam-tasks-and-skills)
+- [<b>Ta</b>sk 1.1: <b>Coll</b>ect <b>a</b>nd <b>sto</b>re <b>da</b>ta](#task-11-collect-and-store-data)
+- [<b>Ta</b>sk 1.2: <b>Trans</b>form <b>da</b>ta <b>a</b>nd <b>engi</b>neer <b>feat</b>ures](#task-12-transform-data-and-engineer-features)
+- [<b>Ta</b>sk 1.3: <b>Vali</b>date <b>da</b>ta <b>qual</b>ity <b>a</b>nd <b>man</b>age <b>bi</b>as](#task-13-validate-data-quality-and-manage-bias)
+- [<b>Gotc</b>has <b>a</b>nd <b>ex</b>am <b>tra</b>ps](#gotchas-and-exam-traps)
+- [<b>Qui</b>ck-<b>rec</b>all <b>summ</b>ary](#quick-recall-summary)
 
 ## Exam tasks and skills
 
-> Summarized from the official Amazon Web Services (AWS) Certified Machine Learning Engineer – Associate (MLA-C02) exam guide (beta from September 29, 2026). Exact wording: https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html
+> <b>Summa</b>rized <b>fr</b>om <b>t</b>he <b>offi</b>cial <b>Ama</b>zon <b>W</b>eb <b>Serv</b>ices (AWS) <b>Certi</b>fied <b>Mach</b>ine <b>Lear</b>ning <b>Engi</b>neer – <b>Assoc</b>iate (MLA-C02) <b>ex</b>am <b>gui</b>de (<b>be</b>ta <b>fr</b>om <b>Septe</b>mber 29, 2026). <b>Exa</b>ct <b>word</b>ing: https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html
 
 ### Task 1.1: Collect and store data
-- **1.1.1** Extract data from sources (Simple Storage Service [S3], Elastic Block Store [EBS], Elastic File System [EFS], Relational Database Service [RDS], DynamoDB, OpenSearch).
-- **1.1.2** Choose and configure storage by cost, performance, data structure and compliance.
-- **1.1.3** Troubleshoot ingestion/storage capacity and scalability issues.
-- **1.1.4** Ingest streaming data (Kinesis, Apache Flink, Apache Kafka).
-- **1.1.5** Ingest and write appropriate formats (Parquet, JavaScript Object Notation [JSON], Comma-Separated Values [CSV], [Optimized Row Columnar [ORC]](00-ml-basics.md#file-formats)) by access pattern.
-- **1.1.6** Merge data from multiple sources (code, Glue, Spark).
-- **1.1.7** 🆕 Configure scalable vector databases (OpenSearch, RDS with pgvector, S3).
-- **1.1.8** 🆕 Ingest and store diverse data types (text, images, audio).
-- **1.1.9** Ingest data into SageMaker Feature Store.
+- **1.1.1** <b>Extr</b>act <b>da</b>ta <b>fr</b>om <b>sour</b>ces (<b>Sim</b>ple <b>Stor</b>age <b>Serv</b>ice [S3], <b>Elas</b>tic <b>Blo</b>ck <b>Sto</b>re [EBS], <b>Elas</b>tic <b>Fi</b>le <b>Sys</b>tem [EFS], <b>Relat</b>ional <b>Data</b>base <b>Serv</b>ice [RDS], <b>Dyna</b>moDB, <b>OpenS</b>earch).
+- **1.1.2** <b>Cho</b>ose <b>a</b>nd <b>confi</b>gure <b>stor</b>age <b>b</b>y <b>co</b>st, <b>perfor</b>mance, <b>da</b>ta <b>struc</b>ture <b>a</b>nd <b>compl</b>iance.
+- **1.1.3** <b>Troubl</b>eshoot <b>inges</b>tion/<b>stor</b>age <b>capa</b>city <b>a</b>nd <b>scalab</b>ility <b>iss</b>ues.
+- **1.1.4** <b>Ing</b>est <b>strea</b>ming <b>da</b>ta (<b>Kine</b>sis, <b>Apa</b>che <b>Fli</b>nk, <b>Apa</b>che <b>Kaf</b>ka).
+- **1.1.5** <b>Ing</b>est <b>a</b>nd <b>wri</b>te <b>approp</b>riate <b>form</b>ats (<b>Parq</b>uet, <b>JavaS</b>cript <b>Obj</b>ect <b>Nota</b>tion [JSON], <b>Com</b>ma-<b>Separ</b>ated <b>Val</b>ues [CSV], [<b>Optim</b>ized <b>R</b>ow <b>Colu</b>mnar [ORC]](00-ml-basics.md#file-formats)) <b>b</b>y <b>acc</b>ess <b>patt</b>ern.
+- **1.1.6** <b>Mer</b>ge <b>da</b>ta <b>fr</b>om <b>mult</b>iple <b>sour</b>ces (<b>co</b>de, <b>Gl</b>ue, <b>Spa</b>rk).
+- **1.1.7** 🆕 <b>Confi</b>gure <b>scal</b>able <b>vec</b>tor <b>datab</b>ases (<b>OpenS</b>earch, RDS <b>wi</b>th <b>pgve</b>ctor, S3).
+- **1.1.8** 🆕 <b>Ing</b>est <b>a</b>nd <b>sto</b>re <b>dive</b>rse <b>da</b>ta <b>typ</b>es (<b>te</b>xt, <b>ima</b>ges, <b>aud</b>io).
+- **1.1.9** <b>Ing</b>est <b>da</b>ta <b>in</b>to <b>SageM</b>aker <b>Feat</b>ure <b>Sto</b>re.
 
 ### Task 1.2: Perform data transformation, feature engineering and pre-processing
-- **1.2.1** Transform data with Glue, DataBrew, Spark on Elastic MapReduce (EMR), SageMaker Data Wrangler.
-- **1.2.2** Create and manage features (SageMaker Feature Store).
-- **1.2.3** Transform streaming data (Lambda, Spark).
-- **1.2.4** Feature engineering (scaling, [standardization](00-ml-basics.md#feature-scaling), splitting, binning, [log transform](00-ml-basics.md#other-transformations), normalization).
-- **1.2.5** 🆕 Configure and use embedding models for text and image data.
-- **1.2.6** 🆕 Advanced text pre-processing (tokenization, domain-specific [augmentation](00-ml-basics.md#data-augmentation)).
-- **1.2.7** 🆕 Prepare documents for RAG ([chunking](00-ml-basics.md#chunking), metadata extraction).
-- **1.2.8** 🆕 Mask, redact and anonymize data.
-- **1.2.9** 🆕 Prepare data for Foundation Model (FM) fine-tuning, continued pre-training and distillation.
+- **1.2.1** <b>Trans</b>form <b>da</b>ta <b>wi</b>th <b>Gl</b>ue, <b>Data</b>Brew, <b>Spa</b>rk <b>o</b>n <b>Elas</b>tic <b>MapRe</b>duce (EMR), <b>SageM</b>aker <b>Da</b>ta <b>Wran</b>gler.
+- **1.2.2** <b>Cre</b>ate <b>a</b>nd <b>man</b>age <b>feat</b>ures (<b>SageM</b>aker <b>Feat</b>ure <b>Sto</b>re).
+- **1.2.3** <b>Trans</b>form <b>strea</b>ming <b>da</b>ta (<b>Lam</b>bda, <b>Spa</b>rk).
+- **1.2.4** <b>Feat</b>ure <b>engine</b>ering (<b>scal</b>ing, [<b>standard</b>ization](00-ml-basics.md#feature-scaling), <b>split</b>ting, <b>binn</b>ing, [<b>l</b>og <b>trans</b>form](00-ml-basics.md#other-transformations), <b>normali</b>zation).
+- **1.2.5** 🆕 <b>Confi</b>gure <b>a</b>nd <b>u</b>se <b>embed</b>ding <b>mod</b>els <b>f</b>or <b>te</b>xt <b>a</b>nd <b>ima</b>ge <b>da</b>ta.
+- **1.2.6** 🆕 <b>Adva</b>nced <b>te</b>xt <b>p</b>re-<b>proce</b>ssing (<b>tokeni</b>zation, <b>dom</b>ain-<b>spec</b>ific [<b>augmen</b>tation](00-ml-basics.md#data-augmentation)).
+- **1.2.7** 🆕 <b>Prep</b>are <b>docum</b>ents <b>f</b>or RAG ([<b>chun</b>king](00-ml-basics.md#chunking), <b>meta</b>data <b>extra</b>ction).
+- **1.2.8** 🆕 <b>Ma</b>sk, <b>red</b>act <b>a</b>nd <b>anony</b>mize <b>da</b>ta.
+- **1.2.9** 🆕 <b>Prep</b>are <b>da</b>ta <b>f</b>or <b>Found</b>ation <b>Mod</b>el (FM) <b>fi</b>ne-<b>tun</b>ing, <b>conti</b>nued <b>p</b>re-<b>trai</b>ning <b>a</b>nd <b>distil</b>lation.
 
 ### Task 1.3: Validate data quality and manage bias
-- **1.3.1** Validate data quality (DataBrew, Glue Data Quality).
-- **1.3.2** Label and annotate data.
-- **1.3.3** Identify and mitigate bias (dataset splitting, shuffling, augmentation).
-- **1.3.4** 🆕 Optimize multimodal data distributions with bias metrics across numeric, text and image data.
-- **1.3.5** Resolve [class imbalance](00-ml-basics.md#class-imbalance) in numeric, text and image datasets.
-- **1.3.6** 🆕 Validate Artificial Intelligence (AI) training data integrity (prompt-response pair [validation](00-ml-basics.md#training-validation-and-test-sets), content safety screening).
-- **1.3.7** 🆕 Clean data (outliers, missing data [imputation](00-ml-basics.md#data-cleaning), deduplication).
+- **1.3.1** <b>Vali</b>date <b>da</b>ta <b>qual</b>ity (<b>Data</b>Brew, <b>Gl</b>ue <b>Da</b>ta <b>Qual</b>ity).
+- **1.3.2** <b>Lab</b>el <b>a</b>nd <b>anno</b>tate <b>da</b>ta.
+- **1.3.3** <b>Iden</b>tify <b>a</b>nd <b>miti</b>gate <b>bi</b>as (<b>data</b>set <b>split</b>ting, <b>shuff</b>ling, <b>augmen</b>tation).
+- **1.3.4** 🆕 <b>Opti</b>mize <b>multi</b>modal <b>da</b>ta <b>distrib</b>utions <b>wi</b>th <b>bi</b>as <b>metr</b>ics <b>acr</b>oss <b>nume</b>ric, <b>te</b>xt <b>a</b>nd <b>ima</b>ge <b>da</b>ta.
+- **1.3.5** <b>Reso</b>lve [<b>cla</b>ss <b>imbal</b>ance](00-ml-basics.md#class-imbalance) <b>i</b>n <b>nume</b>ric, <b>te</b>xt <b>a</b>nd <b>ima</b>ge <b>data</b>sets.
+- **1.3.6** 🆕 <b>Vali</b>date <b>Artif</b>icial <b>Intell</b>igence (AI) <b>trai</b>ning <b>da</b>ta <b>integ</b>rity (<b>pro</b>mpt-<b>resp</b>onse <b>pa</b>ir [<b>valid</b>ation](00-ml-basics.md#training-validation-and-test-sets), <b>cont</b>ent <b>saf</b>ety <b>scree</b>ning).
+- **1.3.7** 🆕 <b>Cle</b>an <b>da</b>ta (<b>outl</b>iers, <b>miss</b>ing <b>da</b>ta [<b>imput</b>ation](00-ml-basics.md#data-cleaning), <b>dedupli</b>cation).
 
 ---
 
@@ -58,122 +58,122 @@
 
 ### Extracting from data sources (skill 1.1.1) `[also: DEA]`
 
-| Source | How Machine Learning (ML) workflows read it |
+| <b>Sou</b>rce | <b>H</b>ow <b>Mach</b>ine <b>Lear</b>ning (ML) <b>workf</b>lows <b>re</b>ad <b>i</b>t |
 |---|---|
-| **Amazon S3** | The default ML data lake. SageMaker training reads S3 via input modes (below); Processing jobs, Glue, EMR, Athena, Data Wrangler read directly; S3 Select for subsets |
-| **Amazon EBS** | Block storage attached to Elastic Compute Cloud (EC2)/notebook/training instances (File mode copies S3 data onto the training instance's EBS volume) |
-| **Amazon EFS** | Shared Network File System (NFS) file system; SageMaker training can mount EFS as a data source (no copy; good for shared, iterative experiments in a Virtual Private Cloud [VPC]) |
-| **Amazon FSx for Lustre** | High-throughput parallel file system linked to S3; fastest training input for large datasets and repeated [epochs](00-ml-basics.md#epoch-batch-step-and-learning-rate) (requires VPC) |
-| **Amazon RDS / Aurora** | Export snapshots to S3 (Parquet), Structured Query Language (SQL) extraction via Glue JDBC/Data Wrangler/Processing jobs, Redshift/Athena federated queries, zero-ETL to Redshift |
-| **Amazon DynamoDB** | **Export to S3** (point-in-time, no capacity used) for training; Streams for incremental changes; Glue connector |
-| **Amazon OpenSearch Service** | Query/scroll Application Programming Interface (API) exports, OpenSearch Ingestion pipelines, snapshots to S3 |
-| **Amazon Redshift** | `UNLOAD` to S3 (Parquet), Redshift ML, Data Wrangler/Athena connectors |
-| **Others** | Athena (SQL over S3), Lake Formation-governed tables, Kinesis/MSK streams, DataSync/Storage Gateway for on-prem files |
+| **Amazon S3** | <b>T</b>he <b>defa</b>ult ML <b>da</b>ta <b>la</b>ke. <b>SageM</b>aker <b>trai</b>ning <b>rea</b>ds S3 <b>v</b>ia <b>inp</b>ut <b>mod</b>es (<b>bel</b>ow); <b>Proce</b>ssing <b>jo</b>bs, <b>Gl</b>ue, EMR, <b>Ath</b>ena, <b>Da</b>ta <b>Wran</b>gler <b>re</b>ad <b>dire</b>ctly; S3 <b>Sel</b>ect <b>f</b>or <b>subs</b>ets |
+| **Amazon EBS** | <b>Blo</b>ck <b>stor</b>age <b>atta</b>ched <b>t</b>o <b>Elas</b>tic <b>Comp</b>ute <b>Clo</b>ud (EC2)/<b>note</b>book/<b>trai</b>ning <b>insta</b>nces (<b>Fi</b>le <b>mo</b>de <b>cop</b>ies S3 <b>da</b>ta <b>on</b>to <b>t</b>he <b>trai</b>ning <b>insta</b>nce's EBS <b>vol</b>ume) |
+| **Amazon EFS** | <b>Sha</b>red <b>Netw</b>ork <b>Fi</b>le <b>Sys</b>tem (NFS) <b>fi</b>le <b>sys</b>tem; <b>SageM</b>aker <b>trai</b>ning <b>c</b>an <b>mou</b>nt EFS <b>a</b>s <b>a</b> <b>da</b>ta <b>sou</b>rce (<b>n</b>o <b>co</b>py; <b>go</b>od <b>f</b>or <b>sha</b>red, <b>itera</b>tive <b>experi</b>ments <b>i</b>n <b>a</b> <b>Virt</b>ual <b>Priv</b>ate <b>Clo</b>ud [VPC]) |
+| **Amazon FSx for Lustre** | <b>Hi</b>gh-<b>throu</b>ghput <b>para</b>llel <b>fi</b>le <b>sys</b>tem <b>lin</b>ked <b>t</b>o S3; <b>fast</b>est <b>trai</b>ning <b>inp</b>ut <b>f</b>or <b>lar</b>ge <b>data</b>sets <b>a</b>nd <b>repe</b>ated [<b>epo</b>chs](00-ml-basics.md#epoch-batch-step-and-learning-rate) (<b>requ</b>ires VPC) |
+| **Amazon RDS / Aurora** | <b>Exp</b>ort <b>snaps</b>hots <b>t</b>o S3 (<b>Parq</b>uet), <b>Struc</b>tured <b>Que</b>ry <b>Lang</b>uage (SQL) <b>extra</b>ction <b>v</b>ia <b>Gl</b>ue JDBC/<b>Da</b>ta <b>Wran</b>gler/<b>Proce</b>ssing <b>jo</b>bs, <b>Reds</b>hift/<b>Ath</b>ena <b>feder</b>ated <b>quer</b>ies, <b>ze</b>ro-ETL <b>t</b>o <b>Reds</b>hift |
+| **Amazon DynamoDB** | **Export to S3** (<b>poi</b>nt-<b>i</b>n-<b>ti</b>me, <b>n</b>o <b>capa</b>city <b>us</b>ed) <b>f</b>or <b>trai</b>ning; <b>Stre</b>ams <b>f</b>or <b>increm</b>ental <b>chan</b>ges; <b>Gl</b>ue <b>conne</b>ctor |
+| **Amazon OpenSearch Service** | <b>Que</b>ry/<b>scr</b>oll <b>Applic</b>ation <b>Progra</b>mming <b>Inter</b>face (API) <b>expo</b>rts, <b>OpenS</b>earch <b>Inges</b>tion <b>pipel</b>ines, <b>snaps</b>hots <b>t</b>o S3 |
+| **Amazon Redshift** | `UNLOAD` <b>t</b>o S3 (<b>Parq</b>uet), <b>Reds</b>hift ML, <b>Da</b>ta <b>Wran</b>gler/<b>Ath</b>ena <b>conne</b>ctors |
+| **Others** | <b>Ath</b>ena (SQL <b>ov</b>er S3), <b>La</b>ke <b>Forma</b>tion-<b>gove</b>rned <b>tab</b>les, <b>Kine</b>sis/MSK <b>stre</b>ams, <b>Data</b>Sync/<b>Stor</b>age <b>Gate</b>way <b>f</b>or <b>o</b>n-<b>pr</b>em <b>fil</b>es |
 
 - **SageMaker training input modes:**
-  - **File mode** (default): downloads the full dataset to the instance's local storage before training starts (startup delay; needs disk space).
-  - **Pipe mode**: streams data from S3 into the algorithm via Linux FIFOs (built-in algorithms with RecordIO-protobuf/CSV; faster start, less disk).
-  - **FastFile mode**: exposes S3 objects as a Portable Operating System Interface (POSIX) file system and streams on demand (best of both; works with any script).
-  - **FSx for Lustre** / **EFS** file system data sources: no download, high throughput, shared across jobs.
-  - **Distribution**: `FullyReplicated` vs **`ShardedByS3Key`** (each instance gets a subset, for [distributed training](00-ml-basics.md#distributed-training)).
-- **Exam triggers:** "training startup slow because dataset download takes long" → **FastFile/Pipe mode** or **FSx for Lustre**. "Train on DynamoDB data without affecting production" → **DynamoDB export to S3**. "Extract relational data to S3 for training" → **RDS snapshot export to S3 / Glue job**.
+  - **File mode** (<b>defa</b>ult): <b>downl</b>oads <b>t</b>he <b>fu</b>ll <b>data</b>set <b>t</b>o <b>t</b>he <b>insta</b>nce's <b>loc</b>al <b>stor</b>age <b>bef</b>ore <b>trai</b>ning <b>sta</b>rts (<b>star</b>tup <b>del</b>ay; <b>nee</b>ds <b>di</b>sk <b>spa</b>ce).
+  - **Pipe mode**: <b>stre</b>ams <b>da</b>ta <b>fr</b>om S3 <b>in</b>to <b>t</b>he <b>algor</b>ithm <b>v</b>ia <b>Lin</b>ux FIFOs (<b>bui</b>lt-<b>i</b>n <b>algor</b>ithms <b>wi</b>th <b>Reco</b>rdIO-<b>prot</b>obuf/CSV; <b>fas</b>ter <b>sta</b>rt, <b>le</b>ss <b>di</b>sk).
+  - **FastFile mode**: <b>expo</b>ses S3 <b>obje</b>cts <b>a</b>s <b>a</b> <b>Port</b>able <b>Opera</b>ting <b>Sys</b>tem <b>Inter</b>face (POSIX) <b>fi</b>le <b>sys</b>tem <b>a</b>nd <b>stre</b>ams <b>o</b>n <b>dem</b>and (<b>be</b>st <b>o</b>f <b>bo</b>th; <b>wor</b>ks <b>wi</b>th <b>a</b>ny <b>scr</b>ipt).
+  - **FSx for Lustre** / **EFS** <b>fi</b>le <b>sys</b>tem <b>da</b>ta <b>sour</b>ces: <b>n</b>o <b>down</b>load, <b>hi</b>gh <b>throu</b>ghput, <b>sha</b>red <b>acr</b>oss <b>jo</b>bs.
+  - **Distribution**: `FullyReplicated` <b>v</b>s **`ShardedByS3Key`** (<b>ea</b>ch <b>inst</b>ance <b>ge</b>ts <b>a</b> <b>sub</b>set, <b>f</b>or [<b>distri</b>buted <b>trai</b>ning](00-ml-basics.md#distributed-training)).
+- **Exam triggers:** "<b>trai</b>ning <b>star</b>tup <b>sl</b>ow <b>beca</b>use <b>data</b>set <b>down</b>load <b>tak</b>es <b>lo</b>ng" → **FastFile/Pipe mode** <b>o</b>r **FSx for Lustre**. "<b>Tra</b>in <b>o</b>n <b>Dyna</b>moDB <b>da</b>ta <b>with</b>out <b>affec</b>ting <b>produ</b>ction" → **DynamoDB export to S3**. "<b>Extr</b>act <b>relat</b>ional <b>da</b>ta <b>t</b>o S3 <b>f</b>or <b>trai</b>ning" → **RDS snapshot export to S3 / Glue job**.
 
 ### Storage decisions: cost, performance, structure, compliance (skill 1.1.2) `[also: DEA, SAA]`
 
-| Need | Choose |
+| <b>Ne</b>ed | <b>Cho</b>ose |
 |---|---|
-| Massive, cheap, durable raw and curated datasets | **S3** (Standard → Intelligent-Tiering/IA/Glacier via lifecycle) |
-| Ultra-low latency object access co-located with training | **S3 Express One Zone** |
-| High-throughput repeated training reads | **FSx for Lustre** (S3-linked) |
-| Shared notebooks/files across instances | **EFS** |
-| Structured analytics/feature exploration | **Redshift**, **Athena** on Parquet |
-| Low-latency online features at [inference](00-ml-basics.md#machine-learning) | **SageMaker Feature Store online store** (or DynamoDB/ElastiCache) |
-| Historical features for training | **Feature Store offline store** (S3, Iceberg/Glue tables) |
-| Vector similarity search | OpenSearch, Aurora/RDS pgvector, S3 Vectors (below) |
-| Medical records (FHIR) | **AWS HealthLake** |
+| <b>Mass</b>ive, <b>che</b>ap, <b>dura</b>ble <b>r</b>aw <b>a</b>nd <b>cura</b>ted <b>data</b>sets | **S3** (<b>Stan</b>dard → <b>Intell</b>igent-<b>Tier</b>ing/IA/<b>Glac</b>ier <b>v</b>ia <b>lifec</b>ycle) |
+| <b>Ult</b>ra-<b>l</b>ow <b>late</b>ncy <b>obj</b>ect <b>acc</b>ess <b>c</b>o-<b>loca</b>ted <b>wi</b>th <b>trai</b>ning | **S3 Express One Zone** |
+| <b>Hi</b>gh-<b>throu</b>ghput <b>repe</b>ated <b>trai</b>ning <b>rea</b>ds | **FSx for Lustre** (S3-<b>lin</b>ked) |
+| <b>Sha</b>red <b>noteb</b>ooks/<b>fil</b>es <b>acr</b>oss <b>insta</b>nces | **EFS** |
+| <b>Struc</b>tured <b>analy</b>tics/<b>feat</b>ure <b>explor</b>ation | **Redshift**, **Athena** <b>o</b>n <b>Parq</b>uet |
+| <b>L</b>ow-<b>late</b>ncy <b>onl</b>ine <b>feat</b>ures <b>a</b>t [<b>infer</b>ence](00-ml-basics.md#machine-learning) | **SageMaker Feature Store online store** (<b>o</b>r <b>Dyna</b>moDB/<b>Elasti</b>Cache) |
+| <b>Histo</b>rical <b>feat</b>ures <b>f</b>or <b>trai</b>ning | **Feature Store offline store** (S3, <b>Iceb</b>erg/<b>Gl</b>ue <b>tab</b>les) |
+| <b>Vec</b>tor <b>simil</b>arity <b>sea</b>rch | <b>OpenS</b>earch, <b>Aur</b>ora/RDS <b>pgve</b>ctor, S3 <b>Vect</b>ors (<b>bel</b>ow) |
+| <b>Medi</b>cal <b>reco</b>rds (FHIR) | **AWS HealthLake** |
 
-- **Performance levers**: columnar formats, partitioning (by date/label), file sizes ~100 MB–1 GB, compression (Snappy/GZIP), avoid millions of tiny files, S3 prefix parallelism.
-- **Cost levers**: lifecycle tiering, Intelligent-Tiering for unknown access, delete intermediate artifacts, compress, Spot for processing.
-- **Compliance**: encryption with Key Management Service [KMS] (S3, EBS volumes of training/endpoint instances, Feature Store), **Lake Formation** fine-grained access, **Macie** to find PII, data residency (Region choice), S3 Object Lock for immutable datasets, VPC-only access (VPC endpoints + bucket policy), versioned datasets for audit.
-- **Exam triggers:** "training data contains PII; find it" → **Macie**. "Column-level access to training tables" → **Lake Formation**. "Cheapest storage for old training snapshots" → **S3 lifecycle to Glacier**.
+- **Performance levers**: <b>colu</b>mnar <b>form</b>ats, <b>partit</b>ioning (<b>b</b>y <b>da</b>te/<b>lab</b>el), <b>fi</b>le <b>siz</b>es ~100 MB–1 GB, <b>compre</b>ssion (<b>Sna</b>ppy/GZIP), <b>avo</b>id <b>mill</b>ions <b>o</b>f <b>ti</b>ny <b>fil</b>es, S3 <b>pre</b>fix <b>parall</b>elism.
+- **Cost levers**: <b>lifec</b>ycle <b>tier</b>ing, <b>Intell</b>igent-<b>Tier</b>ing <b>f</b>or <b>unkn</b>own <b>acc</b>ess, <b>del</b>ete <b>interm</b>ediate <b>artif</b>acts, <b>comp</b>ress, <b>Sp</b>ot <b>f</b>or <b>proce</b>ssing.
+- **Compliance**: <b>encry</b>ption <b>wi</b>th <b>K</b>ey <b>Manag</b>ement <b>Serv</b>ice [KMS] (S3, EBS <b>volu</b>mes <b>o</b>f <b>trai</b>ning/<b>endp</b>oint <b>insta</b>nces, <b>Feat</b>ure <b>Sto</b>re), **Lake Formation** <b>fi</b>ne-<b>grai</b>ned <b>acc</b>ess, **Macie** <b>t</b>o <b>fi</b>nd PII, <b>da</b>ta <b>resid</b>ency (<b>Reg</b>ion <b>cho</b>ice), S3 <b>Obj</b>ect <b>Lo</b>ck <b>f</b>or <b>immut</b>able <b>data</b>sets, VPC-<b>on</b>ly <b>acc</b>ess (VPC <b>endpo</b>ints + <b>buc</b>ket <b>pol</b>icy), <b>versi</b>oned <b>data</b>sets <b>f</b>or <b>aud</b>it.
+- **Exam triggers:** "<b>trai</b>ning <b>da</b>ta <b>cont</b>ains PII; <b>fi</b>nd <b>i</b>t" → **Macie**. "<b>Col</b>umn-<b>lev</b>el <b>acc</b>ess <b>t</b>o <b>trai</b>ning <b>tab</b>les" → **Lake Formation**. "<b>Chea</b>pest <b>stor</b>age <b>f</b>or <b>o</b>ld <b>trai</b>ning <b>snaps</b>hots" → **S3 lifecycle to Glacier**.
 
 ### Troubleshooting ingestion and storage capacity (skill 1.1.3) `[also: DEA]`
 
-| Symptom | Fix |
+| <b>Symp</b>tom | <b>F</b>ix |
 |---|---|
-| Kinesis `ProvisionedThroughputExceededException` | More shards / **on-demand mode**, better partition key, Kinesis Producer Library (KPL) aggregation, backoff |
-| Consumer lag (`IteratorAgeMilliseconds` rising) | More shards, Lambda parallelization factor, enhanced fan-out |
-| Firehose delivery failures/backlog | Check destination permissions, buffer settings, transformation Lambda errors (backup bucket) |
-| S3 `503 Slow Down` | Spread across prefixes, backoff, fewer small requests |
-| Training job fails "No space left on device" | Increase **volume size** (`VolumeSizeInGB`), use FastFile/Pipe, FSx |
-| DynamoDB throttling during feature writes | On-demand, write sharding, better keys |
-| Glue job OOM/slow | More/bigger workers (G.2X), autoscaling, partitioning, pushdown predicates |
-| Feature Store ingestion throttled | Batch with `PutRecord` concurrency, ingestion via Data Wrangler/Spark connector, check quotas |
-| Service quotas (instances for training/processing) | Request quota increase per instance type |
+| <b>Kine</b>sis `ProvisionedThroughputExceededException` | <b>Mo</b>re <b>sha</b>rds / **on-demand mode**, <b>bet</b>ter <b>parti</b>tion <b>k</b>ey, <b>Kine</b>sis <b>Prod</b>ucer <b>Libr</b>ary (KPL) <b>aggreg</b>ation, <b>back</b>off |
+| <b>Cons</b>umer <b>l</b>ag (`IteratorAgeMilliseconds` <b>ris</b>ing) | <b>Mo</b>re <b>sha</b>rds, <b>Lam</b>bda <b>parallel</b>ization <b>fac</b>tor, <b>enha</b>nced <b>f</b>an-<b>o</b>ut |
+| <b>Fire</b>hose <b>deli</b>very <b>fail</b>ures/<b>back</b>log | <b>Che</b>ck <b>destin</b>ation <b>permis</b>sions, <b>buf</b>fer <b>sett</b>ings, <b>transfo</b>rmation <b>Lam</b>bda <b>err</b>ors (<b>bac</b>kup <b>buc</b>ket) |
+| S3 `503 Slow Down` | <b>Spr</b>ead <b>acr</b>oss <b>pref</b>ixes, <b>back</b>off, <b>few</b>er <b>sma</b>ll <b>requ</b>ests |
+| <b>Trai</b>ning <b>j</b>ob <b>fai</b>ls "<b>N</b>o <b>spa</b>ce <b>le</b>ft <b>o</b>n <b>dev</b>ice" | <b>Incr</b>ease **volume size** (`VolumeSizeInGB`), <b>u</b>se <b>Fast</b>File/<b>Pi</b>pe, <b>F</b>Sx |
+| <b>Dyna</b>moDB <b>throt</b>tling <b>dur</b>ing <b>feat</b>ure <b>wri</b>tes | <b>O</b>n-<b>dem</b>and, <b>wri</b>te <b>shar</b>ding, <b>bet</b>ter <b>ke</b>ys |
+| <b>Gl</b>ue <b>j</b>ob OOM/<b>sl</b>ow | <b>Mo</b>re/<b>big</b>ger <b>work</b>ers (<b>G</b>.2X), <b>autosc</b>aling, <b>partit</b>ioning, <b>push</b>down <b>predi</b>cates |
+| <b>Feat</b>ure <b>Sto</b>re <b>inges</b>tion <b>throt</b>tled | <b>Bat</b>ch <b>wi</b>th `PutRecord` <b>concur</b>rency, <b>inges</b>tion <b>v</b>ia <b>Da</b>ta <b>Wran</b>gler/<b>Spa</b>rk <b>conne</b>ctor, <b>che</b>ck <b>quo</b>tas |
+| <b>Serv</b>ice <b>quo</b>tas (<b>insta</b>nces <b>f</b>or <b>trai</b>ning/<b>proce</b>ssing) | <b>Requ</b>est <b>quo</b>ta <b>incr</b>ease <b>p</b>er <b>inst</b>ance <b>ty</b>pe |
 
 ### Ingesting streaming data (skill 1.1.4) `[also: DEA]`
 
-- **Amazon Kinesis Data Streams**: shards (1 MB/s or 1,000 records/s in, 2 MB/s out), on-demand or provisioned, retention 24 h–365 days, partition keys for ordering, consumers (Lambda, Kinesis Client Library [KCL], Flink, Firehose, enhanced fan-out).
-- **Amazon Data Firehose**: managed delivery to S3/Redshift/OpenSearch/Iceberg with buffering, **Lambda transformation**, **JSON → Parquet/ORC conversion**, dynamic partitioning: easiest way to land streaming features/events in S3 for training.
-- **Amazon Managed Service for Apache Flink**: stateful [real-time](00-ml-basics.md#inference-modes) processing (windowed aggregations → real-time features), writes to Feature Store/S3/Kinesis.
-- **Amazon Managed Streaming for Apache Kafka [MSK] (Apache Kafka)**: for existing Kafka producers/consumers; MSK Connect sinks to S3.
-- **Kinesis Video Streams**: ingest video/audio streams from devices for ML (Rekognition Video, SageMaker).
-- **Exam triggers:** "compute 5-minute rolling aggregates for real-time fraud features" → **Flink** → Feature Store online. "Land clickstream in S3 as Parquet with minimal code" → **Firehose**. "Existing Kafka pipeline" → **MSK**.
+- **Amazon Kinesis Data Streams**: <b>sha</b>rds (1 MB/<b>s</b> <b>o</b>r 1,000 <b>reco</b>rds/<b>s</b> <b>i</b>n, 2 MB/<b>s</b> <b>o</b>ut), <b>o</b>n-<b>dem</b>and <b>o</b>r <b>provis</b>ioned, <b>reten</b>tion 24 <b>h</b>–365 <b>da</b>ys, <b>parti</b>tion <b>ke</b>ys <b>f</b>or <b>orde</b>ring, <b>consu</b>mers (<b>Lam</b>bda, <b>Kine</b>sis <b>Cli</b>ent <b>Libr</b>ary [KCL], <b>Fli</b>nk, <b>Fire</b>hose, <b>enha</b>nced <b>f</b>an-<b>o</b>ut).
+- **Amazon Data Firehose**: <b>mana</b>ged <b>deli</b>very <b>t</b>o S3/<b>Reds</b>hift/<b>OpenS</b>earch/<b>Iceb</b>erg <b>wi</b>th <b>buffe</b>ring, **Lambda transformation**, **JSON → Parquet/ORC conversion**, <b>dyna</b>mic <b>partit</b>ioning: <b>easi</b>est <b>w</b>ay <b>t</b>o <b>la</b>nd <b>strea</b>ming <b>feat</b>ures/<b>eve</b>nts <b>i</b>n S3 <b>f</b>or <b>trai</b>ning.
+- **Amazon Managed Service for Apache Flink**: <b>stat</b>eful [<b>re</b>al-<b>ti</b>me](00-ml-basics.md#inference-modes) <b>proce</b>ssing (<b>wind</b>owed <b>aggreg</b>ations → <b>re</b>al-<b>ti</b>me <b>feat</b>ures), <b>wri</b>tes <b>t</b>o <b>Feat</b>ure <b>Sto</b>re/S3/<b>Kine</b>sis.
+- **Amazon Managed Streaming for Apache Kafka [MSK] (Apache Kafka)**: <b>f</b>or <b>exis</b>ting <b>Kaf</b>ka <b>produ</b>cers/<b>consu</b>mers; MSK <b>Conn</b>ect <b>sin</b>ks <b>t</b>o S3.
+- **Kinesis Video Streams**: <b>ing</b>est <b>vid</b>eo/<b>aud</b>io <b>stre</b>ams <b>fr</b>om <b>devi</b>ces <b>f</b>or ML (<b>Rekogn</b>ition <b>Vid</b>eo, <b>SageM</b>aker).
+- **Exam triggers:** "<b>comp</b>ute 5-<b>min</b>ute <b>roll</b>ing <b>aggre</b>gates <b>f</b>or <b>re</b>al-<b>ti</b>me <b>fra</b>ud <b>feat</b>ures" → **Flink** → <b>Feat</b>ure <b>Sto</b>re <b>onl</b>ine. "<b>La</b>nd <b>clicks</b>tream <b>i</b>n S3 <b>a</b>s <b>Parq</b>uet <b>wi</b>th <b>mini</b>mal <b>co</b>de" → **Firehose**. "<b>Exis</b>ting <b>Kaf</b>ka <b>pipe</b>line" → **MSK**.
 
 ### Data formats by access pattern (skill 1.1.5) `[also: DEA]`
 
-| Format | Best for | ML notes |
+| <b>For</b>mat | <b>Be</b>st <b>f</b>or | ML <b>not</b>es |
 |---|---|---|
-| **CSV** | Simple [tabular](00-ml-basics.md#data-types) exchange | Many built-in algorithms accept CSV (often **label in first column, no header**) |
-| **JSON / JSON Lines** | Semi-structured, nested data, Application Programming Interfaces (APIs) | **JSONL** is the standard for **Bedrock fine-tuning/batch inference** and SageMaker batch transform inputs |
-| **Parquet** | Analytics, feature tables, large tabular training data | Columnar, compressed, splittable; Athena/Spark/Glue friendly; supported by XGBoost/Autopilot |
-| **ORC** | Hive/Spark analytics | Similar to Parquet |
-| **Avro** | Streaming with schema evolution | Row-based |
-| **RecordIO-protobuf** | SageMaker built-in algorithms | Most efficient for Pipe mode |
-| **Images** (JPEG/PNG), **audio** (WAV/MP3/FLAC), **video** | Unstructured | Stored in S3 with manifest files listing objects + labels (**augmented manifest** JSON lines) |
-| **TFRecord** | TensorFlow pipelines | Binary records |
+| **CSV** | <b>Sim</b>ple [<b>tabu</b>lar](00-ml-basics.md#data-types) <b>exch</b>ange | <b>Ma</b>ny <b>bui</b>lt-<b>i</b>n <b>algor</b>ithms <b>acc</b>ept CSV (<b>oft</b>en **label in first column, no header**) |
+| **JSON / JSON Lines** | <b>Se</b>mi-<b>struc</b>tured, <b>nes</b>ted <b>da</b>ta, <b>Applic</b>ation <b>Progra</b>mming <b>Inter</b>faces (APIs) | **JSONL** <b>i</b>s <b>t</b>he <b>stan</b>dard <b>f</b>or **Bedrock fine-tuning/batch inference** <b>a</b>nd <b>SageM</b>aker <b>bat</b>ch <b>trans</b>form <b>inp</b>uts |
+| **Parquet** | <b>Analy</b>tics, <b>feat</b>ure <b>tab</b>les, <b>lar</b>ge <b>tabu</b>lar <b>trai</b>ning <b>da</b>ta | <b>Colu</b>mnar, <b>compr</b>essed, <b>split</b>table; <b>Ath</b>ena/<b>Spa</b>rk/<b>Gl</b>ue <b>frie</b>ndly; <b>suppo</b>rted <b>b</b>y <b>XGBo</b>ost/<b>Autop</b>ilot |
+| **ORC** | <b>Hi</b>ve/<b>Spa</b>rk <b>analy</b>tics | <b>Simi</b>lar <b>t</b>o <b>Parq</b>uet |
+| **Avro** | <b>Strea</b>ming <b>wi</b>th <b>sch</b>ema <b>evolu</b>tion | <b>R</b>ow-<b>bas</b>ed |
+| **RecordIO-protobuf** | <b>SageM</b>aker <b>bui</b>lt-<b>i</b>n <b>algor</b>ithms | <b>Mo</b>st <b>effic</b>ient <b>f</b>or <b>Pi</b>pe <b>mo</b>de |
+| **Images** (JPEG/PNG), **audio** (WAV/MP3/FLAC), **video** | <b>Unstru</b>ctured | <b>Sto</b>red <b>i</b>n S3 <b>wi</b>th <b>mani</b>fest <b>fil</b>es <b>list</b>ing <b>obje</b>cts + <b>lab</b>els (**augmented manifest** JSON <b>lin</b>es) |
+| **TFRecord** | <b>Tenso</b>rFlow <b>pipel</b>ines | <b>Bin</b>ary <b>reco</b>rds |
 
-- **Exam triggers:** "reduce Athena scan cost and speed up feature queries" → **Parquet**. "Bedrock fine-tuning data format" → **JSONL** prompt/completion pairs.
+- **Exam triggers:** "<b>red</b>uce <b>Ath</b>ena <b>sc</b>an <b>co</b>st <b>a</b>nd <b>spe</b>ed <b>u</b>p <b>feat</b>ure <b>quer</b>ies" → **Parquet**. "<b>Bedr</b>ock <b>fi</b>ne-<b>tun</b>ing <b>da</b>ta <b>for</b>mat" → **JSONL** <b>pro</b>mpt/<b>compl</b>etion <b>pai</b>rs.
 
 ### Merging data from multiple sources (skill 1.1.6) `[also: DEA]`
 
-- **AWS Glue**: crawlers → Data Catalog; Extract, Transform, Load (ETL) jobs (PySpark) to **join** sources (S3, Java Database Connectivity [JDBC] databases, DynamoDB), dedupe (FindMatches), write partitioned Parquet; job bookmarks for incremental loads; Glue Studio visual joins.
-- **Apache Spark on EMR / EMR Serverless / Glue**: large-scale joins, window functions, feature computation; SageMaker can run Spark in **Processing jobs** (PySparkProcessor) or connect notebooks to EMR.
-- **SageMaker Data Wrangler** (in SageMaker Canvas): visual import from S3, Athena, Redshift, Snowflake, Databricks and more; **join/concatenate** datasets; 300+ transforms; export to Processing jobs, pipelines, Feature Store.
-- **Athena** SQL joins with CREATE TABLE AS SELECT (CTAS) to materialize merged datasets; **Redshift** for warehouse joins.
-- **Programming**: pandas `merge`/`concat` in notebooks or Processing jobs for small/medium data.
-- **Pitfalls**: join key mismatches (types, case), duplicate rows after many-to-many joins, time alignment (point-in-time correctness: only join feature values available at prediction time → avoids [leakage](00-ml-basics.md#data-leakage); Feature Store offline store supports point-in-time queries).
+- **AWS Glue**: <b>craw</b>lers → <b>Da</b>ta <b>Cata</b>log; <b>Extr</b>act, <b>Trans</b>form, <b>Lo</b>ad (ETL) <b>jo</b>bs (<b>PySp</b>ark) <b>t</b>o **join** <b>sour</b>ces (S3, <b>Ja</b>va <b>Data</b>base <b>Connec</b>tivity [JDBC] <b>datab</b>ases, <b>Dyna</b>moDB), <b>ded</b>upe (<b>FindMa</b>tches), <b>wri</b>te <b>partit</b>ioned <b>Parq</b>uet; <b>j</b>ob <b>bookm</b>arks <b>f</b>or <b>increm</b>ental <b>loa</b>ds; <b>Gl</b>ue <b>Stu</b>dio <b>vis</b>ual <b>joi</b>ns.
+- **Apache Spark on EMR / EMR Serverless / Glue**: <b>lar</b>ge-<b>sca</b>le <b>joi</b>ns, <b>win</b>dow <b>funct</b>ions, <b>feat</b>ure <b>comput</b>ation; <b>SageM</b>aker <b>c</b>an <b>r</b>un <b>Spa</b>rk <b>i</b>n **Processing jobs** (<b>PySparkP</b>rocessor) <b>o</b>r <b>conn</b>ect <b>noteb</b>ooks <b>t</b>o EMR.
+- **SageMaker Data Wrangler** (<b>i</b>n <b>SageM</b>aker <b>Can</b>vas): <b>vis</b>ual <b>imp</b>ort <b>fr</b>om S3, <b>Ath</b>ena, <b>Reds</b>hift, <b>Snowf</b>lake, <b>Datab</b>ricks <b>a</b>nd <b>mo</b>re; **join/concatenate** <b>data</b>sets; 300+ <b>trans</b>forms; <b>exp</b>ort <b>t</b>o <b>Proce</b>ssing <b>jo</b>bs, <b>pipel</b>ines, <b>Feat</b>ure <b>Sto</b>re.
+- **Athena** SQL <b>joi</b>ns <b>wi</b>th CREATE TABLE AS SELECT (CTAS) <b>t</b>o <b>materi</b>alize <b>mer</b>ged <b>data</b>sets; **Redshift** <b>f</b>or <b>wareh</b>ouse <b>joi</b>ns.
+- **Programming**: <b>pan</b>das `merge`/`concat` <b>i</b>n <b>noteb</b>ooks <b>o</b>r <b>Proce</b>ssing <b>jo</b>bs <b>f</b>or <b>sma</b>ll/<b>med</b>ium <b>da</b>ta.
+- **Pitfalls**: <b>jo</b>in <b>k</b>ey <b>misma</b>tches (<b>typ</b>es, <b>ca</b>se), <b>dupli</b>cate <b>ro</b>ws <b>aft</b>er <b>ma</b>ny-<b>t</b>o-<b>ma</b>ny <b>joi</b>ns, <b>ti</b>me <b>align</b>ment (<b>poi</b>nt-<b>i</b>n-<b>ti</b>me <b>correc</b>tness: <b>on</b>ly <b>jo</b>in <b>feat</b>ure <b>val</b>ues <b>avail</b>able <b>a</b>t <b>predi</b>ction <b>ti</b>me → <b>avo</b>ids [<b>leak</b>age](00-ml-basics.md#data-leakage); <b>Feat</b>ure <b>Sto</b>re <b>offl</b>ine <b>sto</b>re <b>supp</b>orts <b>poi</b>nt-<b>i</b>n-<b>ti</b>me <b>quer</b>ies).
 
 ### Vector databases for AI applications (skill 1.1.7) 🆕 `[also: AIP, DEA]`
 
-| Vector store | Characteristics | Choose when |
+| <b>Vec</b>tor <b>sto</b>re | <b>Characte</b>ristics | <b>Cho</b>ose <b>wh</b>en |
 |---|---|---|
-| **Amazon OpenSearch Service / OpenSearch Serverless (vector search collections)** | **K-Nearest Neighbors (k-NN)** plugin with **Hierarchical Navigable Small World (HNSW)** and **Inverted File index (IVF)** indexes (FAISS, Lucene, NMSLIB engines), **hybrid search** (keyword Best Matching 25 [BM25] + vector), filtering, [quantization](00-ml-basics.md#model-compression) (binary/byte/16-bit floating point [FP16]) to cut memory; Serverless scales automatically (OCUs) | Large-scale semantic + keyword search, high Queries Per Second (QPS), default for Bedrock Knowledge Bases quick create |
-| **Amazon Aurora PostgreSQL / RDS for PostgreSQL with pgvector** | Vectors stored next to relational data; **HNSW** and **IVFFlat** indexes; SQL filtering/joins; Aurora Optimized Reads for large indexes | Existing PostgreSQL data, transactional + vector needs, moderate scale |
-| **Amazon S3 Vectors** | Vector buckets and indexes **in S3**: very low storage cost, sub-second queries, huge scale; integrates with Bedrock Knowledge Bases and OpenSearch (tiering) | Massive, cost-sensitive vector storage with less frequent/latency-tolerant queries |
-| **Amazon MemoryDB** (vector search) | In-memory, single-digit-ms vector search with durability | Real-time, very low latency (e.g., semantic caching) |
-| **Amazon DocumentDB**, **Neptune Analytics** | Vector search with documents / graph | Existing document or graph workloads (GraphRAG with Neptune) |
-| **Third-party** (Pinecone, MongoDB Atlas, Redis Enterprise) | Supported by Bedrock Knowledge Bases | Existing investments |
+| **Amazon OpenSearch Service / OpenSearch Serverless (vector search collections)** | **K-Nearest Neighbors (k-NN)** <b>plu</b>gin <b>wi</b>th **Hierarchical Navigable Small World (HNSW)** <b>a</b>nd **Inverted File index (IVF)** <b>inde</b>xes (FAISS, <b>Luc</b>ene, NMSLIB <b>engi</b>nes), **hybrid search** (<b>keyw</b>ord <b>Be</b>st <b>Matc</b>hing 25 [BM25] + <b>vec</b>tor), <b>filte</b>ring, [<b>quanti</b>zation](00-ml-basics.md#model-compression) (<b>bin</b>ary/<b>by</b>te/16-<b>b</b>it <b>floa</b>ting <b>poi</b>nt [FP16]) <b>t</b>o <b>c</b>ut <b>mem</b>ory; <b>Serve</b>rless <b>sca</b>les <b>automat</b>ically (OCUs) | <b>Lar</b>ge-<b>sca</b>le <b>sema</b>ntic + <b>keyw</b>ord <b>sea</b>rch, <b>hi</b>gh <b>Quer</b>ies <b>P</b>er <b>Sec</b>ond (QPS), <b>defa</b>ult <b>f</b>or <b>Bedr</b>ock <b>Knowl</b>edge <b>Bas</b>es <b>qui</b>ck <b>cre</b>ate |
+| **Amazon Aurora PostgreSQL / RDS for PostgreSQL with pgvector** | <b>Vect</b>ors <b>sto</b>red <b>ne</b>xt <b>t</b>o <b>relat</b>ional <b>da</b>ta; **HNSW** <b>a</b>nd **IVFFlat** <b>inde</b>xes; SQL <b>filte</b>ring/<b>joi</b>ns; <b>Aur</b>ora <b>Optim</b>ized <b>Rea</b>ds <b>f</b>or <b>lar</b>ge <b>inde</b>xes | <b>Exis</b>ting <b>Postg</b>reSQL <b>da</b>ta, <b>transac</b>tional + <b>vec</b>tor <b>nee</b>ds, <b>mode</b>rate <b>sca</b>le |
+| **Amazon S3 Vectors** | <b>Vec</b>tor <b>buck</b>ets <b>a</b>nd <b>inde</b>xes **in S3**: <b>ve</b>ry <b>l</b>ow <b>stor</b>age <b>co</b>st, <b>s</b>ub-<b>sec</b>ond <b>quer</b>ies, <b>hu</b>ge <b>sca</b>le; <b>integ</b>rates <b>wi</b>th <b>Bedr</b>ock <b>Knowl</b>edge <b>Bas</b>es <b>a</b>nd <b>OpenS</b>earch (<b>tier</b>ing) | <b>Mass</b>ive, <b>co</b>st-<b>sensi</b>tive <b>vec</b>tor <b>stor</b>age <b>wi</b>th <b>le</b>ss <b>freq</b>uent/<b>late</b>ncy-<b>tole</b>rant <b>quer</b>ies |
+| **Amazon MemoryDB** (<b>vec</b>tor <b>sea</b>rch) | <b>I</b>n-<b>mem</b>ory, <b>sin</b>gle-<b>dig</b>it-<b>m</b>s <b>vec</b>tor <b>sea</b>rch <b>wi</b>th <b>durab</b>ility | <b>Re</b>al-<b>ti</b>me, <b>ve</b>ry <b>l</b>ow <b>late</b>ncy (<b>e</b>.g., <b>sema</b>ntic <b>cach</b>ing) |
+| **Amazon DocumentDB**, **Neptune Analytics** | <b>Vec</b>tor <b>sea</b>rch <b>wi</b>th <b>docum</b>ents / <b>gra</b>ph | <b>Exis</b>ting <b>docu</b>ment <b>o</b>r <b>gra</b>ph <b>workl</b>oads (<b>Grap</b>hRAG <b>wi</b>th <b>Nept</b>une) |
+| **Third-party** (<b>Pine</b>cone, <b>Mong</b>oDB <b>Atl</b>as, <b>Red</b>is <b>Enter</b>prise) | <b>Suppo</b>rted <b>b</b>y <b>Bedr</b>ock <b>Knowl</b>edge <b>Bas</b>es | <b>Exis</b>ting <b>invest</b>ments |
 
-- **Configuration choices (by specification)**: **dimension** must match the embedding model (e.g., Titan Text Embeddings V2: 256/512/1024), **distance metric** (cosine, Euclidean/L2, inner product) per model guidance, **index type** (HNSW: fast, high [recall](00-ml-basics.md#classification-metrics), more memory; tune `M`, `ef_construction`, `ef_search`; IVF: less memory, needs training, tune `nlist`/`nprobe`), **metadata fields** for filtering (tenant, date, source), **sharding/replicas** for scale and High Availability (HA), quantization to reduce cost.
-- **Exam triggers:** "add semantic search to an existing PostgreSQL app" → **pgvector**. "Hybrid keyword + semantic search at scale" → **OpenSearch**. "Billions of vectors at lowest cost" → **S3 Vectors**. "Microsecond-latency vector lookups" → **MemoryDB**.
+- **Configuration choices (by specification)**: **dimension** <b>mu</b>st <b>mat</b>ch <b>t</b>he <b>embed</b>ding <b>mod</b>el (<b>e</b>.g., <b>Tit</b>an <b>Te</b>xt <b>Embed</b>dings V2: 256/512/1024), **distance metric** (<b>cos</b>ine, <b>Eucli</b>dean/L2, <b>inn</b>er <b>prod</b>uct) <b>p</b>er <b>mod</b>el <b>guid</b>ance, **index type** (HNSW: <b>fa</b>st, <b>hi</b>gh [<b>rec</b>all](00-ml-basics.md#classification-metrics), <b>mo</b>re <b>mem</b>ory; <b>tu</b>ne `M`, `ef_construction`, `ef_search`; IVF: <b>le</b>ss <b>mem</b>ory, <b>nee</b>ds <b>trai</b>ning, <b>tu</b>ne `nlist`/`nprobe`), **metadata fields** <b>f</b>or <b>filte</b>ring (<b>ten</b>ant, <b>da</b>te, <b>sou</b>rce), **sharding/replicas** <b>f</b>or <b>sca</b>le <b>a</b>nd <b>Hi</b>gh <b>Availa</b>bility (HA), <b>quanti</b>zation <b>t</b>o <b>red</b>uce <b>co</b>st.
+- **Exam triggers:** "<b>a</b>dd <b>sema</b>ntic <b>sea</b>rch <b>t</b>o <b>a</b>n <b>exis</b>ting <b>Postg</b>reSQL <b>a</b>pp" → **pgvector**. "<b>Hyb</b>rid <b>keyw</b>ord + <b>sema</b>ntic <b>sea</b>rch <b>a</b>t <b>sca</b>le" → **OpenSearch**. "<b>Bill</b>ions <b>o</b>f <b>vect</b>ors <b>a</b>t <b>low</b>est <b>co</b>st" → **S3 Vectors**. "<b>Micros</b>econd-<b>late</b>ncy <b>vec</b>tor <b>look</b>ups" → **MemoryDB**.
 
 ### Ingesting and storing diverse data types (skill 1.1.8) 🆕
 
-- **Store raw objects in S3** (images, audio, video, PDFs) with metadata (object tags or a DynamoDB/Glue catalog) and **manifest files** for training jobs.
-- **Extract structure with AI services**: **Amazon Textract** (text, forms, tables from documents/scans), **Amazon Transcribe** (speech → text, speaker labels, custom vocabularies; **Transcribe Medical**), **Amazon Rekognition** (labels, faces, text in images/video), **Amazon Comprehend** (entities, key phrases, PII), **Comprehend Medical** (medical entities, Protected Health Information [PHI]), **Amazon Bedrock Data Automation** (multimodal extraction of documents, images, audio, video into structured output), multimodal embedding models (Titan Multimodal Embeddings, Nova multimodal embeddings).
-- **Specialized**: **AWS HealthLake** (store/transform/query health data in FHIR format with medical Natural Language Processing [NLP]), **Kinesis Video Streams** (video ingest), **Amazon Translate** (normalize languages).
-- **Exam triggers:** "convert scanned invoices to training text" → **Textract**. "Build a dataset from call recordings" → **Transcribe** (+ Comprehend). "Medical records into FHIR with entity extraction" → **HealthLake/Comprehend Medical**.
+- **Store raw objects in S3** (<b>ima</b>ges, <b>aud</b>io, <b>vid</b>eo, PDFs) <b>wi</b>th <b>meta</b>data (<b>obj</b>ect <b>ta</b>gs <b>o</b>r <b>a</b> <b>Dyna</b>moDB/<b>Gl</b>ue <b>cata</b>log) <b>a</b>nd **manifest files** <b>f</b>or <b>trai</b>ning <b>jo</b>bs.
+- **Extract structure with AI services**: **Amazon Textract** (<b>te</b>xt, <b>for</b>ms, <b>tab</b>les <b>fr</b>om <b>docum</b>ents/<b>sca</b>ns), **Amazon Transcribe** (<b>spe</b>ech → <b>te</b>xt, <b>spea</b>ker <b>lab</b>els, <b>cus</b>tom <b>vocabu</b>laries; **Transcribe Medical**), **Amazon Rekognition** (<b>lab</b>els, <b>fac</b>es, <b>te</b>xt <b>i</b>n <b>ima</b>ges/<b>vid</b>eo), **Amazon Comprehend** (<b>enti</b>ties, <b>k</b>ey <b>phra</b>ses, PII), **Comprehend Medical** (<b>medi</b>cal <b>enti</b>ties, <b>Prote</b>cted <b>Hea</b>lth <b>Inform</b>ation [PHI]), **Amazon Bedrock Data Automation** (<b>multi</b>modal <b>extra</b>ction <b>o</b>f <b>docum</b>ents, <b>ima</b>ges, <b>aud</b>io, <b>vid</b>eo <b>in</b>to <b>struc</b>tured <b>out</b>put), <b>multi</b>modal <b>embed</b>ding <b>mod</b>els (<b>Tit</b>an <b>Multi</b>modal <b>Embed</b>dings, <b>No</b>va <b>multi</b>modal <b>embed</b>dings).
+- **Specialized**: **AWS HealthLake** (<b>sto</b>re/<b>trans</b>form/<b>que</b>ry <b>hea</b>lth <b>da</b>ta <b>i</b>n FHIR <b>for</b>mat <b>wi</b>th <b>medi</b>cal <b>Natu</b>ral <b>Lang</b>uage <b>Proce</b>ssing [NLP]), **Kinesis Video Streams** (<b>vid</b>eo <b>ing</b>est), **Amazon Translate** (<b>norma</b>lize <b>langu</b>ages).
+- **Exam triggers:** "<b>conv</b>ert <b>scan</b>ned <b>invo</b>ices <b>t</b>o <b>trai</b>ning <b>te</b>xt" → **Textract**. "<b>Bui</b>ld <b>a</b> <b>data</b>set <b>fr</b>om <b>ca</b>ll <b>recor</b>dings" → **Transcribe** (+ <b>Compr</b>ehend). "<b>Medi</b>cal <b>reco</b>rds <b>in</b>to FHIR <b>wi</b>th <b>ent</b>ity <b>extra</b>ction" → **HealthLake/Comprehend Medical**.
 
 ### Amazon SageMaker Feature Store (skills 1.1.9, 1.2.2) `[also: AIF]`
 
-- **What it is & key terms:** a managed repository to **create, store, share and serve ML features** consistently for training and inference (avoids training/serving skew).
-  - **Feature group**: a table of features with a **record identifier** (e.g., `customer_id`) and an **event time** feature (timestamp) per record; schema of feature definitions.
-  - **Online store**: low-latency (ms) latest feature values for **real-time inference** (`GetRecord`, `BatchGetRecord`); **Standard** or **InMemory** tier; **Time To Live (TTL)** to expire records.
-  - **Offline store**: full **history** in S3 (Glue Data Catalog table, optionally **Apache Iceberg** format) for training and **point-in-time correct** dataset creation (time travel; `create-dataset` helper); queried with Athena/Spark.
-  - **Ingestion**: `PutRecord` API (streaming, writes to online + offline), **batch ingestion** with the SageMaker Python Software Development Kit (SDK) `ingest()`, Spark connector (EMR/Glue), **Data Wrangler export to Feature Store**, Processing jobs; **feature processors** (scheduled/pipelined PySpark transformations that write to feature groups).
-  - **Discovery and governance**: search/tag features, lineage, cross-account sharing (RAM), KMS encryption, Identity and Access Management (IAM).
-- **Exam triggers:** "same features for training and real-time inference without skew" → **Feature Store** (online + offline). "Build training set as of each label's timestamp" → **offline store point-in-time query**. "Low-latency lookup of customer features at inference" → **online store `GetRecord`**.
+- **What it is & key terms:** <b>a</b> <b>mana</b>ged <b>repos</b>itory <b>t</b>o **create, store, share and serve ML features** <b>consis</b>tently <b>f</b>or <b>trai</b>ning <b>a</b>nd <b>infer</b>ence (<b>avo</b>ids <b>trai</b>ning/<b>serv</b>ing <b>sk</b>ew).
+  - **Feature group**: <b>a</b> <b>tab</b>le <b>o</b>f <b>feat</b>ures <b>wi</b>th <b>a</b> **record identifier** (<b>e</b>.g., `customer_id`) <b>a</b>nd <b>a</b>n **event time** <b>feat</b>ure (<b>times</b>tamp) <b>p</b>er <b>rec</b>ord; <b>sch</b>ema <b>o</b>f <b>feat</b>ure <b>defini</b>tions.
+  - **Online store**: <b>l</b>ow-<b>late</b>ncy (<b>m</b>s) <b>lat</b>est <b>feat</b>ure <b>val</b>ues <b>f</b>or **real-time inference** (`GetRecord`, `BatchGetRecord`); **Standard** <b>o</b>r **InMemory** <b>ti</b>er; **Time To Live (TTL)** <b>t</b>o <b>exp</b>ire <b>reco</b>rds.
+  - **Offline store**: <b>fu</b>ll **history** <b>i</b>n S3 (<b>Gl</b>ue <b>Da</b>ta <b>Cata</b>log <b>tab</b>le, <b>optio</b>nally **Apache Iceberg** <b>for</b>mat) <b>f</b>or <b>trai</b>ning <b>a</b>nd **point-in-time correct** <b>data</b>set <b>crea</b>tion (<b>ti</b>me <b>tra</b>vel; `create-dataset` <b>hel</b>per); <b>quer</b>ied <b>wi</b>th <b>Ath</b>ena/<b>Spa</b>rk.
+  - **Ingestion**: `PutRecord` API (<b>strea</b>ming, <b>wri</b>tes <b>t</b>o <b>onl</b>ine + <b>offl</b>ine), **batch ingestion** <b>wi</b>th <b>t</b>he <b>SageM</b>aker <b>Pyt</b>hon <b>Soft</b>ware <b>Develo</b>pment <b>K</b>it (SDK) `ingest()`, <b>Spa</b>rk <b>conne</b>ctor (EMR/<b>Gl</b>ue), **Data Wrangler export to Feature Store**, <b>Proce</b>ssing <b>jo</b>bs; **feature processors** (<b>sched</b>uled/<b>pipel</b>ined <b>PySp</b>ark <b>transfor</b>mations <b>th</b>at <b>wri</b>te <b>t</b>o <b>feat</b>ure <b>gro</b>ups).
+  - **Discovery and governance**: <b>sea</b>rch/<b>t</b>ag <b>feat</b>ures, <b>line</b>age, <b>cro</b>ss-<b>acco</b>unt <b>shar</b>ing (RAM), KMS <b>encry</b>ption, <b>Iden</b>tity <b>a</b>nd <b>Acc</b>ess <b>Manag</b>ement (IAM).
+- **Exam triggers:** "<b>sa</b>me <b>feat</b>ures <b>f</b>or <b>trai</b>ning <b>a</b>nd <b>re</b>al-<b>ti</b>me <b>infer</b>ence <b>with</b>out <b>sk</b>ew" → **Feature Store** (<b>onl</b>ine + <b>offl</b>ine). "<b>Bui</b>ld <b>trai</b>ning <b>s</b>et <b>a</b>s <b>o</b>f <b>ea</b>ch <b>labe</b>l's <b>times</b>tamp" → **offline store point-in-time query**. "<b>L</b>ow-<b>late</b>ncy <b>loo</b>kup <b>o</b>f <b>cust</b>omer <b>feat</b>ures <b>a</b>t <b>infer</b>ence" → **online store `GetRecord`**.
 
 ---
 
@@ -181,103 +181,103 @@
 
 ### Transformation tools (skill 1.2.1) `[also: DEA]`
 
-| Tool | Best for |
+| <b>To</b>ol | <b>Be</b>st <b>f</b>or |
 |---|---|
-| **AWS Glue** (ETL jobs, Studio, Glue for Ray/Python shell) | Serverless, scheduled, large-scale ETL into curated datasets; catalog integration |
-| **AWS Glue DataBrew** | **No-code** visual cleaning/normalization (250+ transforms), profiling, recipes run as jobs; for analysts |
-| **Spark on Amazon EMR** (EMR on EC2/Serverless/Elastic Kubernetes Service [EKS]) | Very large/custom distributed processing, Spot cost savings, existing Spark code |
-| **SageMaker Data Wrangler** (in **SageMaker Canvas**) | ML-focused visual data prep: import, **data quality and insights report** (missing values, outliers, target leakage, imbalance), **quick model** to estimate feature usefulness, 300+ transforms (encode, scale, impute, featurize text/dates), custom PySpark/pandas, **generative AI chat for data prep**; export to **SageMaker Pipelines**, Processing job, Feature Store, Python code |
-| **SageMaker Processing jobs** | Run your own pre-processing scripts (scikit-learn, PySpark, custom containers) on managed, ephemeral clusters; inputs/outputs in S3 |
-| **Athena CTAS / Redshift SQL** | SQL transformations |
-| **Lambda** | Lightweight event-driven transforms |
+| **AWS Glue** (ETL <b>jo</b>bs, <b>Stu</b>dio, <b>Gl</b>ue <b>f</b>or <b>R</b>ay/<b>Pyt</b>hon <b>she</b>ll) | <b>Serve</b>rless, <b>sched</b>uled, <b>lar</b>ge-<b>sca</b>le ETL <b>in</b>to <b>cura</b>ted <b>data</b>sets; <b>cata</b>log <b>integr</b>ation |
+| **AWS Glue DataBrew** | **No-code** <b>vis</b>ual <b>clea</b>ning/<b>normali</b>zation (250+ <b>trans</b>forms), <b>profi</b>ling, <b>reci</b>pes <b>r</b>un <b>a</b>s <b>jo</b>bs; <b>f</b>or <b>anal</b>ysts |
+| **Spark on Amazon EMR** (EMR <b>o</b>n EC2/<b>Serve</b>rless/<b>Elas</b>tic <b>Kuber</b>netes <b>Serv</b>ice [EKS]) | <b>Ve</b>ry <b>lar</b>ge/<b>cus</b>tom <b>distri</b>buted <b>proce</b>ssing, <b>Sp</b>ot <b>co</b>st <b>savi</b>ngs, <b>exis</b>ting <b>Spa</b>rk <b>co</b>de |
+| **SageMaker Data Wrangler** (<b>i</b>n **SageMaker Canvas**) | ML-<b>focu</b>sed <b>vis</b>ual <b>da</b>ta <b>pr</b>ep: <b>imp</b>ort, **data quality and insights report** (<b>miss</b>ing <b>val</b>ues, <b>outl</b>iers, <b>tar</b>get <b>leak</b>age, <b>imbal</b>ance), **quick model** <b>t</b>o <b>esti</b>mate <b>feat</b>ure <b>usefu</b>lness, 300+ <b>trans</b>forms (<b>enc</b>ode, <b>sca</b>le, <b>imp</b>ute, <b>featu</b>rize <b>te</b>xt/<b>dat</b>es), <b>cus</b>tom <b>PySp</b>ark/<b>pan</b>das, **generative AI chat for data prep**; <b>exp</b>ort <b>t</b>o **SageMaker Pipelines**, <b>Proce</b>ssing <b>j</b>ob, <b>Feat</b>ure <b>Sto</b>re, <b>Pyt</b>hon <b>co</b>de |
+| **SageMaker Processing jobs** | <b>R</b>un <b>yo</b>ur <b>o</b>wn <b>p</b>re-<b>proce</b>ssing <b>scri</b>pts (<b>sci</b>kit-<b>lea</b>rn, <b>PySp</b>ark, <b>cus</b>tom <b>conta</b>iners) <b>o</b>n <b>mana</b>ged, <b>ephem</b>eral <b>clus</b>ters; <b>inp</b>uts/<b>outp</b>uts <b>i</b>n S3 |
+| **Athena CTAS / Redshift SQL** | SQL <b>transfor</b>mations |
+| **Lambda** | <b>Lightw</b>eight <b>eve</b>nt-<b>dri</b>ven <b>trans</b>forms |
 
-- **Exam triggers:** "data scientists want visual ML data prep with a leakage/imbalance report and export to a pipeline" → **Data Wrangler**. "Business analysts clean data without code" → **DataBrew**. "Run custom scikit-learn preprocessing on managed infrastructure" → **SageMaker Processing**.
+- **Exam triggers:** "<b>da</b>ta <b>scien</b>tists <b>wa</b>nt <b>vis</b>ual ML <b>da</b>ta <b>pr</b>ep <b>wi</b>th <b>a</b> <b>leak</b>age/<b>imbal</b>ance <b>rep</b>ort <b>a</b>nd <b>exp</b>ort <b>t</b>o <b>a</b> <b>pipe</b>line" → **Data Wrangler**. "<b>Busi</b>ness <b>anal</b>ysts <b>cle</b>an <b>da</b>ta <b>with</b>out <b>co</b>de" → **DataBrew**. "<b>R</b>un <b>cus</b>tom <b>sci</b>kit-<b>lea</b>rn <b>preproc</b>essing <b>o</b>n <b>mana</b>ged <b>infrast</b>ructure" → **SageMaker Processing**.
 
 ### Transforming streaming data (skill 1.2.3) `[also: DEA]`
 
-- **Lambda** on Kinesis/MSK/Simple Queue Service (SQS) event source mappings (per-record transforms, enrichment, writing features to Feature Store online store), **Firehose Lambda transformations**, **Spark Structured Streaming** (Glue streaming jobs, EMR), **Managed Service for Apache Flink** (stateful windows, joins of streams), EventBridge Pipes enrichment.
-- **Exam triggers:** "transform each streaming record before storage with minimal ops" → **Firehose + Lambda transform**. "Windowed aggregations over streams" → **Flink** (or Spark Structured Streaming).
+- **Lambda** <b>o</b>n <b>Kine</b>sis/MSK/<b>Sim</b>ple <b>Que</b>ue <b>Serv</b>ice (SQS) <b>eve</b>nt <b>sou</b>rce <b>mapp</b>ings (<b>p</b>er-<b>rec</b>ord <b>trans</b>forms, <b>enric</b>hment, <b>writ</b>ing <b>feat</b>ures <b>t</b>o <b>Feat</b>ure <b>Sto</b>re <b>onl</b>ine <b>sto</b>re), **Firehose Lambda transformations**, **Spark Structured Streaming** (<b>Gl</b>ue <b>strea</b>ming <b>jo</b>bs, EMR), **Managed Service for Apache Flink** (<b>stat</b>eful <b>wind</b>ows, <b>joi</b>ns <b>o</b>f <b>stre</b>ams), <b>EventB</b>ridge <b>Pip</b>es <b>enric</b>hment.
+- **Exam triggers:** "<b>trans</b>form <b>ea</b>ch <b>strea</b>ming <b>rec</b>ord <b>bef</b>ore <b>stor</b>age <b>wi</b>th <b>mini</b>mal <b>o</b>ps" → **Firehose + Lambda transform**. "<b>Wind</b>owed <b>aggreg</b>ations <b>ov</b>er <b>stre</b>ams" → **Flink** (<b>o</b>r <b>Spa</b>rk <b>Struc</b>tured <b>Strea</b>ming).
 
 ### Feature engineering techniques (skill 1.2.4)
 
-| Technique | What/when |
+| <b>Techn</b>ique | <b>Wh</b>at/<b>wh</b>en |
 |---|---|
-| **Normalization (min-max)** | Scale to [0,1]; bounded features; neural nets, k-NN |
-| **Standardization (z-score)** | Mean 0, std 1; linear models, SVM, Principal Component Analysis (PCA), gradient methods; robust when distributions roughly normal |
-| **Robust scaling** | Uses median/IQR; outlier-heavy features |
-| **Log transformation** | Compress right-skewed data (income, counts); handle with log(x+1) for zeros |
-| **Binning (discretization)** | Group continuous values (age bands) to capture non-linear effects/reduce noise; quantile vs equal-width bins |
-| **Feature splitting** | Split composite fields (timestamp → hour/day/month/weekday; address → city/zip; full name → first/last) |
-| **[One-hot](00-ml-basics.md#encoding-categorical-data) encoding** | Nominal categories with few values |
-| **Label/ordinal encoding** | Ordered categories |
-| **Target/frequency encoding, embeddings** | High-cardinality categories |
-| **Feature crossing / interactions** | Combine features (lat × long buckets) |
-| **Text features** | Bag-of-words, **Term Frequency–Inverse Document Frequency (TF-IDF)**, n-grams, embeddings |
-| **Imputation** | Mean/median/mode, model-based, add "missing" indicator |
-| **Dimensionality reduction** | PCA, [feature selection](00-ml-basics.md#feature-selection-and-dimensionality-reduction) by importance/correlation |
+| **Normalization (min-max)** | <b>Sca</b>le <b>t</b>o [0,1]; <b>boun</b>ded <b>feat</b>ures; <b>neu</b>ral <b>ne</b>ts, <b>k</b>-NN |
+| **Standardization (z-score)** | <b>Me</b>an 0, <b>s</b>td 1; <b>lin</b>ear <b>mod</b>els, SVM, <b>Princ</b>ipal <b>Compo</b>nent <b>Anal</b>ysis (PCA), <b>grad</b>ient <b>meth</b>ods; <b>rob</b>ust <b>wh</b>en <b>distrib</b>utions <b>roug</b>hly <b>nor</b>mal |
+| **Robust scaling** | <b>Us</b>es <b>med</b>ian/IQR; <b>outl</b>ier-<b>hea</b>vy <b>feat</b>ures |
+| **Log transformation** | <b>Comp</b>ress <b>rig</b>ht-<b>ske</b>wed <b>da</b>ta (<b>inc</b>ome, <b>cou</b>nts); <b>han</b>dle <b>wi</b>th <b>l</b>og(<b>x</b>+1) <b>f</b>or <b>zer</b>os |
+| **Binning (discretization)** | <b>Gro</b>up <b>conti</b>nuous <b>val</b>ues (<b>a</b>ge <b>ban</b>ds) <b>t</b>o <b>capt</b>ure <b>n</b>on-<b>lin</b>ear <b>effe</b>cts/<b>red</b>uce <b>noi</b>se; <b>quan</b>tile <b>v</b>s <b>equ</b>al-<b>wid</b>th <b>bi</b>ns |
+| **Feature splitting** | <b>Spl</b>it <b>compo</b>site <b>fie</b>lds (<b>times</b>tamp → <b>ho</b>ur/<b>d</b>ay/<b>mon</b>th/<b>week</b>day; <b>addr</b>ess → <b>ci</b>ty/<b>z</b>ip; <b>fu</b>ll <b>na</b>me → <b>fir</b>st/<b>la</b>st) |
+| **[One-hot](00-ml-basics.md#encoding-categorical-data) encoding** | <b>Nomi</b>nal <b>categ</b>ories <b>wi</b>th <b>f</b>ew <b>val</b>ues |
+| **Label/ordinal encoding** | <b>Orde</b>red <b>categ</b>ories |
+| **Target/frequency encoding, embeddings** | <b>Hi</b>gh-<b>cardin</b>ality <b>categ</b>ories |
+| **Feature crossing / interactions** | <b>Comb</b>ine <b>feat</b>ures (<b>l</b>at <b>×</b> <b>lo</b>ng <b>buck</b>ets) |
+| **Text features** | <b>B</b>ag-<b>o</b>f-<b>wor</b>ds, **Term Frequency–Inverse Document Frequency (TF-IDF)**, <b>n</b>-<b>gra</b>ms, <b>embed</b>dings |
+| **Imputation** | <b>Me</b>an/<b>med</b>ian/<b>mo</b>de, <b>mod</b>el-<b>bas</b>ed, <b>a</b>dd "<b>miss</b>ing" <b>indic</b>ator |
+| **Dimensionality reduction** | PCA, [<b>feat</b>ure <b>selec</b>tion](00-ml-basics.md#feature-selection-and-dimensionality-reduction) <b>b</b>y <b>impor</b>tance/<b>correl</b>ation |
 
-- **Key rule**: fit scalers/encoders on **training data only**, then apply to validation/test/inference (avoid leakage); persist the transformation with the model (inference pipeline/preprocessing container).
-- Tree-based models (XGBoost, random forest) don't need scaling; distance-based and gradient-based ones do.
-- **Exam triggers:** "income feature heavily right-skewed" → **log transform**. "Features on very different scales for k-means" → **standardize/normalize**. "Date column unusable" → **split into components**.
+- **Key rule**: <b>f</b>it <b>scal</b>ers/<b>enco</b>ders <b>o</b>n **training data only**, <b>th</b>en <b>app</b>ly <b>t</b>o <b>valid</b>ation/<b>te</b>st/<b>infer</b>ence (<b>avo</b>id <b>leak</b>age); <b>pers</b>ist <b>t</b>he <b>transfo</b>rmation <b>wi</b>th <b>t</b>he <b>mod</b>el (<b>infer</b>ence <b>pipe</b>line/<b>preproc</b>essing <b>conta</b>iner).
+- <b>Tr</b>ee-<b>bas</b>ed <b>mod</b>els (<b>XGBo</b>ost, <b>ran</b>dom <b>for</b>est) <b>don</b>'t <b>ne</b>ed <b>scal</b>ing; <b>dist</b>ance-<b>bas</b>ed <b>a</b>nd <b>grad</b>ient-<b>bas</b>ed <b>on</b>es <b>d</b>o.
+- **Exam triggers:** "<b>inc</b>ome <b>feat</b>ure <b>heav</b>ily <b>rig</b>ht-<b>ske</b>wed" → **log transform**. "<b>Feat</b>ures <b>o</b>n <b>ve</b>ry <b>diffe</b>rent <b>sca</b>les <b>f</b>or <b>k</b>-<b>mea</b>ns" → **standardize/normalize**. "<b>Da</b>te <b>col</b>umn <b>unus</b>able" → **split into components**.
 
 ### Embedding models (skill 1.2.5) 🆕 `[also: AIP]`
 
-- **What**: models that turn text/images into dense vectors for search, clustering, [classification](00-ml-basics.md#supervised-unsupervised-self-supervised-and-reinforcement-learning) and RAG. Options: **Amazon Titan Text Embeddings V2** (configurable 256/512/1024 dimensions, normalization, multilingual), **Titan Multimodal Embeddings** / **Amazon Nova multimodal embeddings** (text + image in the same space), **Cohere Embed** (multilingual) on Bedrock; open models (sentence-transformers, BGE, E5, CLIP) hosted on **SageMaker AI** (JumpStart) or **BlazingText** (Word2Vec) for word embeddings.
-- **Configuration**: choose dimension (smaller = cheaper storage/faster search, slightly lower accuracy), **normalize** vectors when using cosine/inner product, max input [tokens](00-ml-basics.md#tokens-and-context-window) (chunk to fit), batch embedding (Bedrock **batch inference** for large corpora), consistent model for indexing and querying (re-embed everything if you change models), input type hints (query vs document for some models).
-- **Calling**: Bedrock `InvokeModel` with the embedding model ID (returns `embedding` array); SageMaker endpoint for self-hosted models.
-- **Exam triggers:** "semantic search across text and product images" → **multimodal embeddings**. "Reduce vector storage cost with acceptable accuracy [loss](00-ml-basics.md#loss-function-and-gradient-descent)" → **smaller embedding dimension / quantization**. "Embed 100 million documents cheaply" → **batch inference**.
+- **What**: <b>mod</b>els <b>th</b>at <b>tu</b>rn <b>te</b>xt/<b>ima</b>ges <b>in</b>to <b>den</b>se <b>vect</b>ors <b>f</b>or <b>sea</b>rch, <b>clust</b>ering, [<b>classif</b>ication](00-ml-basics.md#supervised-unsupervised-self-supervised-and-reinforcement-learning) <b>a</b>nd RAG. <b>Opti</b>ons: **Amazon Titan Text Embeddings V2** (<b>config</b>urable 256/512/1024 <b>dimen</b>sions, <b>normali</b>zation, <b>multil</b>ingual), **Titan Multimodal Embeddings** / **Amazon Nova multimodal embeddings** (<b>te</b>xt + <b>ima</b>ge <b>i</b>n <b>t</b>he <b>sa</b>me <b>spa</b>ce), **Cohere Embed** (<b>multil</b>ingual) <b>o</b>n <b>Bedr</b>ock; <b>op</b>en <b>mod</b>els (<b>sent</b>ence-<b>transf</b>ormers, BGE, E5, CLIP) <b>hos</b>ted <b>o</b>n **SageMaker AI** (<b>JumpS</b>tart) <b>o</b>r **BlazingText** (Word2Vec) <b>f</b>or <b>wo</b>rd <b>embed</b>dings.
+- **Configuration**: <b>cho</b>ose <b>dimen</b>sion (<b>smal</b>ler = <b>chea</b>per <b>stor</b>age/<b>fas</b>ter <b>sea</b>rch, <b>slig</b>htly <b>low</b>er <b>accu</b>racy), **normalize** <b>vect</b>ors <b>wh</b>en <b>usi</b>ng <b>cos</b>ine/<b>inn</b>er <b>prod</b>uct, <b>m</b>ax <b>inp</b>ut [<b>tok</b>ens](00-ml-basics.md#tokens-and-context-window) (<b>chu</b>nk <b>t</b>o <b>f</b>it), <b>bat</b>ch <b>embed</b>ding (<b>Bedr</b>ock **batch inference** <b>f</b>or <b>lar</b>ge <b>corp</b>ora), <b>consi</b>stent <b>mod</b>el <b>f</b>or <b>inde</b>xing <b>a</b>nd <b>quer</b>ying (<b>r</b>e-<b>emb</b>ed <b>every</b>thing <b>i</b>f <b>y</b>ou <b>cha</b>nge <b>mod</b>els), <b>inp</b>ut <b>ty</b>pe <b>hin</b>ts (<b>que</b>ry <b>v</b>s <b>docu</b>ment <b>f</b>or <b>so</b>me <b>mod</b>els).
+- **Calling**: <b>Bedr</b>ock `InvokeModel` <b>wi</b>th <b>t</b>he <b>embed</b>ding <b>mod</b>el ID (<b>retu</b>rns `embedding` <b>arr</b>ay); <b>SageM</b>aker <b>endp</b>oint <b>f</b>or <b>se</b>lf-<b>hos</b>ted <b>mod</b>els.
+- **Exam triggers:** "<b>sema</b>ntic <b>sea</b>rch <b>acr</b>oss <b>te</b>xt <b>a</b>nd <b>prod</b>uct <b>ima</b>ges" → **multimodal embeddings**. "<b>Red</b>uce <b>vec</b>tor <b>stor</b>age <b>co</b>st <b>wi</b>th <b>accep</b>table <b>accu</b>racy [<b>lo</b>ss](00-ml-basics.md#loss-function-and-gradient-descent)" → **smaller embedding dimension / quantization**. "<b>Emb</b>ed 100 <b>mill</b>ion <b>docum</b>ents <b>chea</b>ply" → **batch inference**.
 
 ### Advanced text pre-processing (skill 1.2.6) 🆕
 
-- **Tokenization**: splitting text into tokens. Classic NLP: word tokenization, lowercasing, stop-word removal, stemming/lemmatization, n-grams. Modern models use **subword tokenizers** (Byte-Pair Encoding [BPE], WordPiece, SentencePiece) tied to the model: always use the model's own tokenizer, count tokens to fit context windows/cost, handle special tokens and max sequence length (truncation/padding).
-- **Normalization**: Unicode normalization, whitespace/HTML stripping, de-duplication, language detection (Comprehend), spelling correction where appropriate, consistent casing for case-insensitive models.
-- **Domain-specific augmentation**: synonym/terminology replacement using domain dictionaries, **back-translation** (Translate to another language and back), paraphrasing with a Large Language Model (LLM), entity swapping, template-based synthetic examples, **synthetic data generation** with Foundation Models (FMs) for rare classes (validate quality); custom vocabularies (Transcribe), custom entity recognizers (Comprehend).
-- **Exam triggers:** "too little training text for a rare intent" → **augmentation** (back-translation/LLM paraphrase). "Inputs exceed model context" → tokenize/count and **chunk/truncate**.
+- **Tokenization**: <b>split</b>ting <b>te</b>xt <b>in</b>to <b>tok</b>ens. <b>Clas</b>sic NLP: <b>wo</b>rd <b>tokeni</b>zation, <b>lowerc</b>asing, <b>st</b>op-<b>wo</b>rd <b>remo</b>val, <b>stem</b>ming/<b>lemmati</b>zation, <b>n</b>-<b>gra</b>ms. <b>Mod</b>ern <b>mod</b>els <b>u</b>se **subword tokenizers** (<b>By</b>te-<b>Pa</b>ir <b>Enco</b>ding [BPE], <b>WordP</b>iece, <b>Sentenc</b>ePiece) <b>ti</b>ed <b>t</b>o <b>t</b>he <b>mod</b>el: <b>alw</b>ays <b>u</b>se <b>t</b>he <b>mode</b>l's <b>o</b>wn <b>token</b>izer, <b>cou</b>nt <b>tok</b>ens <b>t</b>o <b>f</b>it <b>cont</b>ext <b>wind</b>ows/<b>co</b>st, <b>han</b>dle <b>spec</b>ial <b>tok</b>ens <b>a</b>nd <b>m</b>ax <b>sequ</b>ence <b>len</b>gth (<b>trunc</b>ation/<b>padd</b>ing).
+- **Normalization**: <b>Unic</b>ode <b>normali</b>zation, <b>white</b>space/HTML <b>strip</b>ping, <b>d</b>e-<b>duplic</b>ation, <b>lang</b>uage <b>detec</b>tion (<b>Compr</b>ehend), <b>spel</b>ling <b>corre</b>ction <b>whe</b>re <b>approp</b>riate, <b>consi</b>stent <b>cas</b>ing <b>f</b>or <b>ca</b>se-<b>insens</b>itive <b>mod</b>els.
+- **Domain-specific augmentation**: <b>syno</b>nym/<b>termin</b>ology <b>replac</b>ement <b>usi</b>ng <b>dom</b>ain <b>dictio</b>naries, **back-translation** (<b>Trans</b>late <b>t</b>o <b>anot</b>her <b>lang</b>uage <b>a</b>nd <b>ba</b>ck), <b>paraph</b>rasing <b>wi</b>th <b>a</b> <b>Lar</b>ge <b>Lang</b>uage <b>Mod</b>el (LLM), <b>ent</b>ity <b>swap</b>ping, <b>temp</b>late-<b>bas</b>ed <b>synth</b>etic <b>exam</b>ples, **synthetic data generation** <b>wi</b>th <b>Found</b>ation <b>Mod</b>els (FMs) <b>f</b>or <b>ra</b>re <b>clas</b>ses (<b>vali</b>date <b>qual</b>ity); <b>cus</b>tom <b>vocabu</b>laries (<b>Trans</b>cribe), <b>cus</b>tom <b>ent</b>ity <b>recogn</b>izers (<b>Compr</b>ehend).
+- **Exam triggers:** "<b>t</b>oo <b>lit</b>tle <b>trai</b>ning <b>te</b>xt <b>f</b>or <b>a</b> <b>ra</b>re <b>int</b>ent" → **augmentation** (<b>ba</b>ck-<b>transl</b>ation/LLM <b>parap</b>hrase). "<b>Inp</b>uts <b>exc</b>eed <b>mod</b>el <b>cont</b>ext" → <b>toke</b>nize/<b>cou</b>nt <b>a</b>nd **chunk/truncate**.
 
 ### Preparing documents for RAG (skill 1.2.7) 🆕 `[also: AIP]`
 
-- **Parsing**: extract text from PDFs, HTML, Office docs, images and tables (Bedrock Knowledge Bases parsers: default text parsing, **foundation model parsing** or **Bedrock Data Automation** for complex layouts/tables/figures; Textract).
-- **Chunking strategies** (Bedrock Knowledge Bases options):
-  - **Fixed-size** (max tokens + **overlap %**): simple, predictable.
-  - **Default** (~300 tokens, sentence-aware).
-  - **Hierarchical**: small child chunks for precise retrieval, larger parent chunks returned for context.
-  - **Semantic**: split where meaning changes (embedding similarity), better coherence, more cost.
-  - **No chunking** (pre-chunked files), or **custom chunking with a Lambda** (e.g., LangChain/LlamaIndex splitters, splitting by headings/sections/table rows).
-  - Trade-offs: small chunks = precise but lose context; large = context but noisy and token-costly; overlap preserves continuity.
-- **Metadata extraction**: attach metadata (source, title, author, date, department, access level, product) via **`.metadata.json` sidecar files** in S3 or extracted by Lambda/LLM; enables **metadata filtering** at query time (e.g., only documents for this tenant/year) and citations.
-- **Cleaning**: remove boilerplate (headers/footers/navigation), dedupe, fix encoding, redact PII before indexing, keep tables as structured text.
-- **Exam triggers:** "answers miss context because chunks cut sections in half" → **hierarchical/semantic chunking or larger overlap**. "Users should only retrieve their department's documents" → **metadata + filtering**. "Complex PDFs with tables parsed poorly" → **FM-based parsing / Bedrock Data Automation**.
+- **Parsing**: <b>extr</b>act <b>te</b>xt <b>fr</b>om PDFs, HTML, <b>Off</b>ice <b>do</b>cs, <b>ima</b>ges <b>a</b>nd <b>tab</b>les (<b>Bedr</b>ock <b>Knowl</b>edge <b>Bas</b>es <b>pars</b>ers: <b>defa</b>ult <b>te</b>xt <b>pars</b>ing, **foundation model parsing** <b>o</b>r **Bedrock Data Automation** <b>f</b>or <b>comp</b>lex <b>layo</b>uts/<b>tab</b>les/<b>figu</b>res; <b>Text</b>ract).
+- **Chunking strategies** (<b>Bedr</b>ock <b>Knowl</b>edge <b>Bas</b>es <b>opti</b>ons):
+  - **Fixed-size** (<b>m</b>ax <b>tok</b>ens + **overlap %**): <b>sim</b>ple, <b>predic</b>table.
+  - **Default** (~300 <b>tok</b>ens, <b>sent</b>ence-<b>awa</b>re).
+  - **Hierarchical**: <b>sma</b>ll <b>chi</b>ld <b>chu</b>nks <b>f</b>or <b>prec</b>ise <b>retri</b>eval, <b>lar</b>ger <b>par</b>ent <b>chu</b>nks <b>retu</b>rned <b>f</b>or <b>cont</b>ext.
+  - **Semantic**: <b>spl</b>it <b>whe</b>re <b>mean</b>ing <b>chan</b>ges (<b>embed</b>ding <b>simil</b>arity), <b>bet</b>ter <b>coher</b>ence, <b>mo</b>re <b>co</b>st.
+  - **No chunking** (<b>p</b>re-<b>chun</b>ked <b>fil</b>es), <b>o</b>r **custom chunking with a Lambda** (<b>e</b>.g., <b>LangC</b>hain/<b>Llama</b>Index <b>split</b>ters, <b>split</b>ting <b>b</b>y <b>head</b>ings/<b>sect</b>ions/<b>tab</b>le <b>ro</b>ws).
+  - <b>Tra</b>de-<b>of</b>fs: <b>sma</b>ll <b>chu</b>nks = <b>prec</b>ise <b>b</b>ut <b>lo</b>se <b>cont</b>ext; <b>lar</b>ge = <b>cont</b>ext <b>b</b>ut <b>noi</b>sy <b>a</b>nd <b>tok</b>en-<b>cos</b>tly; <b>over</b>lap <b>prese</b>rves <b>conti</b>nuity.
+- **Metadata extraction**: <b>att</b>ach <b>meta</b>data (<b>sou</b>rce, <b>tit</b>le, <b>aut</b>hor, <b>da</b>te, <b>depar</b>tment, <b>acc</b>ess <b>lev</b>el, <b>prod</b>uct) <b>v</b>ia **`.metadata.json` sidecar files** <b>i</b>n S3 <b>o</b>r <b>extra</b>cted <b>b</b>y <b>Lam</b>bda/LLM; <b>enab</b>les **metadata filtering** <b>a</b>t <b>que</b>ry <b>ti</b>me (<b>e</b>.g., <b>on</b>ly <b>docum</b>ents <b>f</b>or <b>th</b>is <b>ten</b>ant/<b>ye</b>ar) <b>a</b>nd <b>citat</b>ions.
+- **Cleaning**: <b>rem</b>ove <b>boiler</b>plate (<b>head</b>ers/<b>foot</b>ers/<b>navig</b>ation), <b>ded</b>upe, <b>f</b>ix <b>enco</b>ding, <b>red</b>act PII <b>bef</b>ore <b>inde</b>xing, <b>ke</b>ep <b>tab</b>les <b>a</b>s <b>struc</b>tured <b>te</b>xt.
+- **Exam triggers:** "<b>answ</b>ers <b>mi</b>ss <b>cont</b>ext <b>beca</b>use <b>chu</b>nks <b>c</b>ut <b>sect</b>ions <b>i</b>n <b>ha</b>lf" → **hierarchical/semantic chunking or larger overlap**. "<b>Use</b>rs <b>sho</b>uld <b>on</b>ly <b>retr</b>ieve <b>the</b>ir <b>depart</b>ment's <b>docum</b>ents" → **metadata + filtering**. "<b>Comp</b>lex PDFs <b>wi</b>th <b>tab</b>les <b>par</b>sed <b>poo</b>rly" → **FM-based parsing / Bedrock Data Automation**.
 
 ### Masking, redacting and anonymizing data (skill 1.2.8) 🆕
 
-| Tool | Use |
+| <b>To</b>ol | <b>U</b>se |
 |---|---|
-| **Amazon Macie** | Discover PII/sensitive data in S3 buckets (managed + custom identifiers) |
-| **Amazon Comprehend** `DetectPiiEntities`/`ContainsPiiEntities`, PII [redaction](00-ml-basics.md#masking-redaction-and-anonymization) jobs | Find and redact PII in text (names, SSNs, cards, addresses…) |
-| **Comprehend Medical** `DetectPHI` | PHI in clinical text |
-| **Amazon Transcribe** PII redaction | Redact PII in transcripts (and audio for Call Analytics) |
-| **AWS Glue sensitive data detection** / Glue Studio "Detect PII" transform | Detect and mask/hash PII columns in ETL |
-| **Glue DataBrew** | Masking/redaction, hashing, encryption transforms on columns |
-| **Data Wrangler** | Custom transforms to drop/hash/encrypt columns |
-| **Bedrock Guardrails sensitive information filters** | Mask/block PII in prompts and responses |
-| **CloudWatch Logs data protection** | Mask PII in logs |
-| **S3 Object Lambda** | Redact on read |
+| **Amazon Macie** | <b>Disc</b>over PII/<b>sensi</b>tive <b>da</b>ta <b>i</b>n S3 <b>buck</b>ets (<b>mana</b>ged + <b>cus</b>tom <b>identi</b>fiers) |
+| **Amazon Comprehend** `DetectPiiEntities`/`ContainsPiiEntities`, PII [<b>redac</b>tion](00-ml-basics.md#masking-redaction-and-anonymization) <b>jo</b>bs | <b>Fi</b>nd <b>a</b>nd <b>red</b>act PII <b>i</b>n <b>te</b>xt (<b>nam</b>es, SSNs, <b>car</b>ds, <b>addre</b>sses…) |
+| **Comprehend Medical** `DetectPHI` | PHI <b>i</b>n <b>clin</b>ical <b>te</b>xt |
+| **Amazon Transcribe** PII <b>redac</b>tion | <b>Red</b>act PII <b>i</b>n <b>transc</b>ripts (<b>a</b>nd <b>aud</b>io <b>f</b>or <b>Ca</b>ll <b>Analy</b>tics) |
+| **AWS Glue sensitive data detection** / <b>Gl</b>ue <b>Stu</b>dio "<b>Det</b>ect PII" <b>trans</b>form | <b>Det</b>ect <b>a</b>nd <b>ma</b>sk/<b>ha</b>sh PII <b>colu</b>mns <b>i</b>n ETL |
+| **Glue DataBrew** | <b>Mask</b>ing/<b>redac</b>tion, <b>hash</b>ing, <b>encry</b>ption <b>trans</b>forms <b>o</b>n <b>colu</b>mns |
+| **Data Wrangler** | <b>Cus</b>tom <b>trans</b>forms <b>t</b>o <b>dr</b>op/<b>ha</b>sh/<b>encr</b>ypt <b>colu</b>mns |
+| **Bedrock Guardrails sensitive information filters** | <b>Ma</b>sk/<b>blo</b>ck PII <b>i</b>n <b>prom</b>pts <b>a</b>nd <b>respo</b>nses |
+| **CloudWatch Logs data protection** | <b>Ma</b>sk PII <b>i</b>n <b>lo</b>gs |
+| **S3 Object Lambda** | <b>Red</b>act <b>o</b>n <b>re</b>ad |
 
-- **Techniques**: drop columns, **masking** (partial), **hashing** (one-way, salted to resist lookup), **tokenization** (reversible mapping in a secure vault), **generalization** (age → age band, zip → region), **noise/differential privacy**, **synthetic data** replacing real records, k-anonymity checks.
-- **Exam triggers:** "remove PII from support transcripts before training an LLM" → **Comprehend/Transcribe PII redaction**. "Mask PII columns in a Glue ETL pipeline" → **Glue sensitive data detection**. "Which S3 buckets contain PII?" → **Macie**.
+- **Techniques**: <b>dr</b>op <b>colu</b>mns, **masking** (<b>part</b>ial), **hashing** (<b>o</b>ne-<b>w</b>ay, <b>sal</b>ted <b>t</b>o <b>res</b>ist <b>loo</b>kup), **tokenization** (<b>rever</b>sible <b>mapp</b>ing <b>i</b>n <b>a</b> <b>sec</b>ure <b>vau</b>lt), **generalization** (<b>a</b>ge → <b>a</b>ge <b>ba</b>nd, <b>z</b>ip → <b>reg</b>ion), **noise/differential privacy**, **synthetic data** <b>repla</b>cing <b>re</b>al <b>reco</b>rds, <b>k</b>-<b>anony</b>mity <b>che</b>cks.
+- **Exam triggers:** "<b>rem</b>ove PII <b>fr</b>om <b>supp</b>ort <b>transc</b>ripts <b>bef</b>ore <b>trai</b>ning <b>a</b>n LLM" → **Comprehend/Transcribe PII redaction**. "<b>Ma</b>sk PII <b>colu</b>mns <b>i</b>n <b>a</b> <b>Gl</b>ue ETL <b>pipe</b>line" → **Glue sensitive data detection**. "<b>Whi</b>ch S3 <b>buck</b>ets <b>cont</b>ain PII?" → **Macie**.
 
 ### Preparing data for FM fine-tuning, continued pre-training and distillation (skill 1.2.9) 🆕 `[also: AIP]`
 
-| Customization | Data needed | Bedrock format (JSONL in S3) |
+| <b>Customi</b>zation | <b>Da</b>ta <b>nee</b>ded | <b>Bedr</b>ock <b>for</b>mat (JSONL <b>i</b>n S3) |
 |---|---|---|
-| **Fine-tuning** (supervised) | **Labeled** prompt → ideal response pairs (hundreds to thousands, high quality, task-specific) | `{"prompt": "...", "completion": "..."}` for text models; **conversational/Converse format** (`system`, `messages` with `user`/`assistant` roles) for chat models like Nova/Claude; image-text pairs for multimodal |
-| **Continued pre-training** | **Unlabeled** domain text (large volume) to teach vocabulary/knowledge | `{"input": "..."}` |
-| **Distillation** | **Prompts** (and optionally invocation logs); the **teacher** model generates responses used to train a smaller **student** | Prompts in JSONL or production invocation logs |
-| **Reinforcement fine-tuning** | Prompts + reward functions/graders | Model-specific |
+| **Fine-tuning** (<b>super</b>vised) | **Labeled** <b>pro</b>mpt → <b>ide</b>al <b>resp</b>onse <b>pai</b>rs (<b>hund</b>reds <b>t</b>o <b>thous</b>ands, <b>hi</b>gh <b>qual</b>ity, <b>ta</b>sk-<b>spec</b>ific) | `{"prompt": "...", "completion": "..."}` <b>f</b>or <b>te</b>xt <b>mod</b>els; **conversational/Converse format** (`system`, `messages` <b>wi</b>th `user`/`assistant` <b>rol</b>es) <b>f</b>or <b>ch</b>at <b>mod</b>els <b>li</b>ke <b>No</b>va/<b>Cla</b>ude; <b>ima</b>ge-<b>te</b>xt <b>pai</b>rs <b>f</b>or <b>multi</b>modal |
+| **Continued pre-training** | **Unlabeled** <b>dom</b>ain <b>te</b>xt (<b>lar</b>ge <b>vol</b>ume) <b>t</b>o <b>tea</b>ch <b>vocab</b>ulary/<b>knowl</b>edge | `{"input": "..."}` |
+| **Distillation** | **Prompts** (<b>a</b>nd <b>optio</b>nally <b>invoc</b>ation <b>lo</b>gs); <b>t</b>he **teacher** <b>mod</b>el <b>gener</b>ates <b>respo</b>nses <b>us</b>ed <b>t</b>o <b>tra</b>in <b>a</b> <b>smal</b>ler **student** | <b>Prom</b>pts <b>i</b>n JSONL <b>o</b>r <b>produ</b>ction <b>invoc</b>ation <b>lo</b>gs |
+| **Reinforcement fine-tuning** | <b>Prom</b>pts + <b>rew</b>ard <b>funct</b>ions/<b>grad</b>ers | <b>Mod</b>el-<b>spec</b>ific |
 
-- **Dataset preparation steps**: collect representative examples → clean (dedupe, remove PII/toxic content, fix formatting) → validate schema (each line valid JSON with required keys) → respect **token limits** per record and record counts → split **training/validation** files → store in S3 with KMS encryption → grant the Bedrock customization **service role** access.
-- **SageMaker AI** alternatives: fine-tune open models with **JumpStart** or custom training scripts (Hugging Face, Parameter-Efficient Fine-Tuning [PEFT]/Low-Rank Adaptation [LoRA]), **SageMaker HyperPod** for large-scale training; **Amazon Nova customization** recipes.
-- **Exam triggers:** "teach a model company-specific style for support replies" → **fine-tuning with prompt/completion pairs**. "Model doesn't know industry jargon; lots of unlabeled documents" → **continued pre-training**. "Cut cost/latency by training a smaller model to mimic a large one" → **distillation**.
+- **Dataset preparation steps**: <b>coll</b>ect <b>represe</b>ntative <b>exam</b>ples → <b>cle</b>an (<b>ded</b>upe, <b>rem</b>ove PII/<b>tox</b>ic <b>cont</b>ent, <b>f</b>ix <b>forma</b>tting) → <b>vali</b>date <b>sch</b>ema (<b>ea</b>ch <b>li</b>ne <b>val</b>id JSON <b>wi</b>th <b>requ</b>ired <b>ke</b>ys) → <b>resp</b>ect **token limits** <b>p</b>er <b>rec</b>ord <b>a</b>nd <b>rec</b>ord <b>cou</b>nts → <b>spl</b>it **training/validation** <b>fil</b>es → <b>sto</b>re <b>i</b>n S3 <b>wi</b>th KMS <b>encry</b>ption → <b>gra</b>nt <b>t</b>he <b>Bedr</b>ock <b>customi</b>zation **service role** <b>acc</b>ess.
+- **SageMaker AI** <b>altern</b>atives: <b>fi</b>ne-<b>tu</b>ne <b>op</b>en <b>mod</b>els <b>wi</b>th **JumpStart** <b>o</b>r <b>cus</b>tom <b>trai</b>ning <b>scri</b>pts (<b>Hugg</b>ing <b>Fa</b>ce, <b>Param</b>eter-<b>Effic</b>ient <b>Fi</b>ne-<b>Tun</b>ing [PEFT]/<b>L</b>ow-<b>Ra</b>nk <b>Adapt</b>ation [<b>Lo</b>RA]), **SageMaker HyperPod** <b>f</b>or <b>lar</b>ge-<b>sca</b>le <b>trai</b>ning; **Amazon Nova customization** <b>reci</b>pes.
+- **Exam triggers:** "<b>tea</b>ch <b>a</b> <b>mod</b>el <b>comp</b>any-<b>spec</b>ific <b>sty</b>le <b>f</b>or <b>supp</b>ort <b>repl</b>ies" → **fine-tuning with prompt/completion pairs**. "<b>Mod</b>el <b>does</b>n't <b>kn</b>ow <b>indu</b>stry <b>jar</b>gon; <b>lo</b>ts <b>o</b>f <b>unlab</b>eled <b>docum</b>ents" → **continued pre-training**. "<b>C</b>ut <b>co</b>st/<b>late</b>ncy <b>b</b>y <b>trai</b>ning <b>a</b> <b>smal</b>ler <b>mod</b>el <b>t</b>o <b>mim</b>ic <b>a</b> <b>lar</b>ge <b>o</b>ne" → **distillation**.
 
 ---
 
@@ -285,79 +285,79 @@
 
 ### Data quality validation (skill 1.3.1) `[also: DEA]`
 
-- **AWS Glue Data Quality**: rules in **DQDL** (Data Quality Definition Language), e.g., `Completeness "age" > 0.95`, `IsUnique "id"`, `ColumnValues "amount" between 0 and 10000`, `RowCount > 1000`, `ReferentialIntegrity`, freshness; **recommendations** generated from data profiling; evaluate on Data Catalog tables or **inside Glue ETL jobs** (route bad rows, fail the job); **anomaly detection** on data statistics; results to CloudWatch/EventBridge.
-- **AWS Glue DataBrew**: **data profiling** (statistics, missing values, distributions, correlations), **data quality rulesets** validated in profile jobs.
-- **SageMaker Data Wrangler**: **Data Quality and Insights report** (duplicates, missing values, outliers, **target leakage**, class imbalance, feature correlation), quick model.
-- **SageMaker Model Monitor baselines** (data quality constraints/statistics for production data, Domain 4).
-- **Deequ** (open-source library behind Glue DQ) in Spark jobs.
-- **Exam triggers:** "stop the pipeline when > 5% of a column is null" → **Glue Data Quality rule in the job**. "Detect target leakage before training" → **Data Wrangler insights report**.
+- **AWS Glue Data Quality**: <b>rul</b>es <b>i</b>n **DQDL** (<b>Da</b>ta <b>Qual</b>ity <b>Defin</b>ition <b>Lang</b>uage), <b>e</b>.g., `Completeness "age" > 0.95`, `IsUnique "id"`, `ColumnValues "amount" between 0 and 10000`, `RowCount > 1000`, `ReferentialIntegrity`, <b>fresh</b>ness; **recommendations** <b>gener</b>ated <b>fr</b>om <b>da</b>ta <b>profi</b>ling; <b>eval</b>uate <b>o</b>n <b>Da</b>ta <b>Cata</b>log <b>tab</b>les <b>o</b>r **inside Glue ETL jobs** (<b>rou</b>te <b>b</b>ad <b>ro</b>ws, <b>fa</b>il <b>t</b>he <b>j</b>ob); **anomaly detection** <b>o</b>n <b>da</b>ta <b>stati</b>stics; <b>resu</b>lts <b>t</b>o <b>Cloud</b>Watch/<b>EventB</b>ridge.
+- **AWS Glue DataBrew**: **data profiling** (<b>stati</b>stics, <b>miss</b>ing <b>val</b>ues, <b>distrib</b>utions, <b>correl</b>ations), **data quality rulesets** <b>valid</b>ated <b>i</b>n <b>prof</b>ile <b>jo</b>bs.
+- **SageMaker Data Wrangler**: **Data Quality and Insights report** (<b>dupli</b>cates, <b>miss</b>ing <b>val</b>ues, <b>outl</b>iers, **target leakage**, <b>cla</b>ss <b>imbal</b>ance, <b>feat</b>ure <b>correl</b>ation), <b>qui</b>ck <b>mod</b>el.
+- **SageMaker Model Monitor baselines** (<b>da</b>ta <b>qual</b>ity <b>constr</b>aints/<b>stati</b>stics <b>f</b>or <b>produ</b>ction <b>da</b>ta, <b>Dom</b>ain 4).
+- **Deequ** (<b>op</b>en-<b>sou</b>rce <b>libr</b>ary <b>beh</b>ind <b>Gl</b>ue DQ) <b>i</b>n <b>Spa</b>rk <b>jo</b>bs.
+- **Exam triggers:** "<b>st</b>op <b>t</b>he <b>pipe</b>line <b>wh</b>en > 5% <b>o</b>f <b>a</b> <b>col</b>umn <b>i</b>s <b>nu</b>ll" → **Glue Data Quality rule in the job**. "<b>Det</b>ect <b>tar</b>get <b>leak</b>age <b>bef</b>ore <b>trai</b>ning" → **Data Wrangler insights report**.
 
 ### Labeling and annotation (skill 1.3.2) `[also: AIF]`
 
-- **Amazon SageMaker Ground Truth**: managed **labeling jobs** with **built-in task types** (image classification, bounding boxes, semantic segmentation, text classification, **named entity recognition**, video object tracking, 3D point clouds, custom templates); workforces: **Amazon Mechanical Turk** (public), **private workforce** (your employees; required for sensitive data), **vendor** workforces (AWS Marketplace); **automated data labeling (active learning)**: a model labels confident items, humans label the rest (lower cost); **[annotation](00-ml-basics.md#labeling) consolidation** (multiple workers per item); output **augmented manifest** for training; **label verification/adjustment** jobs.
-- **SageMaker Ground Truth Plus**: fully managed, expert workforce provided by AWS (you just submit data and requirements).
-- **Human feedback for GenAI**: Ground Truth for preference data/Reinforcement Learning from Human Feedback (RLHF), human evaluation jobs (Bedrock model evaluation with human workers), Amazon Augmented AI (A2I) human review loops for low-confidence predictions.
-- **Exam triggers:** "label 100,000 images at lowest cost" → **Ground Truth with automated labeling**. "Sensitive medical images must be labeled only by our staff" → **private workforce**. "Don't want to manage labelers at all" → **Ground Truth Plus**.
+- **Amazon SageMaker Ground Truth**: <b>mana</b>ged **labeling jobs** <b>wi</b>th **built-in task types** (<b>ima</b>ge <b>classif</b>ication, <b>boun</b>ding <b>box</b>es, <b>sema</b>ntic <b>segmen</b>tation, <b>te</b>xt <b>classif</b>ication, **named entity recognition**, <b>vid</b>eo <b>obj</b>ect <b>trac</b>king, 3D <b>poi</b>nt <b>clo</b>uds, <b>cus</b>tom <b>templ</b>ates); <b>workf</b>orces: **Amazon Mechanical Turk** (<b>pub</b>lic), **private workforce** (<b>yo</b>ur <b>emplo</b>yees; <b>requ</b>ired <b>f</b>or <b>sensi</b>tive <b>da</b>ta), **vendor** <b>workf</b>orces (AWS <b>Market</b>place); **automated data labeling (active learning)**: <b>a</b> <b>mod</b>el <b>lab</b>els <b>confi</b>dent <b>ite</b>ms, <b>hum</b>ans <b>lab</b>el <b>t</b>he <b>re</b>st (<b>low</b>er <b>co</b>st); **[annotation](00-ml-basics.md#labeling) consolidation** (<b>mult</b>iple <b>work</b>ers <b>p</b>er <b>it</b>em); <b>out</b>put **augmented manifest** <b>f</b>or <b>trai</b>ning; **label verification/adjustment** <b>jo</b>bs.
+- **SageMaker Ground Truth Plus**: <b>ful</b>ly <b>mana</b>ged, <b>exp</b>ert <b>workf</b>orce <b>prov</b>ided <b>b</b>y AWS (<b>y</b>ou <b>ju</b>st <b>sub</b>mit <b>da</b>ta <b>a</b>nd <b>requir</b>ements).
+- **Human feedback for GenAI**: <b>Gro</b>und <b>Tru</b>th <b>f</b>or <b>prefe</b>rence <b>da</b>ta/<b>Reinfor</b>cement <b>Lear</b>ning <b>fr</b>om <b>Hum</b>an <b>Feed</b>back (RLHF), <b>hum</b>an <b>evalu</b>ation <b>jo</b>bs (<b>Bedr</b>ock <b>mod</b>el <b>evalu</b>ation <b>wi</b>th <b>hum</b>an <b>work</b>ers), <b>Ama</b>zon <b>Augme</b>nted AI (A2I) <b>hum</b>an <b>rev</b>iew <b>loo</b>ps <b>f</b>or <b>l</b>ow-<b>confi</b>dence <b>predic</b>tions.
+- **Exam triggers:** "<b>lab</b>el 100,000 <b>ima</b>ges <b>a</b>t <b>low</b>est <b>co</b>st" → **Ground Truth with automated labeling**. "<b>Sensi</b>tive <b>medi</b>cal <b>ima</b>ges <b>mu</b>st <b>b</b>e <b>labe</b>led <b>on</b>ly <b>b</b>y <b>o</b>ur <b>sta</b>ff" → **private workforce**. "<b>Don</b>'t <b>wa</b>nt <b>t</b>o <b>man</b>age <b>labe</b>lers <b>a</b>t <b>a</b>ll" → **Ground Truth Plus**.
 
 ### Identifying and mitigating bias (skills 1.3.3, 1.3.4) `[also: AIF]`
 
-- **Amazon SageMaker Clarify** (pre-training bias metrics on the dataset, before training): choose the **facet** (sensitive attribute) and label:
-  - **Class Imbalance (CI)**: is one facet group under-represented?
-  - **Difference in Proportions of Labels (DPL)**: do groups get positive labels at different rates?
-  - **Kullback-Leibler divergence (KL) divergence (KL)**, **Jensen-Shannon (JS)**, **Lp-norm (LP)**, **Total Variation Distance (TVD)**, **Kolmogorov-Smirnov (KS)**: differences in label distributions between groups.
-  - **Conditional Demographic Disparity (CDD)**: disparity controlling for a group/strata variable.
-  - (Post-training bias metrics such as **Difference in Positive Proportions in Predicted Labels [DPPL]**, **disparate impact [DI]**, difference in recall/precision/accuracy, and **explainability** with [SHapley Additive exPlanations [SHAP]](00-ml-basics.md#shap) are in Domain 2/4.)
-  - Runs as a **Clarify processing job** (or inside Data Wrangler/Pipelines); reports in Studio.
-- **Mitigation techniques**: collect more representative data, **stratified dataset splitting** (keep group/label proportions in train/val/test), **shuffling** (avoid order effects, e.g., data sorted by date or class), **augmentation** of under-represented groups, **resampling/reweighting**, removing proxy features (zip code as proxy for race) carefully, balanced labeling instructions.
-- **Multimodal bias (skill 1.3.4)**: measure representation across **numeric** facets (age bins), **text** (demographic terms, language/dialect coverage, sentiment by group; Comprehend to tag), **images** (skin tone, gender, lighting, angles: Rekognition labels/attributes to profile, then rebalance or augment), and evaluate model performance per group; Bedrock model evaluation includes bias/robustness datasets for FMs.
-- **Exam triggers:** "check if loan approval labels differ by gender before training" → **Clarify pre-training bias (DPL)**. "Dataset sorted by class causes poor validation" → **shuffle**. "Validation set lacks rare class" → **stratified split**.
+- **Amazon SageMaker Clarify** (<b>p</b>re-<b>trai</b>ning <b>bi</b>as <b>metr</b>ics <b>o</b>n <b>t</b>he <b>data</b>set, <b>bef</b>ore <b>trai</b>ning): <b>cho</b>ose <b>t</b>he **facet** (<b>sensi</b>tive <b>attri</b>bute) <b>a</b>nd <b>lab</b>el:
+  - **Class Imbalance (CI)**: <b>i</b>s <b>o</b>ne <b>fac</b>et <b>gro</b>up <b>und</b>er-<b>repres</b>ented?
+  - **Difference in Proportions of Labels (DPL)**: <b>d</b>o <b>gro</b>ups <b>g</b>et <b>posi</b>tive <b>lab</b>els <b>a</b>t <b>diffe</b>rent <b>rat</b>es?
+  - **Kullback-Leibler divergence (KL) divergence (KL)**, **Jensen-Shannon (JS)**, **Lp-norm (LP)**, **Total Variation Distance (TVD)**, **Kolmogorov-Smirnov (KS)**: <b>differ</b>ences <b>i</b>n <b>lab</b>el <b>distrib</b>utions <b>betw</b>een <b>gro</b>ups.
+  - **Conditional Demographic Disparity (CDD)**: <b>dispa</b>rity <b>contro</b>lling <b>f</b>or <b>a</b> <b>gro</b>up/<b>str</b>ata <b>vari</b>able.
+  - (<b>Po</b>st-<b>trai</b>ning <b>bi</b>as <b>metr</b>ics <b>su</b>ch <b>a</b>s **Difference in Positive Proportions in Predicted Labels [DPPL]**, **disparate impact [DI]**, <b>diffe</b>rence <b>i</b>n <b>rec</b>all/<b>preci</b>sion/<b>accu</b>racy, <b>a</b>nd **explainability** <b>wi</b>th [<b>SHap</b>ley <b>Addi</b>tive <b>exPlan</b>ations [SHAP]](00-ml-basics.md#shap) <b>a</b>re <b>i</b>n <b>Dom</b>ain 2/4.)
+  - <b>Ru</b>ns <b>a</b>s <b>a</b> **Clarify processing job** (<b>o</b>r <b>ins</b>ide <b>Da</b>ta <b>Wran</b>gler/<b>Pipel</b>ines); <b>repo</b>rts <b>i</b>n <b>Stu</b>dio.
+- **Mitigation techniques**: <b>coll</b>ect <b>mo</b>re <b>represe</b>ntative <b>da</b>ta, **stratified dataset splitting** (<b>ke</b>ep <b>gro</b>up/<b>lab</b>el <b>propor</b>tions <b>i</b>n <b>tra</b>in/<b>v</b>al/<b>te</b>st), **shuffling** (<b>avo</b>id <b>ord</b>er <b>effe</b>cts, <b>e</b>.g., <b>da</b>ta <b>sor</b>ted <b>b</b>y <b>da</b>te <b>o</b>r <b>cla</b>ss), **augmentation** <b>o</b>f <b>und</b>er-<b>repres</b>ented <b>gro</b>ups, **resampling/reweighting**, <b>remo</b>ving <b>pro</b>xy <b>feat</b>ures (<b>z</b>ip <b>co</b>de <b>a</b>s <b>pro</b>xy <b>f</b>or <b>ra</b>ce) <b>caref</b>ully, <b>bala</b>nced <b>labe</b>ling <b>instru</b>ctions.
+- **Multimodal bias (skill 1.3.4)**: <b>meas</b>ure <b>represe</b>ntation <b>acr</b>oss **numeric** <b>fac</b>ets (<b>a</b>ge <b>bi</b>ns), **text** (<b>demogr</b>aphic <b>ter</b>ms, <b>lang</b>uage/<b>dial</b>ect <b>cove</b>rage, <b>senti</b>ment <b>b</b>y <b>gro</b>up; <b>Compr</b>ehend <b>t</b>o <b>t</b>ag), **images** (<b>sk</b>in <b>to</b>ne, <b>gen</b>der, <b>ligh</b>ting, <b>ang</b>les: <b>Rekogn</b>ition <b>lab</b>els/<b>attri</b>butes <b>t</b>o <b>prof</b>ile, <b>th</b>en <b>rebal</b>ance <b>o</b>r <b>augm</b>ent), <b>a</b>nd <b>eval</b>uate <b>mod</b>el <b>perfor</b>mance <b>p</b>er <b>gro</b>up; <b>Bedr</b>ock <b>mod</b>el <b>evalu</b>ation <b>incl</b>udes <b>bi</b>as/<b>robus</b>tness <b>data</b>sets <b>f</b>or FMs.
+- **Exam triggers:** "<b>che</b>ck <b>i</b>f <b>lo</b>an <b>appr</b>oval <b>lab</b>els <b>dif</b>fer <b>b</b>y <b>gen</b>der <b>bef</b>ore <b>trai</b>ning" → **Clarify pre-training bias (DPL)**. "<b>Data</b>set <b>sor</b>ted <b>b</b>y <b>cla</b>ss <b>cau</b>ses <b>po</b>or <b>valid</b>ation" → **shuffle**. "<b>Valid</b>ation <b>s</b>et <b>lac</b>ks <b>ra</b>re <b>cla</b>ss" → **stratified split**.
 
 ### Class imbalance (skill 1.3.5)
 
-| Data type | Techniques |
+| <b>Da</b>ta <b>ty</b>pe | <b>Techn</b>iques |
 |---|---|
-| **Numeric/tabular** | **Oversampling** (random, **Synthetic Minority Over-sampling Technique [SMOTE]**/ADASYN synthetic points), **undersampling** majority, **class weights** (e.g., XGBoost `scale_pos_weight`), threshold tuning, [ensemble](00-ml-basics.md#ensembles) methods |
-| **Text** | Augmentation (back-translation, paraphrase, synonym replacement, LLM-generated synthetic examples), oversampling, weighted loss |
-| **Images** | Augmentation (flip, rotate, crop, color jitter, noise), synthetic images, oversampling, weighted loss, focal loss |
-| **Evaluation** | Use **precision, recall, F1, PR-AUC**, per-class metrics, not accuracy |
+| **Numeric/tabular** | **Oversampling** (<b>ran</b>dom, **Synthetic Minority Over-sampling Technique [SMOTE]**/ADASYN <b>synth</b>etic <b>poi</b>nts), **undersampling** <b>majo</b>rity, **class weights** (<b>e</b>.g., <b>XGBo</b>ost `scale_pos_weight`), <b>thres</b>hold <b>tun</b>ing, [<b>ense</b>mble](00-ml-basics.md#ensembles) <b>meth</b>ods |
+| **Text** | <b>Augmen</b>tation (<b>ba</b>ck-<b>transl</b>ation, <b>parap</b>hrase, <b>syno</b>nym <b>replac</b>ement, LLM-<b>gener</b>ated <b>synth</b>etic <b>exam</b>ples), <b>oversa</b>mpling, <b>weig</b>hted <b>lo</b>ss |
+| **Images** | <b>Augmen</b>tation (<b>fl</b>ip, <b>rot</b>ate, <b>cr</b>op, <b>col</b>or <b>jit</b>ter, <b>noi</b>se), <b>synth</b>etic <b>ima</b>ges, <b>oversa</b>mpling, <b>weig</b>hted <b>lo</b>ss, <b>foc</b>al <b>lo</b>ss |
+| **Evaluation** | <b>U</b>se **precision, recall, F1, PR-AUC**, <b>p</b>er-<b>cla</b>ss <b>metr</b>ics, <b>n</b>ot <b>accu</b>racy |
 
-- **Exam triggers:** "fraud is 0.5% of data; model predicts all non-fraud" → **SMOTE/oversample + class weights + recall/F1/PR-AUC**. "XGBoost with imbalanced binary labels" → **`scale_pos_weight`**.
+- **Exam triggers:** "<b>fra</b>ud <b>i</b>s 0.5% <b>o</b>f <b>da</b>ta; <b>mod</b>el <b>pred</b>icts <b>a</b>ll <b>n</b>on-<b>fra</b>ud" → **SMOTE/oversample + class weights + recall/F1/PR-AUC**. "<b>XGBo</b>ost <b>wi</b>th <b>imbal</b>anced <b>bin</b>ary <b>lab</b>els" → **`scale_pos_weight`**.
 
 ### Validating AI training data integrity (skill 1.3.6) 🆕 `[also: AIP]`
 
-- **Prompt-response pair validation**: schema checks (valid JSONL, required keys, roles alternate correctly), length/token limits, **no empty or truncated responses**, consistency (response actually answers prompt), deduplication (exact and near-duplicate), label/format consistency, no leakage of evaluation prompts into training, correct language.
-- **Content safety screening**: detect toxic, hateful, sexual, violent content (Comprehend toxicity detection, **Bedrock Guardrails `ApplyGuardrail`** over each record, Rekognition content moderation for images), remove **PII/PHI** (Comprehend, Macie), remove copyrighted/licensed-restricted material, check for **data poisoning** (malicious/injected examples, backdoor triggers).
-- **Quality scoring**: **[LLM-as-a-judge](00-ml-basics.md#nlp-and-generation-metrics)** to rate examples, human spot checks (Ground Truth), automated rules in Glue Data Quality/Lambda.
-- **Provenance**: track dataset versions and sources (S3 versioning, lineage in SageMaker/MLflow).
-- **Exam triggers:** "ensure the fine-tuning dataset has no toxic or PII content" → **Guardrails/Comprehend screening + PII redaction**. "Many training records are malformed" → **schema validation** before the job.
+- **Prompt-response pair validation**: <b>sch</b>ema <b>che</b>cks (<b>val</b>id JSONL, <b>requ</b>ired <b>ke</b>ys, <b>rol</b>es <b>alter</b>nate <b>corre</b>ctly), <b>len</b>gth/<b>tok</b>en <b>lim</b>its, **no empty or truncated responses**, <b>consis</b>tency (<b>resp</b>onse <b>actu</b>ally <b>answ</b>ers <b>pro</b>mpt), <b>dedupli</b>cation (<b>exa</b>ct <b>a</b>nd <b>ne</b>ar-<b>dupli</b>cate), <b>lab</b>el/<b>for</b>mat <b>consis</b>tency, <b>n</b>o <b>leak</b>age <b>o</b>f <b>evalu</b>ation <b>prom</b>pts <b>in</b>to <b>trai</b>ning, <b>corr</b>ect <b>lang</b>uage.
+- **Content safety screening**: <b>det</b>ect <b>tox</b>ic, <b>hate</b>ful, <b>sex</b>ual, <b>viol</b>ent <b>cont</b>ent (<b>Compr</b>ehend <b>toxi</b>city <b>detec</b>tion, **Bedrock Guardrails `ApplyGuardrail`** <b>ov</b>er <b>ea</b>ch <b>rec</b>ord, <b>Rekogn</b>ition <b>cont</b>ent <b>moder</b>ation <b>f</b>or <b>ima</b>ges), <b>rem</b>ove **PII/PHI** (<b>Compr</b>ehend, <b>Mac</b>ie), <b>rem</b>ove <b>copyri</b>ghted/<b>lice</b>nsed-<b>restr</b>icted <b>mate</b>rial, <b>che</b>ck <b>f</b>or **data poisoning** (<b>malic</b>ious/<b>inje</b>cted <b>exam</b>ples, <b>back</b>door <b>trig</b>gers).
+- **Quality scoring**: **[LLM-as-a-judge](00-ml-basics.md#nlp-and-generation-metrics)** <b>t</b>o <b>ra</b>te <b>exam</b>ples, <b>hum</b>an <b>sp</b>ot <b>che</b>cks (<b>Gro</b>und <b>Tru</b>th), <b>autom</b>ated <b>rul</b>es <b>i</b>n <b>Gl</b>ue <b>Da</b>ta <b>Qual</b>ity/<b>Lam</b>bda.
+- **Provenance**: <b>tra</b>ck <b>data</b>set <b>vers</b>ions <b>a</b>nd <b>sour</b>ces (S3 <b>versi</b>oning, <b>line</b>age <b>i</b>n <b>SageM</b>aker/<b>MLf</b>low).
+- **Exam triggers:** "<b>ens</b>ure <b>t</b>he <b>fi</b>ne-<b>tun</b>ing <b>data</b>set <b>h</b>as <b>n</b>o <b>tox</b>ic <b>o</b>r PII <b>cont</b>ent" → **Guardrails/Comprehend screening + PII redaction**. "<b>Ma</b>ny <b>trai</b>ning <b>reco</b>rds <b>a</b>re <b>malfo</b>rmed" → **schema validation** <b>bef</b>ore <b>t</b>he <b>j</b>ob.
 
 ### Cleaning data (skill 1.3.7) 🆕
 
-- **Outliers**: detect with z-score (|z| > 3), IQR rule (below Q1 − 1.5×IQR or above Q3 + 1.5×IQR), **Random Cut Forest** (SageMaker built-in anomaly detection), visualizations; treat by capping/winsorizing, log transform, removal (if errors), or keep (if real rare events, e.g., fraud).
-- **Missing data imputation**: drop rows/columns (if few/useless), **mean/median** (numeric; median for skewed), **mode** (categorical), constant + missing-indicator column, **k-NN** or model-based imputation, forward/backward fill (time series).
-- **Deduplication**: exact duplicates (hash rows), fuzzy matching (**Glue FindMatches** ML transform, DataBrew), near-duplicate text (MinHash/embeddings similarity); dedupe **before** splitting to avoid train/test contamination.
-- **Other**: fix types/units/formats, standardize categories ("NY" vs "New York"), remove corrupt files/images, correct label noise.
-- **Tools**: DataBrew, Data Wrangler, Glue (FindMatches, transforms), Processing jobs (pandas/Spark), Glue Data Quality to verify.
-- **Exam triggers:** "duplicate customer records with slightly different spellings" → **Glue FindMatches**. "Skewed numeric feature with missing values" → **median imputation**.
+- **Outliers**: <b>det</b>ect <b>wi</b>th <b>z</b>-<b>sco</b>re (|<b>z</b>| > 3), IQR <b>ru</b>le (<b>bel</b>ow Q1 − 1.5×IQR <b>o</b>r <b>abo</b>ve Q3 + 1.5×IQR), **Random Cut Forest** (<b>SageM</b>aker <b>bui</b>lt-<b>i</b>n <b>anom</b>aly <b>detec</b>tion), <b>visuali</b>zations; <b>tre</b>at <b>b</b>y <b>capp</b>ing/<b>winsor</b>izing, <b>l</b>og <b>trans</b>form, <b>remo</b>val (<b>i</b>f <b>err</b>ors), <b>o</b>r <b>ke</b>ep (<b>i</b>f <b>re</b>al <b>ra</b>re <b>eve</b>nts, <b>e</b>.g., <b>fra</b>ud).
+- **Missing data imputation**: <b>dr</b>op <b>ro</b>ws/<b>colu</b>mns (<b>i</b>f <b>f</b>ew/<b>usel</b>ess), **mean/median** (<b>nume</b>ric; <b>med</b>ian <b>f</b>or <b>ske</b>wed), **mode** (<b>catego</b>rical), <b>cons</b>tant + <b>miss</b>ing-<b>indic</b>ator <b>col</b>umn, **k-NN** <b>o</b>r <b>mod</b>el-<b>bas</b>ed <b>imput</b>ation, <b>forw</b>ard/<b>back</b>ward <b>fi</b>ll (<b>ti</b>me <b>ser</b>ies).
+- **Deduplication**: <b>exa</b>ct <b>dupli</b>cates (<b>ha</b>sh <b>ro</b>ws), <b>fuz</b>zy <b>matc</b>hing (**Glue FindMatches** ML <b>trans</b>form, <b>Data</b>Brew), <b>ne</b>ar-<b>dupli</b>cate <b>te</b>xt (<b>MinH</b>ash/<b>embed</b>dings <b>simil</b>arity); <b>ded</b>upe **before** <b>split</b>ting <b>t</b>o <b>avo</b>id <b>tra</b>in/<b>te</b>st <b>contami</b>nation.
+- **Other**: <b>f</b>ix <b>typ</b>es/<b>uni</b>ts/<b>form</b>ats, <b>standa</b>rdize <b>categ</b>ories ("NY" <b>v</b>s "<b>N</b>ew <b>Yo</b>rk"), <b>rem</b>ove <b>corr</b>upt <b>fil</b>es/<b>ima</b>ges, <b>corr</b>ect <b>lab</b>el <b>noi</b>se.
+- **Tools**: <b>Data</b>Brew, <b>Da</b>ta <b>Wran</b>gler, <b>Gl</b>ue (<b>FindMa</b>tches, <b>trans</b>forms), <b>Proce</b>ssing <b>jo</b>bs (<b>pan</b>das/<b>Spa</b>rk), <b>Gl</b>ue <b>Da</b>ta <b>Qual</b>ity <b>t</b>o <b>ver</b>ify.
+- **Exam triggers:** "<b>dupli</b>cate <b>cust</b>omer <b>reco</b>rds <b>wi</b>th <b>slig</b>htly <b>diffe</b>rent <b>spell</b>ings" → **Glue FindMatches**. "<b>Ske</b>wed <b>nume</b>ric <b>feat</b>ure <b>wi</b>th <b>miss</b>ing <b>val</b>ues" → **median imputation**.
 
 ---
 
 ## Gotchas and exam traps
 
-- **File mode** downloads everything first; **Pipe/FastFile** stream; **FSx for Lustre** fastest repeated reads.
-- Fit scalers/encoders on **training data only**; avoid **leakage**; join features **point-in-time**.
-- Tree models don't need scaling; k-means/k-NN/neural nets do.
-- **Accuracy** is misleading with imbalance → precision/recall/F1/PR-AUC.
-- Feature Store: **online** = latest values, ms; **offline** = history in S3 for training.
-- Vector index **dimension** must equal the embedding model's output; changing embedding models means re-embedding.
-- **JSONL** for Bedrock customization; fine-tuning = labeled pairs; continued pre-training = unlabeled text; distillation = teacher → student.
-- **Macie** finds PII in S3; **Comprehend** redacts PII in text; **Glue** sensitive data detection in ETL.
-- **Clarify** pre-training bias (CI, DPL) uses the dataset, no model needed.
-- **Ground Truth** automated labeling = active learning; **private workforce** for sensitive data; **Plus** = AWS-managed workforce.
-- Dedupe before splitting.
+- **File mode** <b>downl</b>oads <b>every</b>thing <b>fir</b>st; **Pipe/FastFile** <b>str</b>eam; **FSx for Lustre** <b>fast</b>est <b>repe</b>ated <b>rea</b>ds.
+- <b>F</b>it <b>scal</b>ers/<b>enco</b>ders <b>o</b>n **training data only**; <b>avo</b>id **leakage**; <b>jo</b>in <b>feat</b>ures **point-in-time**.
+- <b>Tr</b>ee <b>mod</b>els <b>don</b>'t <b>ne</b>ed <b>scal</b>ing; <b>k</b>-<b>mea</b>ns/<b>k</b>-NN/<b>neu</b>ral <b>ne</b>ts <b>d</b>o.
+- **Accuracy** <b>i</b>s <b>misle</b>ading <b>wi</b>th <b>imbal</b>ance → <b>preci</b>sion/<b>rec</b>all/F1/PR-AUC.
+- <b>Feat</b>ure <b>Sto</b>re: **online** = <b>lat</b>est <b>val</b>ues, <b>m</b>s; **offline** = <b>hist</b>ory <b>i</b>n S3 <b>f</b>or <b>trai</b>ning.
+- <b>Vec</b>tor <b>ind</b>ex **dimension** <b>mu</b>st <b>equ</b>al <b>t</b>he <b>embed</b>ding <b>mode</b>l's <b>out</b>put; <b>chan</b>ging <b>embed</b>ding <b>mod</b>els <b>mea</b>ns <b>r</b>e-<b>embed</b>ding.
+- **JSONL** <b>f</b>or <b>Bedr</b>ock <b>customi</b>zation; <b>fi</b>ne-<b>tun</b>ing = <b>labe</b>led <b>pai</b>rs; <b>conti</b>nued <b>p</b>re-<b>trai</b>ning = <b>unlab</b>eled <b>te</b>xt; <b>distil</b>lation = <b>teac</b>her → <b>stud</b>ent.
+- **Macie** <b>fin</b>ds PII <b>i</b>n S3; **Comprehend** <b>reda</b>cts PII <b>i</b>n <b>te</b>xt; **Glue** <b>sensi</b>tive <b>da</b>ta <b>detec</b>tion <b>i</b>n ETL.
+- **Clarify** <b>p</b>re-<b>trai</b>ning <b>bi</b>as (CI, DPL) <b>us</b>es <b>t</b>he <b>data</b>set, <b>n</b>o <b>mod</b>el <b>nee</b>ded.
+- **Ground Truth** <b>autom</b>ated <b>labe</b>ling = <b>act</b>ive <b>lear</b>ning; **private workforce** <b>f</b>or <b>sensi</b>tive <b>da</b>ta; **Plus** = AWS-<b>mana</b>ged <b>workf</b>orce.
+- <b>Ded</b>upe <b>bef</b>ore <b>split</b>ting.
 
 ## Quick-recall summary
 
-- **Collect/store**: S3 (+ input modes File/Pipe/FastFile, FSx for Lustre, EFS), RDS/DynamoDB/OpenSearch extracts, storage by cost/performance/compliance, streams (Kinesis Data Streams [KDS], Firehose, Flink, MSK, Kinesis Video Streams [KVS]), formats (Parquet, JSONL, CSV, RecordIO), merges (Glue, Spark, Data Wrangler), vector stores (OpenSearch, pgvector, S3 Vectors, MemoryDB), multimodal ingestion (Textract, Transcribe, Rekognition, Bedrock Data Automation [BDA], HealthLake), Feature Store.
-- **Transform**: Glue, DataBrew, EMR Spark, Data Wrangler, Processing jobs, Lambda/Flink for streams, feature engineering techniques, embeddings, tokenization/augmentation, RAG chunking + metadata, PII masking tools, FM customization datasets.
-- **Validate**: Glue Data Quality (DQDL), DataBrew profiling, Data Wrangler insights, Ground Truth labeling, Clarify bias metrics + mitigation, imbalance techniques, training data integrity and safety screening, cleaning (outliers, imputation, dedup).
+- **Collect/store**: S3 (+ <b>inp</b>ut <b>mod</b>es <b>Fi</b>le/<b>Pi</b>pe/<b>Fast</b>File, <b>F</b>Sx <b>f</b>or <b>Lus</b>tre, EFS), RDS/<b>Dyna</b>moDB/<b>OpenS</b>earch <b>extr</b>acts, <b>stor</b>age <b>b</b>y <b>co</b>st/<b>perfor</b>mance/<b>compl</b>iance, <b>stre</b>ams (<b>Kine</b>sis <b>Da</b>ta <b>Stre</b>ams [KDS], <b>Fire</b>hose, <b>Fli</b>nk, MSK, <b>Kine</b>sis <b>Vid</b>eo <b>Stre</b>ams [KVS]), <b>form</b>ats (<b>Parq</b>uet, JSONL, CSV, <b>Reco</b>rdIO), <b>mer</b>ges (<b>Gl</b>ue, <b>Spa</b>rk, <b>Da</b>ta <b>Wran</b>gler), <b>vec</b>tor <b>sto</b>res (<b>OpenS</b>earch, <b>pgve</b>ctor, S3 <b>Vect</b>ors, <b>Memo</b>ryDB), <b>multi</b>modal <b>inges</b>tion (<b>Text</b>ract, <b>Trans</b>cribe, <b>Rekogn</b>ition, <b>Bedr</b>ock <b>Da</b>ta <b>Autom</b>ation [BDA], <b>Healt</b>hLake), <b>Feat</b>ure <b>Sto</b>re.
+- **Transform**: <b>Gl</b>ue, <b>Data</b>Brew, EMR <b>Spa</b>rk, <b>Da</b>ta <b>Wran</b>gler, <b>Proce</b>ssing <b>jo</b>bs, <b>Lam</b>bda/<b>Fli</b>nk <b>f</b>or <b>stre</b>ams, <b>feat</b>ure <b>engine</b>ering <b>techn</b>iques, <b>embed</b>dings, <b>tokeni</b>zation/<b>augmen</b>tation, RAG <b>chun</b>king + <b>meta</b>data, PII <b>mask</b>ing <b>too</b>ls, FM <b>customi</b>zation <b>data</b>sets.
+- **Validate**: <b>Gl</b>ue <b>Da</b>ta <b>Qual</b>ity (DQDL), <b>Data</b>Brew <b>profi</b>ling, <b>Da</b>ta <b>Wran</b>gler <b>insi</b>ghts, <b>Gro</b>und <b>Tru</b>th <b>labe</b>ling, <b>Clar</b>ify <b>bi</b>as <b>metr</b>ics + <b>mitig</b>ation, <b>imbal</b>ance <b>techn</b>iques, <b>trai</b>ning <b>da</b>ta <b>integ</b>rity <b>a</b>nd <b>saf</b>ety <b>scree</b>ning, <b>clea</b>ning (<b>outl</b>iers, <b>imput</b>ation, <b>ded</b>up).
