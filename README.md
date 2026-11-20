@@ -4,7 +4,7 @@
 
 ## How to study with this repo
 
-1. **Skim [00-ml-basics.md](00-ml-basics.md)**: ML <b>fundam</b>entals (<b>spl</b>its, <b>overfi</b>tting, <b>metr</b>ics, <b>feat</b>ure <b>engine</b>ering, <b>algor</b>ithms), <b>Gen</b>AI (FMs, <b>tok</b>ens, <b>embed</b>dings, RAG, <b>chun</b>king, <b>customi</b>zation <b>opti</b>ons, <b>age</b>nts), <b>explain</b>ability <b>a</b>nd <b>MLO</b>ps <b>conc</b>epts. <b>Dom</b>ain <b>fil</b>es <b>li</b>nk <b>ba</b>ck <b>t</b>o <b>i</b>t.
+1. **Skim [00-ml-basics.md](00-ml-basics.md)**: ML <b>fundam</b>entals (<b>spl</b>its, <b>overfi</b>tting, <b>metr</b>ics, <b>feat</b>ure <b>engine</b>ering, <b>algor</b>ithms), GenAI (FMs, <b>tok</b>ens, <b>embed</b>dings, RAG, <b>chun</b>king, <b>customi</b>zation <b>opti</b>ons, <b>age</b>nts), <b>explain</b>ability <b>a</b>nd MLOps <b>conc</b>epts. <b>Dom</b>ain <b>fil</b>es <b>li</b>nk <b>ba</b>ck <b>t</b>o <b>i</b>t.
 2. **Work through the four domain files.** <b>Ea</b>ch <b>sta</b>rts <b>wi</b>th <b>a</b>ll <b>offi</b>cial <b>ski</b>lls (🆕 = <b>add</b>ed <b>i</b>n C02), <b>th</b>en <b>cov</b>ers <b>eve</b>ry <b>serv</b>ice <b>a</b>nd <b>techn</b>ique <b>wi</b>th <b>wh</b>at <b>i</b>t <b>i</b>s, <b>h</b>ow <b>t</b>o <b>u</b>se <b>i</b>t, <b>a</b>nd **exam triggers** (<b>scen</b>ario <b>wor</b>ds → <b>ans</b>wer). <b>Ea</b>ch <b>en</b>ds <b>wi</b>th <b>gotc</b>has <b>a</b>nd <b>a</b> <b>qui</b>ck-<b>rec</b>all <b>summ</b>ary.
 3. **Review [05-cheat-sheet.md](05-cheat-sheet.md)** <b>bef</b>ore <b>t</b>he <b>ex</b>am.
 4. **Look up abbreviations in [00-abbreviations-glossary.md](00-abbreviations-glossary.md).** <b>Ea</b>ch <b>i</b>s <b>al</b>so <b>spel</b>led <b>o</b>ut <b>o</b>n <b>fir</b>st <b>u</b>se <b>i</b>n <b>eve</b>ry <b>fi</b>le; <b>ins</b>ide <b>brac</b>kets <b>t</b>he <b>abbrev</b>iation <b>us</b>es <b>squ</b>are <b>brac</b>kets.
@@ -13,7 +13,7 @@
 
 | <b>Fi</b>le | <b>Dom</b>ain | <b>Wei</b>ght |
 |---|---|---|
-| [00-ml-basics.md](00-ml-basics.md) | <b>T</b>he 101 <b>lay</b>er <b>f</b>or ML <b>a</b>nd <b>Gen</b>AI | — |
+| [00-ml-basics.md](00-ml-basics.md) | <b>T</b>he 101 <b>lay</b>er <b>f</b>or ML <b>a</b>nd GenAI | — |
 | [01-data-preparation.md](01-data-preparation.md) | <b>Dom</b>ain 1: <b>Da</b>ta <b>Prepar</b>ation <b>f</b>or ML <b>a</b>nd AI | 28% |
 | [02-model-development.md](02-model-development.md) | <b>Dom</b>ain 2: ML <b>Mod</b>el <b>a</b>nd FM <b>Develo</b>pment | 24% |
 | [03-deployment-orchestration.md](03-deployment-orchestration.md) | <b>Dom</b>ain 3: <b>Deplo</b>yment <b>a</b>nd <b>Orchest</b>ration <b>o</b>f ML <b>a</b>nd AI <b>Workf</b>lows | 24% |
@@ -31,4 +31,4 @@
 - <b>Remo</b>ved <b>fr</b>om C01: <b>N</b>eo/<b>ed</b>ge <b>optimi</b>zation, BYOC <b>a</b>s <b>a</b> <b>nam</b>ed <b>ski</b>ll, <b>mod</b>el <b>si</b>ze <b>reduc</b>tion <b>a</b>s <b>a</b> <b>nam</b>ed <b>ski</b>ll, <b>EventB</b>ridge <b>infrast</b>ructure <b>monit</b>oring, <b>provis</b>ioned <b>concur</b>rency/<b>quo</b>ta <b>troubles</b>hooting.
 - <b>Offi</b>cial <b>gui</b>de: https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html
 
-> <b>New</b>er <b>serv</b>ices (S3 <b>Vect</b>ors, <b>Agent</b>Core, <b>Bedr</b>ock API <b>ke</b>ys, <b>Cus</b>tom <b>Mod</b>el <b>Imp</b>ort, <b>gener</b>ative AI <b>observa</b>bility) <b>a</b>re <b>descr</b>ibed <b>a</b>s <b>f</b>ar <b>a</b>s <b>AWS</b>'s <b>offi</b>cial <b>documen</b>tation <b>descr</b>ibes <b>th</b>em; <b>che</b>ck <b>t</b>he <b>cons</b>ole <b>f</b>or <b>t</b>he <b>lat</b>est <b>lim</b>its.
+> <b>New</b>er <b>serv</b>ices (S3 <b>Vect</b>ors, <b>Agent</b>Core, <b>Bedr</b>ock API <b>ke</b>ys, <b>Cus</b>tom <b>Mod</b>el <b>Imp</b>ort, <b>gener</b>ative AI <b>observa</b>bility) <b>a</b>re <b>descr</b>ibed <b>a</b>s <b>f</b>ar <b>a</b>s AWS's <b>offi</b>cial <b>documen</b>tation <b>descr</b>ibes <b>th</b>em; <b>che</b>ck <b>t</b>he <b>cons</b>ole <b>f</b>or <b>t</b>he <b>lat</b>est <b>lim</b>its.

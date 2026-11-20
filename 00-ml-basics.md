@@ -1,6 +1,6 @@
 # ML and GenAI Basics (the 101 layer)
 
-> <b>Pla</b>in-<b>Engl</b>ish <b>explan</b>ations <b>o</b>f <b>t</b>he <b>mach</b>ine <b>lear</b>ning, <b>gener</b>ative <b>Artif</b>icial <b>Intell</b>igence (AI), <b>da</b>ta <b>a</b>nd <b>MLO</b>ps <b>ide</b>as <b>t</b>he MLA-C02 <b>not</b>es <b>re</b>ly <b>o</b>n. <b>Clo</b>ud <b>Practi</b>tioner <b>bas</b>ics <b>a</b>re <b>le</b>ft <b>o</b>ut. <b>T</b>he <b>fir</b>st <b>ment</b>ion <b>o</b>f <b>ea</b>ch <b>conc</b>ept <b>i</b>n <b>t</b>he <b>dom</b>ain <b>fil</b>es <b>lin</b>ks <b>ba</b>ck <b>he</b>re. <b>Abbrevi</b>ations <b>a</b>re <b>i</b>n [00-abbreviations-glossary.md](00-abbreviations-glossary.md).
+> <b>Pla</b>in-<b>Engl</b>ish <b>explan</b>ations <b>o</b>f <b>t</b>he <b>mach</b>ine <b>lear</b>ning, <b>gener</b>ative <b>Artif</b>icial <b>Intell</b>igence (AI), <b>da</b>ta <b>a</b>nd MLOps <b>ide</b>as <b>t</b>he MLA-C02 <b>not</b>es <b>re</b>ly <b>o</b>n. <b>Clo</b>ud <b>Practi</b>tioner <b>bas</b>ics <b>a</b>re <b>le</b>ft <b>o</b>ut. <b>T</b>he <b>fir</b>st <b>ment</b>ion <b>o</b>f <b>ea</b>ch <b>conc</b>ept <b>i</b>n <b>t</b>he <b>dom</b>ain <b>fil</b>es <b>lin</b>ks <b>ba</b>ck <b>he</b>re. <b>Abbrevi</b>ations <b>a</b>re <b>i</b>n [00-abbreviations-glossary.md](00-abbreviations-glossary.md).
 
 ## How MLA questions think
 
@@ -47,7 +47,7 @@ MLA <b>as</b>ks *<b>h</b>ow <b>a</b> <b>Mach</b>ine <b>Lear</b>ning (ML) <b>engi
 <b>Penal</b>ties <b>th</b>at <b>disco</b>urage <b>compl</b>exity: **L1** (<b>las</b>so; <b>pus</b>hes <b>weig</b>hts <b>t</b>o <b>ze</b>ro, <b>feat</b>ure <b>selec</b>tion), **L2** (<b>rid</b>ge; <b>sma</b>ll <b>weig</b>hts), **dropout** (<b>rand</b>omly <b>dr</b>op <b>neur</b>ons), **early stopping**.
 
 ### Catastrophic forgetting
-<b>Wh</b>en <b>fi</b>ne-<b>tun</b>ing <b>a</b> <b>mod</b>el <b>o</b>n <b>n</b>ew <b>da</b>ta <b>mak</b>es <b>i</b>t <b>lo</b>se <b>earl</b>ier <b>knowl</b>edge. <b>Miti</b>gate <b>wi</b>th <b>low</b>er <b>lear</b>ning <b>rat</b>es, <b>mix</b>ing <b>i</b>n <b>orig</b>inal <b>da</b>ta, <b>param</b>eter-<b>effic</b>ient <b>fi</b>ne-<b>tun</b>ing (<b>Lo</b>RA), <b>few</b>er <b>epo</b>chs.
+<b>Wh</b>en <b>fi</b>ne-<b>tun</b>ing <b>a</b> <b>mod</b>el <b>o</b>n <b>n</b>ew <b>da</b>ta <b>mak</b>es <b>i</b>t <b>lo</b>se <b>earl</b>ier <b>knowl</b>edge. <b>Miti</b>gate <b>wi</b>th <b>low</b>er <b>lear</b>ning <b>rat</b>es, <b>mix</b>ing <b>i</b>n <b>orig</b>inal <b>da</b>ta, <b>param</b>eter-<b>effic</b>ient <b>fi</b>ne-<b>tun</b>ing (LoRA), <b>few</b>er <b>epo</b>chs.
 
 ### Class imbalance
 <b>O</b>ne <b>cla</b>ss <b>i</b>s <b>ra</b>re (<b>fra</b>ud 0.1%). <b>Accu</b>racy <b>beco</b>mes <b>misle</b>ading. <b>F</b>ix: <b>resa</b>mple (**oversample** <b>mino</b>rity, <b>e</b>.g., **Synthetic Minority Over-sampling Technique [SMOTE]** <b>synth</b>etic <b>exam</b>ples; **undersample** <b>majo</b>rity), <b>cla</b>ss <b>weig</b>hts, <b>thres</b>hold <b>tun</b>ing, <b>bet</b>ter <b>metr</b>ics (<b>preci</b>sion/<b>rec</b>all, F1, PR-AUC).
@@ -63,7 +63,7 @@ MLA <b>as</b>ks *<b>h</b>ow <b>a</b> <b>Mach</b>ine <b>Lear</b>ning (ML) <b>engi
 **Structured/tabular** (<b>ro</b>ws/<b>colu</b>mns), **semi-structured** (JSON), **unstructured** (<b>te</b>xt, <b>ima</b>ges, <b>aud</b>io, <b>vid</b>eo), **time series**. **Numeric** (<b>conti</b>nuous/<b>disc</b>rete) <b>v</b>s **categorical** (<b>nomi</b>nal: <b>col</b>ors; <b>ordi</b>nal: <b>sma</b>ll/<b>med</b>ium/<b>lar</b>ge).
 
 ### File formats
-**Comma-Separated Values [CSV]** (<b>sim</b>ple <b>te</b>xt <b>ro</b>ws), **JSON/JSON Lines** (<b>o</b>ne <b>obj</b>ect <b>p</b>er <b>li</b>ne; <b>com</b>mon <b>f</b>or <b>Gen</b>AI <b>data</b>sets), **Parquet**/**Optimized Row Columnar [ORC]** (<b>colu</b>mnar, <b>compr</b>essed: <b>fa</b>st <b>analy</b>tics, <b>re</b>ad <b>on</b>ly <b>nee</b>ded <b>colu</b>mns), **Avro** (<b>r</b>ow-<b>bas</b>ed <b>wi</b>th <b>sch</b>ema; <b>strea</b>ming), **RecordIO-protobuf** (<b>SageMa</b>ker's <b>effic</b>ient <b>bin</b>ary <b>for</b>mat <b>f</b>or <b>bui</b>lt-<b>i</b>n <b>algor</b>ithms, <b>wi</b>th **Pipe mode** <b>strea</b>ming).
+**Comma-Separated Values [CSV]** (<b>sim</b>ple <b>te</b>xt <b>ro</b>ws), **JSON/JSON Lines** (<b>o</b>ne <b>obj</b>ect <b>p</b>er <b>li</b>ne; <b>com</b>mon <b>f</b>or GenAI <b>data</b>sets), **Parquet**/**Optimized Row Columnar [ORC]** (<b>colu</b>mnar, <b>compr</b>essed: <b>fa</b>st <b>analy</b>tics, <b>re</b>ad <b>on</b>ly <b>nee</b>ded <b>colu</b>mns), **Avro** (<b>r</b>ow-<b>bas</b>ed <b>wi</b>th <b>sch</b>ema; <b>strea</b>ming), **RecordIO-protobuf** (<b>SageMa</b>ker's <b>effic</b>ient <b>bin</b>ary <b>for</b>mat <b>f</b>or <b>bui</b>lt-<b>i</b>n <b>algor</b>ithms, <b>wi</b>th **Pipe mode** <b>strea</b>ming).
 
 ### Data cleaning
 <b>Han</b>dle **missing values** (<b>dr</b>op, <b>imp</b>ute <b>wi</b>th <b>me</b>an/<b>med</b>ian/<b>mo</b>de, <b>mod</b>el-<b>bas</b>ed <b>imput</b>ation), **outliers** (<b>det</b>ect <b>wi</b>th <b>z</b>-<b>sco</b>re/IQR; <b>c</b>ap, <b>trans</b>form, <b>rem</b>ove), **duplicates** (<b>ded</b>upe), <b>incons</b>istent <b>form</b>ats, <b>wro</b>ng <b>typ</b>es.

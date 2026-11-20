@@ -68,9 +68,9 @@
 | <b>Che</b>ap <b>trai</b>ning | **Managed Spot + checkpoints** |
 | <b>B</b>ig <b>da</b>ta | **Data parallel**; <b>b</b>ig <b>mod</b>el → **[model parallel](00-ml-basics.md#distributed-training)/Fully Sharded Data Parallel (FSDP)** |
 | <b>V</b>al [<b>lo</b>ss](00-ml-basics.md#loss-function-and-gradient-descent) ↑ <b>tra</b>in <b>lo</b>ss ↓ | **[Overfitting](00-ml-basics.md#overfitting-and-underfitting)** → <b>regul</b>arize/<b>ear</b>ly <b>st</b>op |
-| <b>Lo</b>ss <b>N</b>aN | **Lower learning rate**/<b>cl</b>ip <b>gradi</b>ents |
+| <b>Lo</b>ss NaN | **Lower learning rate**/<b>cl</b>ip <b>gradi</b>ents |
 | [<b>Grap</b>hics <b>Proce</b>ssing <b>Un</b>it [GPU]](00-ml-basics.md#gpu-accelerators-and-instance-families) OOM | **Smaller batch**, <b>mix</b>ed <b>preci</b>sion |
-| <b>Fi</b>ne-<b>tun</b>ed <b>mod</b>el <b>for</b>got <b>bas</b>ics | **[Catastrophic forgetting](00-ml-basics.md#catastrophic-forgetting)** → <b>Lo</b>RA/<b>mix</b>ed <b>da</b>ta |
+| <b>Fi</b>ne-<b>tun</b>ed <b>mod</b>el <b>for</b>got <b>bas</b>ics | **[Catastrophic forgetting](00-ml-basics.md#catastrophic-forgetting)** → LoRA/<b>mix</b>ed <b>da</b>ta |
 | <b>Tra</b>ck <b>ru</b>ns | **MLflow on SageMaker** |
 | <b>Vali</b>date <b>o</b>n <b>li</b>ve <b>traf</b>fic <b>w</b>/<b>o</b> <b>imp</b>act | **Shadow test** |
 | <b>St</b>op <b>trai</b>ning <b>o</b>n <b>vanis</b>hing <b>gradi</b>ents | **Debugger rule** |
@@ -127,7 +127,7 @@
 | <b>Inp</b>ut <b>dri</b>ft | **Model Monitor data quality** |
 | <b>Accu</b>racy <b>dri</b>ft (<b>lab</b>els <b>lat</b>er) | **Model quality monitor** + <b>gro</b>und <b>tru</b>th |
 | <b>Feat</b>ure <b>impor</b>tance <b>chan</b>ged | **Feature attribution drift** |
-| <b>Gen</b>AI <b>late</b>ncy/<b>tok</b>ens/<b>tra</b>ces | **CloudWatch generative AI observability** |
+| GenAI <b>late</b>ncy/<b>tok</b>ens/<b>tra</b>ces | **CloudWatch generative AI observability** |
 | <b>Age</b>nt <b>to</b>ol <b>fail</b>ures/<b>loo</b>ps | **AgentCore Observability**, <b>itera</b>tion <b>lim</b>its, <b>ala</b>rms |
 | <b>Respo</b>nses <b>c</b>ut <b>o</b>ff | **`max_tokens` truncation**/<b>str</b>eam <b>time</b>out |
 | <b>Busi</b>ness [<b>A</b>/<b>B</b>](00-ml-basics.md#online-vs-offline-evaluation) <b>te</b>st | **Production variants weights** |
