@@ -4,7 +4,7 @@
 
 > **About 14 of the 50 scored questions. The biggest domain.**
 >
-> <b>Tes</b>ts <b>whet</b>her <b>y</b>ou <b>c</b>an <b>coll</b>ect <b>a</b>nd <b>sto</b>re <b>da</b>ta (<b>inclu</b>ding <b>stre</b>ams, [<b>multi</b>modal](00-ml-basics.md#foundation-model-and-llm) <b>da</b>ta <b>a</b>nd <b>vec</b>tor <b>sto</b>res), <b>trans</b>form <b>a</b>nd <b>engi</b>neer [<b>feat</b>ures](00-ml-basics.md#features-labels-and-examples) (<b>inclu</b>ding [<b>embed</b>dings](00-ml-basics.md#embeddings-and-vector-databases), <b>te</b>xt <b>p</b>re-<b>proce</b>ssing, [<b>Retri</b>eval-<b>Augme</b>nted <b>Gener</b>ation [RAG]](00-<b>m</b>l-<b>bas</b>ics.<b>m</b>d#<b>r</b>ag) <b>docu</b>ment <b>pr</b>ep, <b>Perso</b>nally <b>Identi</b>fiable <b>Inform</b>ation [PII] <b>hand</b>ling, [<b>fi</b>ne-<b>tun</b>ing](00-ml-basics.md#model-customization-options) <b>data</b>sets), <b>a</b>nd <b>vali</b>date <b>qual</b>ity <b>a</b>nd <b>man</b>age [<b>bi</b>as](00-ml-basics.md#bias-in-data).
+> <b>Tes</b>ts <b>whet</b>her <b>y</b>ou <b>c</b>an <b>coll</b>ect <b>a</b>nd <b>sto</b>re <b>da</b>ta (<b>inclu</b>ding <b>stre</b>ams, [<b>multi</b>modal](00-ml-basics.md#foundation-model-and-llm) <b>da</b>ta <b>a</b>nd <b>vec</b>tor <b>sto</b>res), <b>trans</b>form <b>a</b>nd <b>engi</b>neer [<b>feat</b>ures](00-ml-basics.md#features-labels-and-examples) (<b>inclu</b>ding [<b>embed</b>dings](00-ml-basics.md#embeddings-and-vector-databases), <b>te</b>xt <b>p</b>re-<b>proce</b>ssing, [Retrieval-Augmented Generation [RAG]](00-ml-basics.md#rag) <b>docu</b>ment <b>pr</b>ep, <b>Perso</b>nally <b>Identi</b>fiable <b>Inform</b>ation [PII] <b>hand</b>ling, [<b>fi</b>ne-<b>tun</b>ing](00-ml-basics.md#model-customization-options) <b>data</b>sets), <b>a</b>nd <b>vali</b>date <b>qual</b>ity <b>a</b>nd <b>man</b>age [<b>bi</b>as](00-ml-basics.md#bias-in-data).
 >
 > <b>Ta</b>gs <b>li</b>ke `[also: DEA]` <b>ma</b>rk <b>mate</b>rial <b>y</b>ou <b>m</b>et <b>i</b>n <b>anot</b>her <b>ex</b>am. <b>I</b>t <b>i</b>s <b>sti</b>ll <b>cove</b>red <b>i</b>n <b>fu</b>ll <b>he</b>re.
 
@@ -26,7 +26,7 @@
 - **1.1.2** <b>Cho</b>ose <b>a</b>nd <b>confi</b>gure <b>stor</b>age <b>b</b>y <b>co</b>st, <b>perfor</b>mance, <b>da</b>ta <b>struc</b>ture <b>a</b>nd <b>compl</b>iance.
 - **1.1.3** <b>Troubl</b>eshoot <b>inges</b>tion/<b>stor</b>age <b>capa</b>city <b>a</b>nd <b>scalab</b>ility <b>iss</b>ues.
 - **1.1.4** <b>Ing</b>est <b>strea</b>ming <b>da</b>ta (<b>Kine</b>sis, <b>Apa</b>che <b>Fli</b>nk, <b>Apa</b>che <b>Kaf</b>ka).
-- **1.1.5** <b>Ing</b>est <b>a</b>nd <b>wri</b>te <b>approp</b>riate <b>form</b>ats (<b>Parq</b>uet, JavaScript <b>Obj</b>ect <b>Nota</b>tion [JSON], <b>Com</b>ma-<b>Separ</b>ated <b>Val</b>ues [CSV], [<b>Optim</b>ized <b>R</b>ow <b>Colu</b>mnar [ORC]](00-<b>m</b>l-<b>bas</b>ics.<b>m</b>d#<b>fi</b>le-<b>form</b>ats)) <b>b</b>y <b>acc</b>ess <b>patt</b>ern.
+- **1.1.5** <b>Ing</b>est <b>a</b>nd <b>wri</b>te <b>approp</b>riate <b>form</b>ats (<b>Parq</b>uet, JavaScript <b>Obj</b>ect <b>Nota</b>tion [JSON], <b>Com</b>ma-<b>Separ</b>ated <b>Val</b>ues [CSV], [Optimized Row Columnar [ORC]](00-ml-basics.md#file-formats)) <b>b</b>y <b>acc</b>ess <b>patt</b>ern.
 - **1.1.6** <b>Mer</b>ge <b>da</b>ta <b>fr</b>om <b>mult</b>iple <b>sour</b>ces (<b>co</b>de, <b>Gl</b>ue, <b>Spa</b>rk).
 - **1.1.7** 🆕 <b>Confi</b>gure <b>scal</b>able <b>vec</b>tor <b>datab</b>ases (OpenSearch, RDS <b>wi</b>th <b>pgve</b>ctor, S3).
 - **1.1.8** 🆕 <b>Ing</b>est <b>a</b>nd <b>sto</b>re <b>dive</b>rse <b>da</b>ta <b>typ</b>es (<b>te</b>xt, <b>ima</b>ges, <b>aud</b>io).

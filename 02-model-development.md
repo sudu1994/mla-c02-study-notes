@@ -4,7 +4,7 @@
 
 > **About 12 of the 50 scored questions.**
 >
-> <b>Tes</b>ts <b>whet</b>her <b>y</b>ou <b>c</b>an <b>pi</b>ck <b>t</b>he <b>rig</b>ht <b>mode</b>ling <b>appr</b>oach (<b>Artif</b>icial <b>Intell</b>igence [AI] <b>serv</b>ice, [<b>found</b>ation <b>mod</b>el](00-ml-basics.md#foundation-model-and-llm), [<b>Retri</b>eval-<b>Augme</b>nted <b>Gener</b>ation [RAG]](00-<b>m</b>l-<b>bas</b>ics.<b>m</b>d#<b>r</b>ag), <b>bui</b>lt-<b>i</b>n <b>algor</b>ithm <b>o</b>r <b>cus</b>tom <b>mod</b>el), <b>tra</b>in/<b>tu</b>ne/<b>custo</b>mize <b>i</b>t <b>effici</b>ently, <b>a</b>nd <b>eval</b>uate <b>i</b>t <b>prop</b>erly <b>f</b>or <b>bo</b>th <b>tradit</b>ional <b>Mach</b>ine <b>Lear</b>ning (ML) <b>a</b>nd <b>gener</b>ative AI.
+> <b>Tes</b>ts <b>whet</b>her <b>y</b>ou <b>c</b>an <b>pi</b>ck <b>t</b>he <b>rig</b>ht <b>mode</b>ling <b>appr</b>oach (<b>Artif</b>icial <b>Intell</b>igence [AI] <b>serv</b>ice, [<b>found</b>ation <b>mod</b>el](00-ml-basics.md#foundation-model-and-llm), [Retrieval-Augmented Generation [RAG]](00-ml-basics.md#rag), <b>bui</b>lt-<b>i</b>n <b>algor</b>ithm <b>o</b>r <b>cus</b>tom <b>mod</b>el), <b>tra</b>in/<b>tu</b>ne/<b>custo</b>mize <b>i</b>t <b>effici</b>ently, <b>a</b>nd <b>eval</b>uate <b>i</b>t <b>prop</b>erly <b>f</b>or <b>bo</b>th <b>tradit</b>ional <b>Mach</b>ine <b>Lear</b>ning (ML) <b>a</b>nd <b>gener</b>ative AI.
 >
 > <b>Ta</b>gs <b>li</b>ke `[also: AIP]` <b>ma</b>rk <b>mate</b>rial <b>y</b>ou <b>m</b>et <b>i</b>n <b>anot</b>her <b>ex</b>am. <b>I</b>t <b>i</b>s <b>sti</b>ll <b>cove</b>red <b>i</b>n <b>fu</b>ll <b>he</b>re.
 
@@ -50,7 +50,7 @@
 - **2.3.5** <b>Deb</b>ug <b>mod</b>el [<b>conver</b>gence](00-ml-basics.md#loss-function-and-gradient-descent) <b>iss</b>ues.
 - **2.3.6** <b>App</b>ly <b>compreh</b>ensive <b>evalu</b>ation <b>f</b>or <b>tradit</b>ional ML <b>a</b>nd GenAI.
 - **2.3.7** 🆕 <b>Imple</b>ment <b>hum</b>an <b>evalu</b>ation <b>frame</b>works (<b>hum</b>an-<b>i</b>n-<b>t</b>he-<b>lo</b>op, <b>te</b>xt <b>qual</b>ity <b>asses</b>sment).
-- **2.3.8** 🆕 <b>App</b>ly <b>Natu</b>ral <b>Lang</b>uage <b>Proce</b>ssing (NLP) <b>evalu</b>ation <b>metr</b>ics (<b>Bilin</b>gual <b>Evalu</b>ation <b>Under</b>study [BLEU], [<b>Rec</b>all-<b>Orie</b>nted <b>Under</b>study <b>f</b>or <b>Gist</b>ing <b>Evalu</b>ation [ROUGE]](00-<b>m</b>l-<b>bas</b>ics.<b>m</b>d#<b>n</b>lp-<b>a</b>nd-<b>gener</b>ation-<b>metr</b>ics), BERTScore, <b>sema</b>ntic <b>simil</b>arity).
+- **2.3.8** 🆕 <b>App</b>ly <b>Natu</b>ral <b>Lang</b>uage <b>Proce</b>ssing (NLP) <b>evalu</b>ation <b>metr</b>ics (<b>Bilin</b>gual <b>Evalu</b>ation <b>Under</b>study [BLEU], [Recall-Oriented Understudy for Gisting Evaluation [ROUGE]](00-ml-basics.md#nlp-and-generation-metrics), BERTScore, <b>sema</b>ntic <b>simil</b>arity).
 - **2.3.9** 🆕 <b>Perf</b>orm AI <b>evalu</b>ation (<b>out</b>put <b>asses</b>sment, <b>cont</b>ent <b>qual</b>ity, [<b>bi</b>as](00-ml-basics.md#bias-in-data) <b>detec</b>tion, LLM-<b>a</b>s-<b>a</b>-<b>jud</b>ge).
 - **2.3.10** 🆕 <b>Confi</b>gure RAG <b>sys</b>tem <b>monit</b>oring <b>inclu</b>ding <b>retri</b>eval <b>accu</b>racy.
 
