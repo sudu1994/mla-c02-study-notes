@@ -585,7 +585,7 @@
 | <b>To</b>ol | <b>J</b>ob |
 |---|---|
 | **CodeConnections** | <b>Lin</b>ks <b>t</b>o GitHub/GitLab/<b>Bitbu</b>cket <b>s</b>o <b>pipel</b>ines <b>c</b>an <b>re</b>ad <b>yo</b>ur <b>re</b>po |
-| **CodeCommit** | AWS-<b>hos</b>ted <b>G</b>it <b>reposi</b>tories (<b>f</b>or <b>exis</b>ting <b>custo</b>mers) |
+| **CodeCommit** | AWS-<b>hos</b>ted <b>G</b>it <b>reposi</b>tories (<b>op</b>en <b>t</b>o <b>n</b>ew <b>custo</b>mers <b>aga</b>in <b>sin</b>ce <b>Nove</b>mber 2025) |
 | **CodeBuild** | <b>Ru</b>ns <b>bui</b>ld/<b>te</b>st <b>comm</b>ands <b>defi</b>ned <b>i</b>n `buildspec.yml`: <b>un</b>it <b>tes</b>ts, <b>li</b>nt, <b>bui</b>ld <b>conta</b>iners, <b>sta</b>rt SageMaker <b>pipel</b>ines <b>v</b>ia SDK. <b>Opti</b>ons: <b>privi</b>leged <b>mo</b>de <b>f</b>or <b>Doc</b>ker, VPC <b>con</b>fig, <b>e</b>nv <b>fr</b>om <b>Secr</b>ets <b>Mana</b>ger/<b>Param</b>eter <b>Sto</b>re |
 | **CodePipeline** | <b>T</b>he <b>conv</b>eyor <b>be</b>lt: <b>sou</b>rce → <b>bui</b>ld → <b>dep</b>loy-<b>stag</b>ing → <b>te</b>st → <b>man</b>ual <b>appr</b>oval → <b>dep</b>loy-<b>pr</b>od. <b>Us</b>es CloudFormation <b>dep</b>loy <b>acti</b>ons; <b>cro</b>ss-<b>acco</b>unt <b>rol</b>es + <b>a</b> KMS <b>k</b>ey <b>f</b>or <b>artif</b>acts |
 | **CodeDeploy** | <b>Bl</b>ue/<b>gre</b>en <b>deploy</b>ments <b>f</b>or <b>Lam</b>bda/ECS/EC2 <b>par</b>ts <b>o</b>f ML <b>ap</b>ps |
