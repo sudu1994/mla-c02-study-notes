@@ -81,7 +81,7 @@
 <b>Not</b>es <b>th</b>at <b>ma</b>ke <b>t</b>he <b>tab</b>le <b>ma</b>ke <b>sen</b>se:
 - **DynamoDB "Export to S3"** <b>rea</b>ds <b>fr</b>om <b>t</b>he <b>tab</b>le's <b>back</b>ups (<b>poi</b>nt-<b>i</b>n-<b>ti</b>me <b>reco</b>very), <b>s</b>o <b>i</b>t <b>cons</b>umes **no read capacity**. <b>Th</b>at <b>i</b>s <b>w</b>hy <b>i</b>t <b>i</b>s <b>t</b>he <b>sa</b>fe <b>w</b>ay <b>t</b>o <b>g</b>et <b>trai</b>ning <b>da</b>ta <b>o</b>ut <b>o</b>f <b>a</b> <b>produ</b>ction <b>tab</b>le.
 - **Zero-ETL** (<b>Extr</b>act, <b>Trans</b>form, <b>Lo</b>ad) <b>mea</b>ns AWS <b>contin</b>uously <b>repli</b>cates <b>a</b>n <b>Aur</b>ora/RDS <b>data</b>base <b>in</b>to <b>Reds</b>hift <b>f</b>or <b>y</b>ou, <b>wi</b>th <b>n</b>o <b>pipe</b>line <b>t</b>o <b>bui</b>ld.
-- **S3 Select** <b>le</b>ts <b>y</b>ou <b>pu</b>ll <b>on</b>ly <b>pa</b>rt <b>o</b>f <b>a</b> <b>lar</b>ge <b>obj</b>ect (<b>a</b> <b>f</b>ew <b>ro</b>ws <b>o</b>r <b>colu</b>mns) <b>inst</b>ead <b>o</b>f <b>downlo</b>ading <b>t</b>he <b>who</b>le <b>fi</b>le.
+- **S3 Select** <b>le</b>ts <b>y</b>ou <b>pu</b>ll <b>on</b>ly <b>pa</b>rt <b>o</b>f <b>a</b> <b>lar</b>ge <b>obj</b>ect (<b>a</b> <b>f</b>ew <b>ro</b>ws <b>o</b>r <b>colu</b>mns) <b>inst</b>ead <b>o</b>f <b>downlo</b>ading <b>t</b>he <b>who</b>le <b>fi</b>le. <b>N</b>o <b>lon</b>ger <b>op</b>en <b>t</b>o <b>n</b>ew <b>custo</b>mers.
 - **Athena** <b>le</b>ts <b>y</b>ou <b>r</b>un SQL <b>dire</b>ctly <b>agai</b>nst <b>fil</b>es <b>i</b>n S3 <b>with</b>out <b>load</b>ing <b>th</b>em <b>anyw</b>here. **Lake Formation** <b>ad</b>ds <b>permis</b>sions <b>o</b>n <b>t</b>op <b>o</b>f S3 <b>tab</b>les. **DataSync** <b>a</b>nd **Storage Gateway** <b>mo</b>ve <b>fil</b>es <b>fr</b>om <b>o</b>n-<b>prem</b>ises <b>serv</b>ers <b>t</b>o AWS.
 
 **How SageMaker training gets the data (input modes).** <b>Wh</b>en <b>y</b>ou <b>sta</b>rt <b>a</b> <b>trai</b>ning <b>j</b>ob, SageMaker <b>laun</b>ches <b>a</b> <b>ser</b>ver (<b>a</b>n *<b>inst</b>ance*). <b>T</b>he <b>inp</b>ut <b>mo</b>de <b>deci</b>des <b>h</b>ow <b>da</b>ta <b>ge</b>ts <b>fr</b>om S3 <b>on</b>to <b>th</b>at <b>ser</b>ver:
@@ -284,6 +284,7 @@
 | **Amazon Aurora PostgreSQL / RDS for PostgreSQL with pgvector** (`pgvector` <b>i</b>s <b>a</b> PostgreSQL <b>exten</b>sion <b>th</b>at <b>ad</b>ds <b>a</b> <b>vec</b>tor <b>col</b>umn <b>ty</b>pe) | <b>Vect</b>ors <b>sto</b>red <b>ne</b>xt <b>t</b>o <b>relat</b>ional <b>da</b>ta; **HNSW** <b>a</b>nd **IVFFlat** <b>inde</b>xes; SQL <b>filte</b>ring/<b>joi</b>ns; <b>Aur</b>ora <b>Optim</b>ized <b>Rea</b>ds <b>f</b>or <b>lar</b>ge <b>inde</b>xes | <b>Exis</b>ting PostgreSQL <b>da</b>ta, <b>transac</b>tional + <b>vec</b>tor <b>nee</b>ds, <b>mode</b>rate <b>sca</b>le |
 | **Amazon S3 Vectors** | <b>Vec</b>tor <b>buck</b>ets <b>a</b>nd <b>inde</b>xes **in S3**: <b>ve</b>ry <b>l</b>ow <b>stor</b>age <b>co</b>st, <b>s</b>ub-<b>sec</b>ond <b>quer</b>ies, <b>hu</b>ge <b>sca</b>le; <b>integ</b>rates <b>wi</b>th <b>Bedr</b>ock <b>Knowl</b>edge <b>Bas</b>es <b>a</b>nd OpenSearch (<b>tier</b>ing) | <b>Mass</b>ive, <b>co</b>st-<b>sensi</b>tive <b>vec</b>tor <b>stor</b>age <b>wi</b>th <b>le</b>ss <b>freq</b>uent/<b>late</b>ncy-<b>tole</b>rant <b>quer</b>ies |
 | **Amazon MemoryDB** (<b>vec</b>tor <b>sea</b>rch) | <b>I</b>n-<b>mem</b>ory, <b>sin</b>gle-<b>dig</b>it-<b>m</b>s <b>vec</b>tor <b>sea</b>rch <b>wi</b>th <b>durab</b>ility | <b>Re</b>al-<b>ti</b>me, <b>ve</b>ry <b>l</b>ow <b>late</b>ncy (<b>e</b>.<b>g</b>., <b>sema</b>ntic <b>cach</b>ing, <b>reus</b>ing <b>a</b>n <b>ans</b>wer <b>t</b>o <b>a</b> <b>simi</b>lar <b>earl</b>ier <b>ques</b>tion) |
+| **Amazon DynamoDB** (<b>vec</b>tor <b>sea</b>rch, <b>add</b>ed <b>Aug</b>ust 2026) | <b>Nat</b>ive <b>vec</b>tor <b>ind</b>ex <b>ne</b>xt <b>t</b>o <b>yo</b>ur <b>ite</b>ms; <b>sin</b>gle-<b>dig</b>it-<b>m</b>s <b>sea</b>rch <b>a</b>t <b>ve</b>ry <b>lar</b>ge <b>sca</b>le | <b>A</b>pp <b>da</b>ta <b>alre</b>ady <b>i</b>n DynamoDB |
 | **Amazon DocumentDB**, **Neptune Analytics** | <b>Vec</b>tor <b>sea</b>rch <b>wi</b>th <b>docum</b>ents / <b>gra</b>ph | <b>Exis</b>ting <b>docu</b>ment <b>o</b>r <b>gra</b>ph <b>workl</b>oads (GraphRAG <b>wi</b>th <b>Nept</b>une: <b>al</b>so <b>retri</b>eves <b>relatio</b>nships <b>betw</b>een <b>enti</b>ties) |
 | **Third-party** (<b>Pine</b>cone, MongoDB <b>Atl</b>as, <b>Red</b>is <b>Enter</b>prise) | <b>Suppo</b>rted <b>b</b>y <b>Bedr</b>ock <b>Knowl</b>edge <b>Bas</b>es | <b>Exis</b>ting <b>invest</b>ments |
 
@@ -291,7 +292,7 @@
 - "<b>A</b>dd <b>sema</b>ntic <b>sea</b>rch <b>t</b>o <b>a</b>n <b>exis</b>ting PostgreSQL <b>a</b>pp" → **pgvector**.
 - "<b>Hyb</b>rid <b>keyw</b>ord + <b>sema</b>ntic <b>sea</b>rch <b>a</b>t <b>sca</b>le" → **OpenSearch**.
 - "<b>Bill</b>ions <b>o</b>f <b>vect</b>ors <b>a</b>t <b>low</b>est <b>co</b>st" → **S3 Vectors**.
-- "<b>Micros</b>econd-<b>late</b>ncy <b>vec</b>tor <b>look</b>ups" → **MemoryDB**.
+- "<b>Low</b>est-<b>late</b>ncy <b>i</b>n-<b>mem</b>ory <b>vec</b>tor <b>sea</b>rch (<b>sin</b>gle-<b>dig</b>it <b>m</b>s)" → **MemoryDB**.
 - "<b>Sea</b>rch <b>retu</b>rns <b>err</b>ors <b>aft</b>er <b>switc</b>hing <b>embed</b>ding <b>mod</b>el" → <b>t</b>he <b>ind</b>ex **dimension** <b>n</b>o <b>lon</b>ger <b>matc</b>hes; <b>r</b>e-<b>cre</b>ate <b>t</b>he <b>ind</b>ex <b>a</b>nd <b>r</b>e-<b>emb</b>ed.
 
 ### Ingesting and storing diverse data types (skill 1.1.8) 🆕
@@ -538,7 +539,7 @@
 | **Data Wrangler** | <b>Cus</b>tom <b>trans</b>forms <b>t</b>o <b>dr</b>op/<b>ha</b>sh/<b>encr</b>ypt <b>colu</b>mns |
 | **Bedrock Guardrails sensitive information filters** | <b>Ma</b>sk/<b>blo</b>ck PII <b>i</b>n <b>prom</b>pts <b>a</b>nd <b>respo</b>nses |
 | **CloudWatch Logs data protection** | <b>Ma</b>sk PII <b>i</b>n <b>lo</b>gs |
-| **S3 Object Lambda** | <b>Red</b>act <b>o</b>n <b>re</b>ad (<b>a</b> <b>Lam</b>bda <b>alt</b>ers <b>t</b>he <b>obj</b>ect <b>a</b>s <b>i</b>t <b>i</b>s <b>retu</b>rned) |
+| **S3 Object Lambda** | <b>Red</b>act <b>o</b>n <b>re</b>ad (<b>a</b> <b>Lam</b>bda <b>alt</b>ers <b>t</b>he <b>obj</b>ect <b>a</b>s <b>i</b>t <b>i</b>s <b>retu</b>rned). <b>N</b>o <b>lon</b>ger <b>op</b>en <b>t</b>o <b>n</b>ew <b>custo</b>mers. |
 
 **Mnemonic:** <b>Mac</b>ie *<b>fin</b>ds* PII <b>i</b>n S3 <b>buck</b>ets; <b>Compr</b>ehend *<b>reda</b>cts* <b>i</b>t <b>ins</b>ide <b>te</b>xt; <b>Gl</b>ue <b>hand</b>les <b>i</b>t *<b>i</b>n ETL <b>colu</b>mns*; <b>Guard</b>rails <b>han</b>dle <b>i</b>t *<b>a</b>t <b>pro</b>mpt/<b>resp</b>onse <b>ti</b>me*.
 
@@ -611,6 +612,7 @@
 **What it is.** *<b>Super</b>vised* <b>lear</b>ning <b>nee</b>ds <b>exam</b>ples <b>wi</b>th <b>t</b>he <b>corr</b>ect <b>ans</b>wer <b>atta</b>ched ("<b>th</b>is <b>pho</b>to = <b>c</b>at", "<b>th</b>is <b>sent</b>ence = <b>posi</b>tive"). <b>Tho</b>se <b>answ</b>ers <b>a</b>re **labels**, <b>a</b>nd <b>attac</b>hing <b>th</b>em <b>i</b>s **labeling** <b>o</b>r **annotation**. <b>Wh</b>en <b>y</b>ou <b>d</b>on't <b>alre</b>ady <b>ha</b>ve <b>lab</b>els, <b>peo</b>ple (<b>o</b>r <b>a</b> <b>mod</b>el <b>pl</b>us <b>peo</b>ple) <b>mu</b>st <b>cre</b>ate <b>th</b>em.
 
 **Amazon SageMaker Ground Truth: a managed labeling service.**
+- **Status:** <b>Gro</b>und <b>Tru</b>th, <b>A</b>2<b>I</b>, <b>Clar</b>ify, <b>Mod</b>el <b>Moni</b>tor, <b>Debu</b>gger <b>a</b>nd <b>Ro</b>le <b>Mana</b>ger <b>clo</b>sed <b>t</b>o <b>n</b>ew <b>custo</b>mers <b>o</b>n <b>Ju</b>ly 30, 2026 (<b>exis</b>ting <b>custo</b>mers <b>ke</b>ep <b>th</b>em). <b>Th</b>ey <b>c</b>an <b>sti</b>ll <b>app</b>ear <b>o</b>n <b>t</b>he <b>ex</b>am.
 - **Built-in task types**: <b>ima</b>ge <b>classif</b>ication, <b>boun</b>ding <b>box</b>es (<b>dr</b>aw <b>recta</b>ngles <b>aro</b>und <b>obje</b>cts), <b>sema</b>ntic <b>segmen</b>tation (<b>lab</b>el <b>eve</b>ry <b>pix</b>el), <b>te</b>xt <b>classif</b>ication, **named entity recognition** (<b>t</b>ag <b>nam</b>es/<b>pla</b>ces <b>i</b>n <b>te</b>xt), <b>vid</b>eo <b>obj</b>ect <b>trac</b>king, 3D <b>poi</b>nt <b>clo</b>uds, <b>pl</b>us <b>cus</b>tom <b>templ</b>ates.
 - **Workforces** (<b>w</b>ho <b>do</b>es <b>t</b>he <b>labe</b>ling): **Amazon Mechanical Turk** (<b>a</b> <b>pub</b>lic <b>cro</b>wd), **private workforce** (<b>yo</b>ur <b>o</b>wn <b>emplo</b>yees; <b>requ</b>ired <b>f</b>or <b>sensi</b>tive <b>da</b>ta), **vendor** <b>workf</b>orces (<b>fr</b>om AWS <b>Market</b>place).
 - **Automated data labeling (active learning)**: <b>a</b> <b>mod</b>el <b>lea</b>rns <b>fr</b>om <b>t</b>he <b>hum</b>an <b>lab</b>els, <b>th</b>en <b>lab</b>els <b>ite</b>ms <b>i</b>t <b>i</b>s <b>confi</b>dent <b>abo</b>ut <b>o</b>n <b>i</b>ts <b>o</b>wn; <b>hum</b>ans <b>lab</b>el <b>on</b>ly <b>t</b>he <b>uncer</b>tain <b>re</b>st. <b>Th</b>is <b>low</b>ers <b>co</b>st.
@@ -618,19 +620,19 @@
 - <b>Out</b>put <b>i</b>s <b>a</b>n **augmented manifest** (<b>a</b> <b>li</b>st <b>o</b>f S3 <b>obje</b>cts <b>wi</b>th <b>the</b>ir <b>lab</b>els) <b>rea</b>dy <b>f</b>or <b>trai</b>ning.
 - **Label verification/adjustment** <b>jo</b>bs <b>l</b>et <b>revie</b>wers <b>che</b>ck <b>a</b>nd <b>f</b>ix <b>lab</b>els.
 
-**SageMaker Ground Truth Plus**: <b>ful</b>ly <b>mana</b>ged. AWS <b>supp</b>lies <b>t</b>he <b>exp</b>ert <b>workf</b>orce; <b>y</b>ou <b>sub</b>mit <b>da</b>ta <b>a</b>nd <b>requir</b>ements <b>a</b>nd <b>rece</b>ive <b>labe</b>led <b>da</b>ta.
+**SageMaker Ground Truth Plus**: <b>ful</b>ly <b>mana</b>ged. AWS <b>supp</b>lies <b>t</b>he <b>exp</b>ert <b>workf</b>orce; <b>y</b>ou <b>sub</b>mit <b>da</b>ta <b>a</b>nd <b>requir</b>ements <b>a</b>nd <b>rece</b>ive <b>labe</b>led <b>da</b>ta. **Ended June 30, 2026**; <b>old</b>er <b>quest</b>ions <b>m</b>ay <b>sti</b>ll <b>ment</b>ion <b>i</b>t. <b>Tod</b>ay, <b>u</b>se <b>a</b> <b>ven</b>dor <b>workf</b>orce <b>fr</b>om AWS <b>Market</b>place.
 
 **Human feedback for generative AI:**
 - <b>Gro</b>und <b>Tru</b>th <b>f</b>or <b>prefe</b>rence <b>da</b>ta (<b>peo</b>ple <b>ra</b>nk <b>t</b>wo <b>mod</b>el <b>answ</b>ers) <b>us</b>ed <b>i</b>n <b>Reinfor</b>cement <b>Lear</b>ning <b>fr</b>om <b>Hum</b>an <b>Feed</b>back (RLHF).
 - <b>Hum</b>an <b>evalu</b>ation <b>jo</b>bs (<b>Bedr</b>ock <b>mod</b>el <b>evalu</b>ation <b>wi</b>th <b>hum</b>an <b>work</b>ers).
 - **Amazon Augmented AI (A2I)**: <b>hum</b>an <b>rev</b>iew <b>loo</b>ps <b>f</b>or <b>l</b>ow-<b>confi</b>dence <b>predic</b>tions, <b>s</b>o <b>a</b> <b>per</b>son <b>che</b>cks <b>on</b>ly <b>t</b>he <b>cas</b>es <b>t</b>he <b>mod</b>el <b>i</b>s <b>uns</b>ure <b>abo</b>ut.
 
-**How to choose:** <b>low</b>est <b>co</b>st <b>a</b>t <b>sca</b>le → <b>Gro</b>und <b>Tru</b>th <b>wi</b>th <b>autom</b>ated <b>labe</b>ling; <b>sensi</b>tive <b>da</b>ta → <b>priv</b>ate <b>workf</b>orce; <b>n</b>o <b>des</b>ire <b>t</b>o <b>man</b>age <b>labe</b>lers → <b>Gro</b>und <b>Tru</b>th <b>Pl</b>us.
+**How to choose:** <b>low</b>est <b>co</b>st <b>a</b>t <b>sca</b>le → <b>Gro</b>und <b>Tru</b>th <b>wi</b>th <b>autom</b>ated <b>labe</b>ling; <b>sensi</b>tive <b>da</b>ta → <b>priv</b>ate <b>workf</b>orce; <b>n</b>o <b>des</b>ire <b>t</b>o <b>man</b>age <b>labe</b>lers → <b>Gro</b>und <b>Tru</b>th <b>Pl</b>us. (<b>Pl</b>us <b>end</b>ed <b>Ju</b>ne 2026)
 
 **Exam traps:**
 - "<b>Lab</b>el 100,000 <b>ima</b>ges <b>a</b>t <b>low</b>est <b>co</b>st" → **Ground Truth with automated labeling**.
 - "<b>Sensi</b>tive <b>medi</b>cal <b>ima</b>ges <b>mu</b>st <b>b</b>e <b>labe</b>led <b>on</b>ly <b>b</b>y <b>o</b>ur <b>sta</b>ff" → **private workforce**.
-- "<b>D</b>on't <b>wa</b>nt <b>t</b>o <b>man</b>age <b>labe</b>lers <b>a</b>t <b>a</b>ll" → **Ground Truth Plus**.
+- "<b>D</b>on't <b>wa</b>nt <b>t</b>o <b>man</b>age <b>labe</b>lers <b>a</b>t <b>a</b>ll" → **Ground Truth Plus**. (<b>serv</b>ice <b>end</b>ed <b>Ju</b>ne 2026; <b>n</b>ow <b>a</b> <b>ven</b>dor <b>workf</b>orce)
 
 ### Identifying and mitigating bias (skills 1.3.3, 1.3.4) `[also: AIF]`
 
@@ -761,7 +763,7 @@
 - **JSONL** <b>f</b>or <b>Bedr</b>ock <b>customi</b>zation; <b>fi</b>ne-<b>tun</b>ing = <b>labe</b>led <b>pai</b>rs; <b>conti</b>nued <b>p</b>re-<b>trai</b>ning = <b>unlab</b>eled <b>te</b>xt; <b>distil</b>lation = <b>teac</b>her → <b>stud</b>ent.
 - **Macie** <b>fin</b>ds PII <b>i</b>n S3; **Comprehend** <b>reda</b>cts PII <b>i</b>n <b>te</b>xt; **Glue** <b>sensi</b>tive <b>da</b>ta <b>detec</b>tion <b>i</b>n ETL.
 - **Clarify** <b>p</b>re-<b>trai</b>ning <b>bi</b>as (CI, DPL) <b>us</b>es <b>t</b>he <b>data</b>set, <b>n</b>o <b>mod</b>el <b>nee</b>ded.
-- **Ground Truth** <b>autom</b>ated <b>labe</b>ling = <b>act</b>ive <b>lear</b>ning; **private workforce** <b>f</b>or <b>sensi</b>tive <b>da</b>ta; **Plus** = AWS-<b>mana</b>ged <b>workf</b>orce.
+- **Ground Truth** <b>autom</b>ated <b>labe</b>ling = <b>act</b>ive <b>lear</b>ning; **private workforce** <b>f</b>or <b>sensi</b>tive <b>da</b>ta; **Plus** = AWS-<b>mana</b>ged <b>workf</b>orce. (<b>end</b>ed <b>Ju</b>ne 2026)
 - <b>Ded</b>upe <b>bef</b>ore <b>split</b>ting.
 
 ## Quick-recall summary

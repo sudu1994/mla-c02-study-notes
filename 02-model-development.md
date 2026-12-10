@@ -271,7 +271,7 @@
 | **Amazon Polly** | <b>Te</b>xt-<b>t</b>o-<b>spe</b>ech, <b>neu</b>ral/<b>gener</b>ative <b>voi</b>ces, <b>Spe</b>ech <b>Synth</b>esis <b>Mar</b>kup <b>Lang</b>uage (SSML) <b>t</b>o <b>cont</b>rol <b>pronunc</b>iation, <b>lexi</b>cons |
 | **Amazon Lex** | <b>Chat</b>bots/<b>voi</b>ce <b>bo</b>ts: *<b>inte</b>nts* (<b>wh</b>at <b>t</b>he <b>us</b>er <b>wan</b>ts), *<b>slo</b>ts* (<b>deta</b>ils <b>nee</b>ded, <b>li</b>ke <b>a</b> <b>da</b>te), <b>fulfil</b>lment <b>Lam</b>bda; <b>gener</b>ative AI <b>feat</b>ures |
 | **Amazon Personalize** | <b>Recommen</b>dations (<b>us</b>er <b>personal</b>ization, <b>simi</b>lar <b>ite</b>ms, <b>person</b>alized <b>rank</b>ing, <b>tren</b>ding), <b>re</b>al-<b>ti</b>me <b>a</b>nd <b>bat</b>ch, <b>us</b>er <b>segmen</b>tation |
-| **Amazon CodeGuru** | <b>Co</b>de <b>revi</b>ews/<b>secu</b>rity <b>scan</b>ning (<b>Revi</b>ewer), <b>runt</b>ime <b>profi</b>ling (<b>Prof</b>iler) |
+| **Amazon CodeGuru** | <b>Co</b>de <b>revi</b>ews/<b>secu</b>rity <b>scan</b>ning (<b>Revi</b>ewer), <b>runt</b>ime <b>profi</b>ling (<b>Prof</b>iler); CodeGuru <b>Secu</b>rity <b>end</b>ed <b>Nove</b>mber 2025 |
 | **Amazon DevOps Guru** | ML-<b>dete</b>cted <b>operat</b>ional <b>anoma</b>lies <b>a</b>nd <b>insi</b>ghts (<b>in</b>cl. <b>Relat</b>ional <b>Data</b>base <b>Serv</b>ice [RDS]) |
 | **AWS HealthLake** | <b>Fa</b>st <b>Healt</b>hcare <b>Interope</b>rability <b>Resou</b>rces (FHIR) <b>da</b>ta <b>sto</b>re <b>wi</b>th <b>medi</b>cal NLP |
 | **Kinesis Video Streams** | <b>Vid</b>eo <b>inges</b>tion <b>f</b>or ML |
@@ -616,6 +616,8 @@
 ### Debugging convergence issues (skill 2.3.5)
 
 **What it is.** *<b>Conver</b>gence* <b>mea</b>ns <b>trai</b>ning <b>lo</b>ss <b>sett</b>les <b>tow</b>ard <b>a</b> <b>l</b>ow <b>val</b>ue. <b>Wh</b>en <b>i</b>t <b>doe</b>sn't (<b>sta</b>ys <b>fl</b>at, <b>jum</b>ps <b>aro</b>und, <b>beco</b>mes NaN), <b>trai</b>ning <b>i</b>s <b>bro</b>ken. **Gradients** <b>a</b>re <b>t</b>he <b>sign</b>als <b>th</b>at <b>te</b>ll <b>ea</b>ch <b>wei</b>ght <b>whi</b>ch <b>w</b>ay <b>t</b>o <b>mo</b>ve; <b>i</b>f <b>th</b>ey <b>shr</b>ink <b>t</b>o ~0 (**vanishing**) <b>t</b>he <b>ear</b>ly <b>lay</b>ers <b>st</b>op <b>lear</b>ning, <b>a</b>nd <b>i</b>f <b>th</b>ey <b>bl</b>ow <b>u</b>p (**exploding**) <b>t</b>he <b>numb</b>ers <b>over</b>flow.
+
+**Status:** <b>Gro</b>und <b>Tru</b>th, <b>A</b>2<b>I</b>, <b>Clar</b>ify, <b>Mod</b>el <b>Moni</b>tor, <b>Debu</b>gger <b>a</b>nd <b>Ro</b>le <b>Mana</b>ger <b>clo</b>sed <b>t</b>o <b>n</b>ew <b>custo</b>mers <b>o</b>n <b>Ju</b>ly 30, 2026 (<b>exis</b>ting <b>custo</b>mers <b>ke</b>ep <b>th</b>em). <b>Th</b>ey <b>c</b>an <b>sti</b>ll <b>app</b>ear <b>o</b>n <b>t</b>he <b>ex</b>am.
 
 **SageMaker Debugger:**
 - <b>Capt</b>ures **tensors** (<b>weig</b>hts, <b>gradi</b>ents, <b>los</b>ses) <b>dur</b>ing <b>trai</b>ning <b>a</b>nd <b>ru</b>ns **built-in rules**: `vanishing_gradient`, `exploding_tensor`, `loss_not_decreasing`, `overfit`, `overtraining`, `poor_weight_initialization`, `saturated_activation`, `dead_relu`, `class_imbalance`, `tensor_variance`.

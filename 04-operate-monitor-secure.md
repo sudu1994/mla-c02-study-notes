@@ -62,6 +62,8 @@
 
 **What it is.** *<b>Mod</b>el <b>dri</b>ft* <b>i</b>s <b>t</b>he <b>sl</b>ow <b>dec</b>ay <b>o</b>f <b>a</b> <b>mod</b>el's <b>usefu</b>lness <b>aft</b>er <b>deplo</b>yment <b>beca</b>use <b>t</b>he <b>wor</b>ld <b>n</b>o <b>lon</b>ger <b>matc</b>hes <b>t</b>he <b>trai</b>ning <b>da</b>ta. <b>Exam</b>ple: <b>a</b> <b>mod</b>el <b>trai</b>ned <b>bef</b>ore <b>a</b> <b>pand</b>emic <b>pred</b>icts <b>shop</b>ping <b>hab</b>its <b>th</b>at <b>n</b>o <b>lon</b>ger <b>exi</b>st. **Monitoring** <b>comp</b>ares <b>wh</b>at <b>t</b>he <b>mod</b>el <b>se</b>es <b>a</b>nd <b>do</b>es <b>i</b>n <b>produ</b>ction <b>agai</b>nst <b>a</b> <b>refer</b>ence ("<b>base</b>line") <b>capt</b>ured <b>a</b>t <b>trai</b>ning <b>ti</b>me.
 
+**Status:** <b>Gro</b>und <b>Tru</b>th, <b>A</b>2<b>I</b>, <b>Clar</b>ify, <b>Mod</b>el <b>Moni</b>tor, <b>Debu</b>gger <b>a</b>nd <b>Ro</b>le <b>Mana</b>ger <b>clo</b>sed <b>t</b>o <b>n</b>ew <b>custo</b>mers <b>o</b>n <b>Ju</b>ly 30, 2026 (<b>exis</b>ting <b>custo</b>mers <b>ke</b>ep <b>th</b>em). <b>Th</b>ey <b>c</b>an <b>sti</b>ll <b>app</b>ear <b>o</b>n <b>t</b>he <b>ex</b>am.
+
 **SageMaker Model Monitor: the workflow, step by step.**
 1. **Enable data capture** <b>o</b>n <b>t</b>he <b>endp</b>oint (`DataCaptureConfig`: <b>samp</b>ling %, <b>requ</b>est/<b>resp</b>onse, <b>K</b>ey <b>Manag</b>ement <b>Serv</b>ice [KMS] <b>encry</b>ption) <b>o</b>r [<b>bat</b>ch <b>trans</b>form](00-ml-basics.md#inference-modes). <b>A</b> <b>co</b>py <b>o</b>f <b>li</b>ve <b>requ</b>ests/<b>respo</b>nses <b>i</b>s <b>sav</b>ed <b>t</b>o <b>Sim</b>ple <b>Stor</b>age <b>Serv</b>ice (S3).
 2. <b>R</b>un <b>a</b> **baselining job** <b>o</b>n <b>trai</b>ning <b>da</b>ta, <b>produ</b>cing `statistics.json` (<b>wh</b>at <b>nor</b>mal <b>da</b>ta <b>loo</b>ks <b>li</b>ke) <b>a</b>nd `constraints.json` (<b>t</b>he <b>rul</b>es).
@@ -356,12 +358,12 @@
 **Key word: CVE** (<b>Com</b>mon <b>Vulnerab</b>ilities <b>a</b>nd <b>Expos</b>ures) <b>i</b>s <b>t</b>he <b>pub</b>lic ID <b>li</b>st <b>o</b>f <b>kno</b>wn <b>secu</b>rity <b>fla</b>ws <b>i</b>n <b>soft</b>ware.
 
 - **Amazon Inspector**: <b>sca</b>ns **Elastic Container Registry (ECR) container images** (<b>o</b>n <b>pu</b>sh <b>a</b>nd <b>contin</b>uously; <b>Opera</b>ting <b>Sys</b>tem [OS] <b>a</b>nd <b>lang</b>uage <b>pack</b>ages: <b>Pyt</b>hon <b>whe</b>els, <b>n</b>pm), **Lambda functions** (<b>pack</b>ages + <b>co</b>de) <b>a</b>nd EC2. **CI/CD integration**: <b>t</b>he <b>Inspe</b>ctor <b>Soft</b>ware <b>Bi</b>ll <b>o</b>f <b>Mater</b>ials (SBOM) <b>gener</b>ator/<b>sc</b>an <b>pl</b>ug-<b>i</b>ns <b>f</b>or CodeBuild, <b>Jenk</b>ins, GitHub <b>Acti</b>ons <b>c</b>an <b>fa</b>il <b>bui</b>lds <b>o</b>n <b>crit</b>ical CVEs. <b>Find</b>ings <b>g</b>o <b>t</b>o <b>Secu</b>rity <b>H</b>ub/EventBridge.
-- **Amazon CodeGuru**: **CodeGuru Security**/<b>Revi</b>ewer <b>do</b>es <b>sta</b>tic <b>anal</b>ysis (<b>rea</b>ds <b>t</b>he <b>co</b>de <b>with</b>out <b>runn</b>ing <b>i</b>t) <b>f</b>or <b>vulnerab</b>ilities (<b>injec</b>tion, <b>ha</b>rd-<b>cod</b>ed <b>creden</b>tials, <b>inse</b>cure <b>cry</b>pto, <b>reso</b>urce <b>lea</b>ks) <b>a</b>nd <b>qual</b>ity <b>iss</b>ues <b>i</b>n <b>pu</b>ll <b>requ</b>ests/CI. **CodeGuru Profiler** <b>i</b>s <b>f</b>or <b>runt</b>ime <b>perfor</b>mance.
+- **Amazon CodeGuru**: **CodeGuru Security**/<b>Revi</b>ewer <b>do</b>es <b>sta</b>tic <b>anal</b>ysis (<b>rea</b>ds <b>t</b>he <b>co</b>de <b>with</b>out <b>runn</b>ing <b>i</b>t) <b>f</b>or <b>vulnerab</b>ilities (<b>injec</b>tion, <b>ha</b>rd-<b>cod</b>ed <b>creden</b>tials, <b>inse</b>cure <b>cry</b>pto, <b>reso</b>urce <b>lea</b>ks) <b>a</b>nd <b>qual</b>ity <b>iss</b>ues <b>i</b>n <b>pu</b>ll <b>requ</b>ests/CI. **CodeGuru Profiler** <b>i</b>s <b>f</b>or <b>runt</b>ime <b>perfor</b>mance. CodeGuru <b>Secu</b>rity <b>end</b>ed <b>Nove</b>mber 20, 2025, <b>b</b>ut <b>t</b>he <b>ex</b>am <b>gui</b>de <b>sti</b>ll <b>nam</b>es CodeGuru, <b>s</b>o <b>ke</b>ep <b>i</b>t <b>a</b>s <b>t</b>he <b>ex</b>am <b>ans</b>wer. <b>I</b>n <b>re</b>al <b>proj</b>ects <b>u</b>se <b>Ama</b>zon <b>Q</b> <b>Devel</b>oper <b>co</b>de <b>revi</b>ews.
 - **Also**: <b>depen</b>dency/<b>sec</b>ret <b>scan</b>ning (<b>g</b>it-<b>secr</b>ets), <b>Infrast</b>ructure <b>a</b>s <b>Co</b>de (IaC) <b>scan</b>ning (<b>c</b>fn-<b>gua</b>rd, <b>c</b>fn-<b>n</b>ag), <b>sig</b>ned <b>ima</b>ges, <b>lea</b>st-<b>privi</b>lege CodeBuild <b>rol</b>es, <b>prote</b>cted <b>bran</b>ches <b>a</b>nd <b>appro</b>vals, <b>isol</b>ated <b>bui</b>ld <b>enviro</b>nments.
 
 **Exam traps:**
 - "<b>Blo</b>ck <b>deplo</b>yment <b>o</b>f <b>mod</b>el <b>conta</b>iners <b>wi</b>th <b>crit</b>ical <b>vulnerab</b>ilities" → **Inspector ECR scanning gate in pipeline**.
-- "<b>Det</b>ect <b>ha</b>rd-<b>cod</b>ed <b>secr</b>ets <b>i</b>n <b>trai</b>ning <b>co</b>de" → **CodeGuru Security**.
+- "<b>Det</b>ect <b>ha</b>rd-<b>cod</b>ed <b>secr</b>ets <b>i</b>n <b>trai</b>ning <b>co</b>de" → **CodeGuru Security**. (<b>ex</b>am <b>ans</b>wer; <b>serv</b>ice <b>end</b>ed <b>Nove</b>mber 2025)
 
 ### Least privilege for ML and AI artifacts (skill 4.3.2)
 
@@ -539,7 +541,7 @@
 - <b>Re</b>al-<b>ti</b>me <b>endpo</b>ints: **≥ 2 instances** <b>f</b>or AZ <b>resil</b>ience.
 - `iam:PassRole` <b>f</b>or SageMaker <b>jo</b>bs; **self-referencing SG** <b>f</b>or <b>distri</b>buted <b>trai</b>ning <b>i</b>n VPC.
 - **Network isolation** <b>blo</b>cks <b>a</b>ll <b>conta</b>iner <b>egr</b>ess.
-- **Inspector** = CVEs <b>i</b>n <b>ima</b>ges/<b>Lam</b>bda; **CodeGuru Security** = <b>co</b>de <b>vulnerab</b>ilities.
+- **Inspector** = CVEs <b>i</b>n <b>ima</b>ges/<b>Lam</b>bda; **CodeGuru Security** = <b>co</b>de <b>vulnerab</b>ilities. (<b>end</b>ed <b>Nove</b>mber 2025; <b>sti</b>ll <b>i</b>n <b>t</b>he <b>ex</b>am <b>gui</b>de)
 - <b>Pre</b>fer **IAM roles** <b>ov</b>er <b>Bedr</b>ock API <b>ke</b>ys; <b>sho</b>rt-<b>te</b>rm <b>ke</b>ys ≤ 12 <b>h</b>; <b>lo</b>ng-<b>te</b>rm <b>ke</b>ys <b>f</b>or <b>explor</b>ation <b>on</b>ly.
 - <b>Guard</b>rails: <b>cont</b>ent, <b>pro</b>mpt <b>att</b>ack, <b>den</b>ied <b>top</b>ics, <b>wor</b>ds, **PII mask/block**, **grounding**, <b>autom</b>ated <b>reaso</b>ning; `ApplyGuardrail` <b>f</b>or <b>a</b>ny <b>mod</b>el.
 

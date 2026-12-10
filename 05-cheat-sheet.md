@@ -37,7 +37,7 @@
 | <b>St</b>op <b>pipe</b>line <b>o</b>n <b>b</b>ad <b>da</b>ta | **Glue Data Quality (DQDL)** |
 | <b>Lab</b>el <b>ima</b>ges <b>chea</b>ply | **Ground Truth + automated [labeling](00-ml-basics.md#labeling)** |
 | <b>Sensi</b>tive <b>da</b>ta <b>labe</b>led <b>b</b>y <b>sta</b>ff | **Private workforce** |
-| <b>Ful</b>ly <b>mana</b>ged <b>labe</b>ling | **Ground Truth Plus** |
+| <b>Ful</b>ly <b>mana</b>ged <b>labe</b>ling | **Ground Truth Plus** (<b>end</b>ed <b>Ju</b>ne 2026) |
 | <b>Lab</b>el [<b>bi</b>as](00-ml-basics.md#bias-in-data) <b>bef</b>ore <b>trai</b>ning | **Clarify pre-training (CI, Difference in Proportions of Labels [DPL])** |
 | <b>Ra</b>re <b>cla</b>ss | **Synthetic Minority Over-sampling Technique (SMOTE)/oversample, class weights**, [F1](00-ml-basics.md#classification-metrics)/PR-AUC |
 | <b>Ske</b>wed <b>nume</b>ric <b>feat</b>ure | **Log transform** |
@@ -94,7 +94,7 @@
 | <b>Seve</b>ral <b>Lar</b>ge <b>Lang</b>uage <b>Mod</b>els (LLMs) <b>shar</b>ing <b>Grap</b>hics <b>Proce</b>ssing <b>Uni</b>ts (GPUs), <b>indepe</b>ndent <b>scal</b>ing | **Inference components** |
 | <b>Fi</b>ne-<b>tun</b>ed <b>Bedr</b>ock <b>mod</b>el <b>invoc</b>ation | **Provisioned Throughput** (<b>unl</b>ess <b>o</b>n-<b>dem</b>and <b>suppo</b>rted) |
 | <b>Bri</b>ng <b>Lla</b>ma <b>weig</b>hts, <b>serve</b>rless | **Bedrock Custom Model Import** |
-| <b>Age</b>nt <b>wi</b>th <b>Applic</b>ation <b>Progra</b>mming <b>Inter</b>faces (APIs) + KB | **Bedrock Agents** (<b>act</b>ion <b>gro</b>ups) |
+| <b>Age</b>nt <b>wi</b>th <b>Applic</b>ation <b>Progra</b>mming <b>Inter</b>faces (APIs) + KB | **Bedrock Agents** (<b>act</b>ion <b>gro</b>ups) (<b>Clas</b>sic); <b>n</b>ew <b>bui</b>lds: **AgentCore** |
 | <b>Ho</b>st <b>a</b>ny-<b>frame</b>work <b>age</b>nt <b>wi</b>th <b>sess</b>ion <b>isola</b>tion | **AgentCore Runtime** |
 | APIs <b>a</b>s <b>age</b>nt <b>too</b>ls | **AgentCore Gateway ([MCP](00-ml-basics.md#ai-agents))** |
 | <b>Age</b>nt-<b>t</b>o-<b>age</b>nt <b>collabo</b>ration | **Multi-agent collaboration / Agent-to-Agent protocol (A2A)** |
@@ -142,7 +142,7 @@
 | <b>Offl</b>ine LLM <b>j</b>ob | **Batch inference** |
 | <b>Vec</b>tor <b>co</b>st <b>grow</b>ing | **Smaller dims/quantization/S3 Vectors** |
 | <b>Ima</b>ge <b>Com</b>mon <b>Vulnerab</b>ilities <b>a</b>nd <b>Expos</b>ures <b>entr</b>ies (CVEs) <b>i</b>n <b>pipe</b>line | **Inspector** |
-| <b>Co</b>de <b>vulnerab</b>ilities | **CodeGuru Security** |
+| <b>Co</b>de <b>vulnerab</b>ilities | **CodeGuru Security** (<b>end</b>ed; <b>sti</b>ll <b>i</b>n <b>ex</b>am <b>gui</b>de) |
 | <b>Pers</b>ona <b>lea</b>st-<b>privi</b>lege <b>rol</b>es | **SageMaker Role Manager** |
 | <b>Enfo</b>rce VPC/<b>K</b>ey <b>Manag</b>ement <b>Serv</b>ice (KMS) <b>o</b>n <b>jo</b>bs | **IAM/SCP condition keys** |
 | <b>W</b>ho <b>dele</b>ted <b>endp</b>oint | **CloudTrail**; <b>con</b>fig <b>compl</b>iance → **Config** |
@@ -173,7 +173,7 @@
 
 | <b>It</b>em | <b>Val</b>ue |
 |---|---|
-| <b>Re</b>al-<b>ti</b>me <b>endp</b>oint | 6 MB <b>payl</b>oad, 60 <b>s</b> <b>p</b>er <b>requ</b>est |
+| <b>Re</b>al-<b>ti</b>me <b>endp</b>oint | 25 MB <b>payl</b>oad, 60 <b>s</b> <b>p</b>er <b>requ</b>est (8 <b>m</b>in <b>strea</b>ming) |
 | <b>Asy</b>nc <b>infer</b>ence | <b>u</b>p <b>t</b>o 1 GB <b>payl</b>oad, 1 <b>ho</b>ur <b>proce</b>ssing, <b>sca</b>le <b>t</b>o <b>ze</b>ro |
 | <b>Serve</b>rless <b>infer</b>ence | 1–6 GB <b>mem</b>ory, <b>Cent</b>ral <b>Proce</b>ssing <b>Un</b>it (CPU) <b>on</b>ly, <b>m</b>ax <b>concur</b>rency <b>p</b>er <b>endp</b>oint |
 | <b>Mul</b>ti-<b>conta</b>iner <b>endp</b>oint | <b>u</b>p <b>t</b>o 15 <b>conta</b>iners |

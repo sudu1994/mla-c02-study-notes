@@ -32,3 +32,16 @@
 - <b>Offi</b>cial <b>gui</b>de: https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html
 
 > <b>New</b>er <b>serv</b>ices (S3 <b>Vect</b>ors, AgentCore, <b>Bedr</b>ock API <b>ke</b>ys, <b>Cus</b>tom <b>Mod</b>el <b>Imp</b>ort, <b>gener</b>ative AI <b>observa</b>bility) <b>a</b>re <b>descr</b>ibed <b>a</b>s <b>f</b>ar <b>a</b>s AWS's <b>offi</b>cial <b>documen</b>tation <b>descr</b>ibes <b>th</b>em; <b>che</b>ck <b>t</b>he <b>cons</b>ole <b>f</b>or <b>t</b>he <b>lat</b>est <b>lim</b>its.
+
+## Service status (checked December 11, 2026)
+
+AWS <b>h</b>as <b>clo</b>sed <b>seve</b>ral <b>serv</b>ices <b>th</b>at <b>the</b>se <b>not</b>es <b>cov</b>er. <b>Th</b>ey <b>c</b>an <b>sti</b>ll <b>b</b>e <b>ex</b>am <b>answ</b>ers, <b>s</b>o <b>lea</b>rn <b>th</b>em.
+
+| <b>Serv</b>ice | <b>Sta</b>tus |
+|---|---|
+| **Bedrock Agents** | <b>N</b>ow "<b>Clas</b>sic", <b>clo</b>sed <b>t</b>o <b>n</b>ew <b>custo</b>mers <b>Ju</b>ly 30, 2026; <b>u</b>se **AgentCore** |
+| **Ground Truth, A2I, Clarify, Model Monitor, Debugger, Role Manager** | <b>Clo</b>sed <b>t</b>o <b>n</b>ew <b>custo</b>mers <b>Ju</b>ly 30, 2026 |
+| **Amazon Kendra** | <b>Clo</b>sed <b>t</b>o <b>n</b>ew <b>custo</b>mers <b>Ju</b>ly 30, 2026 |
+| **Ground Truth Plus** | <b>End</b>ed <b>Ju</b>ne 30, 2026 |
+| **CodeGuru Security** | <b>End</b>ed <b>Nove</b>mber 20, 2025 |
+| **S3 Select, S3 Object Lambda** | <b>Clo</b>sed <b>t</b>o <b>n</b>ew <b>custo</b>mers |
